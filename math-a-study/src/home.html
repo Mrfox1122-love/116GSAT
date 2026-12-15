@@ -1,0 +1,186 @@
+<section class="view on" id="v-home">
+  <div class="masthead-split">
+    <div>
+      <div class="kicker">GSAT MATH A ・ 112–115 ARCHIVE &amp; 3 MOCK EXAMS</div>
+      <h1>把數學 A 救起來：<br>從觀念重建到 60 題實戰</h1>
+      <p class="lead">專為「穩均衝前」考生編寫的編輯式離線複習全書。將繁雜章節濃縮為七大核心單元、80 題四年真題逐題拆解，以及三回全真計時模擬卷。</p>
+    </div>
+    <div class="stat-ledger">
+      <div class="stat-row">
+        <span class="slabel">全書完成度</span>
+        <span class="sval" id="homeProgVal">0 / 15</span>
+      </div>
+      <div class="stat-row">
+        <span class="slabel">待複習錯題</span>
+        <span class="sval accent" id="homeWbVal">0</span>
+      </div>
+      <div class="stat-row">
+        <span class="slabel">穩均黃金目標線</span>
+        <span class="sval">50–65 分</span>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="home-sec-1">00 / 知識脈絡架構圖（點選節點直達）</h2>
+  <p>整份學測數學 A 圍繞「代數與函數」、「幾何與空間」、「機統與矩陣」三條軸線展開；點選下方任一單元格即可進入該章，或直達三回全真模擬考。</p>
+  <div class="mindmap-wrap">
+    <svg viewBox="0 0 920 410" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="學測數學A 七大單元知識脈絡圖">
+      <!-- 格線連接線：炭墨與中性細線 -->
+      <g stroke="#868178" stroke-width="1.2" fill="none">
+        <path d="M460,205 L245,95"/>
+        <path d="M460,205 L245,205"/>
+        <path d="M460,205 L245,320"/>
+        <path d="M460,205 L660,78"/>
+        <path d="M460,205 L660,168"/>
+        <path d="M460,205 L660,258"/>
+        <path d="M460,205 L660,348"/>
+        <path d="M460,165 L460,76"/>
+        <path d="M460,245 L460,336"/>
+      </g>
+
+      <!-- 核心節點（朱紅單一強調） -->
+      <g class="mm-node" data-go="cheat">
+        <rect x="380" y="165" width="160" height="80" fill="#141413" stroke="#141413" stroke-width="1.5"/>
+        <text x="460" y="198" text-anchor="middle" fill="#f7f5f0" font-size="18" font-weight="700">學測數學 A</text>
+        <text x="460" y="224" text-anchor="middle" fill="#e05a47" font-size="11.5" font-weight="700">※ 考前 30 秒急救箱 →</text>
+      </g>
+
+      <!-- 上方：三回模擬考 -->
+      <g class="mm-node" data-go="mock1">
+        <rect x="355" y="20" width="210" height="56" fill="#b5382a"/>
+        <text x="460" y="45" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">M1–M3 全真模擬考（60 題）</text>
+        <text x="460" y="63" text-anchor="middle" fill="#f7f5f0" font-size="11">100 分鐘計時 ・ 真實多選計分</text>
+      </g>
+
+      <!-- 下方：歷屆真題 -->
+      <g class="mm-node" data-go="exam115">
+        <rect x="355" y="336" width="210" height="56" fill="#eeebe4" stroke="#141413" stroke-width="1.5"/>
+        <text x="460" y="361" text-anchor="middle" fill="#141413" font-size="14" font-weight="700">112–115 歷屆真題（80 題）</text>
+        <text x="460" y="379" text-anchor="middle" fill="#5c5850" font-size="11">分難度篩選 ・ 官方評分原則</text>
+      </g>
+
+      <!-- 左欄：01 / 02 / 06 -->
+      <g class="mm-node" data-go="u1">
+        <rect x="24" y="58" width="222" height="72" fill="#f7f5f0" stroke="#141413" stroke-width="1.2"/>
+        <text x="40" y="83" fill="#b5382a" font-size="11" font-weight="700">01 / 代數與函數 ・ 13.8%</text>
+        <text x="40" y="102" fill="#141413" font-size="14" font-weight="700">數列級數與多項式</text>
+        <text x="40" y="120" fill="#5c5850" font-size="11.5">三次對稱中心・餘式降次・遞迴</text>
+      </g>
+      <g class="mm-node" data-go="u2">
+        <rect x="24" y="169" width="222" height="72" fill="#f7f5f0" stroke="#141413" stroke-width="1.2"/>
+        <text x="40" y="194" fill="#b5382a" font-size="11" font-weight="700">02 / 代數與函數 ・ 8.8%</text>
+        <text x="40" y="213" fill="#141413" font-size="14" font-weight="700">指數與對數</text>
+        <text x="40" y="231" fill="#5c5850" font-size="11.5">首尾數估位・半衰期・y=x 對稱</text>
+      </g>
+      <g class="mm-node" data-go="u6">
+        <rect x="24" y="282" width="222" height="72" fill="#f7f5f0" stroke="#141413" stroke-width="1.2"/>
+        <text x="40" y="307" fill="#b5382a" font-size="11" font-weight="700">06 / 機統與矩陣 ・ 11.2%</text>
+        <text x="40" y="326" fill="#141413" font-size="14" font-weight="700">矩陣與線性變換</text>
+        <text x="40" y="344" fill="#5c5850" font-size="11.5">旋轉鏡射・面積比 |det|・聯立組</text>
+      </g>
+
+      <!-- 右欄：03 / 04 / 05 / 07 -->
+      <g class="mm-node" data-go="u3">
+        <rect x="660" y="42" width="236" height="72" fill="#f7f5f0" stroke="#141413" stroke-width="1.2"/>
+        <text x="676" y="67" fill="#b5382a" font-size="11" font-weight="700">03 / 幾何與空間 ・ 16.5%</text>
+        <text x="676" y="86" fill="#141413" font-size="14" font-weight="700">直線、圓與平面向量</text>
+        <text x="676" y="104" fill="#5c5850" font-size="11.5">點線距 d vs r・內積投影・共線</text>
+      </g>
+      <g class="mm-node" data-go="u4">
+        <rect x="660" y="132" width="236" height="72" fill="#f7f5f0" stroke="#141413" stroke-width="1.2"/>
+        <text x="676" y="157" fill="#b5382a" font-size="11" font-weight="700">04 / 幾何與空間 ・ 14.8%</text>
+        <text x="676" y="176" fill="#141413" font-size="14" font-weight="700">三角函數與疊合</text>
+        <text x="676" y="194" fill="#5c5850" font-size="11.5">正餘弦定理・和差角・疊合極值</text>
+      </g>
+      <g class="mm-node" data-go="u5">
+        <rect x="660" y="222" width="236" height="72" fill="#f7f5f0" stroke="#141413" stroke-width="1.2"/>
+        <text x="676" y="247" fill="#b5382a" font-size="11" font-weight="700">05 / 幾何與空間 ・ 16.2%</text>
+        <text x="676" y="266" fill="#141413" font-size="14" font-weight="700">空間向量與立體幾何</text>
+        <text x="676" y="284" fill="#5c5850" font-size="11.5">外積法向量・混合拆步拿分</text>
+      </g>
+      <g class="mm-node" data-go="u7">
+        <rect x="660" y="312" width="236" height="72" fill="#f7f5f0" stroke="#141413" stroke-width="1.2"/>
+        <text x="676" y="337" fill="#b5382a" font-size="11" font-weight="700">07 / 機統與矩陣 ・ 18.7%</text>
+        <text x="676" y="356" fill="#141413" font-size="14" font-weight="700">排列組合、機率與統計</text>
+        <text x="676" y="374" fill="#5c5850" font-size="11.5">期望值・貝氏機率・迴歸直線</text>
+      </g>
+    </svg>
+  </div>
+
+  <h2 id="home-sec-2">01 / 復習順位表與 100 分鐘考場配速</h2>
+  <div class="asym-split">
+    <div class="ed-block emphasis" style="margin-top:0">
+      <div class="block-label">EXAM PACING / 100 MIN</div>
+      <div class="block-title">穩均衝前考場時間分配</div>
+      <ul>
+        <li><strong>00–25 分</strong>：單選 1–6 ＋ 選填 13–17，先吃下所有基本盤，卡關 3 分鐘立刻跳過。</li>
+        <li><strong>25–65 分</strong>：多選 7–12，寧缺勿濫；錯 1 個剩 3 分，錯 2 個剩 1 分，錯 3 個歸零。</li>
+        <li><strong>65–90 分</strong>：第貳部分 18–20，18 題必拿、19–20 寫出法向量與列式即可搶部分給分。</li>
+        <li><strong>90–100 分</strong>：核對選填負號、劃記題號與回頭補算標記題。</li>
+      </ul>
+    </div>
+
+    <div class="tblwrap" style="margin-top:0">
+      <table class="tbl">
+        <thead>
+          <tr>
+            <th>順位</th>
+            <th>單元</th>
+            <th class="num">四年平均</th>
+            <th>為什麼先攻？</th>
+            <th>入口</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>01</strong></td>
+            <td>02 指對數 ＋ 07 機統</td>
+            <td class="num">27.5 分</td>
+            <td>固定出現在單選 1–4 與選填前兩題，公式單純、最易穩拿 20 分以上。</td>
+            <td><button type="button" class="btn" data-go="u2">U2</button> <button type="button" class="btn" data-go="u7">U7</button></td>
+          </tr>
+          <tr>
+            <td><strong>02</strong></td>
+            <td>03 直線、圓與平面向量</td>
+            <td class="num">16.5 分</td>
+            <td>點線距比半徑、向量內積與正射影是所有幾何題的共同語言。</td>
+            <td><button type="button" class="btn" data-go="u3">U3</button></td>
+          </tr>
+          <tr>
+            <td><strong>03</strong></td>
+            <td>04 三角 ＋ 06 矩陣</td>
+            <td class="num">26.0 分</td>
+            <td>正餘弦定理、疊合與旋轉矩陣常綁在一起出題，套路集中。</td>
+            <td><button type="button" class="btn" data-go="u4">U4</button> <button type="button" class="btn" data-go="u6">U6</button></td>
+          </tr>
+          <tr>
+            <td><strong>04</strong></td>
+            <td>05 空間向量</td>
+            <td class="num">16.2 分</td>
+            <td>113、115 兩年包辦 15 分壓軸；外積求法向量就能先拿部分分數。</td>
+            <td><button type="button" class="btn" data-go="u5">U5</button></td>
+          </tr>
+          <tr>
+            <td><strong>05</strong></td>
+            <td>01 數與式與多項式</td>
+            <td class="num">13.8 分</td>
+            <td>記熟三次對稱中心 \(h=-\frac{b}{3a}\) 與餘式降次即可拿穩。</td>
+            <td><button type="button" class="btn" data-go="u1">U1</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2 id="home-sec-3">02 / 三回全真模擬考梯度設計（共 60 題）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead><tr><th>回次</th><th>題數與計時</th><th>測驗定位</th><th>開始作答</th></tr></thead>
+      <tbody>
+        <tr><td><strong>第一回</strong></td><td>20 題 ／ 100 分鐘</td><td>基礎打底・必拿題鞏固卷（期望值、基本對數、圓切線、標準化）</td><td><button type="button" class="btn primary" data-go="mock1">進入第一回 →</button></td></tr>
+        <tr><td><strong>第二回</strong></td><td>20 題 ／ 100 分鐘</td><td>穩均核心・跨單元聯動卷（遞迴湊等比、矩陣組合、三角形與平面）</td><td><button type="button" class="btn primary" data-go="mock2">進入第二回 →</button></td></tr>
+        <tr><td><strong>第三回</strong></td><td>20 題 ／ 100 分鐘</td><td>衝前決勝・素養混合實戰（分貝模型、轉移矩陣穩態、太陽能板空間極值）</td><td><button type="button" class="btn accent" data-go="mock3">進入第三回 →</button></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>

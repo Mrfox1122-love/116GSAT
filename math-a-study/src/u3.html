@@ -1,0 +1,278 @@
+<section class="view" id="v-u3">
+  <!-- Type C：視覺實驗室先行版式 -->
+  <div class="ed-header">
+    <div class="kicker">UNIT 03 ・ 幾何與空間 ・ 高一必修（直線與圓 11.5%＋平面向量 5.0% ＝ 16.5%）</div>
+    <h1>直線、圓與平面向量</h1>
+    <p class="lead">幾何題先畫圖，別急著把直線塞進圓方程式硬算判別式！先在 1:1 實驗室拖曳直線斜率觀察圓心距 \(d\) 與半徑 \(r\)，再依序整理直線與圓關係、平面向量與柯西不等式。</p>
+  </div>
+
+  <div class="lab" id="lab-circle" style="margin-top:0">
+    <div class="lab-head">
+      <h4>視覺先行實驗室：圓心 \((1,1)\) 與動直線 \(y=mx+c\) 關係（1:1 等比座標）</h4>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>直線斜率 \(m\)</span><span data-v="m">0.8</span></label><input type="range" min="-2.5" max="2.5" step="0.1" value="0.8" data-k="m"></div>
+        <div class="ctrl-row"><label><span>直線截距 \(c\)</span><span data-v="c">1.5</span></label><input type="range" min="-4" max="6" step="0.2" value="1.5" data-k="c"></div>
+        <div class="ctrl-row"><label><span>圓半徑 \(r\)</span><span data-v="r">2.5</span></label><input type="range" min="0.8" max="4.5" step="0.1" value="2.5" data-k="r"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u3-sec-1" data-stage="concepts" data-toc="直線、距離與半平面">一、直線方程式、斜率與半平面判別</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">LINE 3.1</span>斜率與平行垂直</div>
+      <div class="concept-desc">
+        過兩相異點 \((x_1,y_1), (x_2,y_2)\)，斜率 \(m = \frac{y_2-y_1}{x_2-x_1}\)（鉛直線 \(x=k\) 斜率不存在）。
+        <div class="note-line">兩非鉛直斜線：平行 \(\iff m_1 = m_2\)（且不重合）；垂直 \(\iff m_1 m_2 = -1\)（或一般式法向量內積 \(a_1 a_2 + b_1 b_2 = 0\)）。截距式 \(\frac{x}{p}+\frac{y}{q}=1\) 不可用於過原點或平行坐標軸的直線！</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">DISTANCE 3.2</span>點線距、平行距與同異側</div>
+      <div class="concept-desc">
+        點 \((x_0, y_0)\) 到直線 \(ax+by+c=0\) 距離與平行線距離公式：
+        <div class="eq-line">\[d = \frac{|ax_0+by_0+c|}{\sqrt{a^2+b^2}}\]\[d(L_1, L_2) = \frac{|c_1-c_2|}{\sqrt{a^2+b^2}}\quad(\text{先統一 } a,b \text{ 係數})\]</div>
+        <div class="note-line">同異側判別：令 \(f(x,y)=ax+by+c\)，線段 \(\overline{PQ}\) 與 \(L\) 相交 \(\iff f(P)\cdot f(Q) \le 0\)。對稱點 \(P'\) 滿足中點在 \(L\) 上且 \(\overline{PP'}\perp L\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u3-sec-2" data-stage="concepts" data-toc="圓方程式與三種切線">二、圓方程式、位置關係與三種切線求法</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">CIRCLE 3.3</span>一般式判圓與線圓位置</div>
+      <div class="concept-desc">
+        \(x^2+y^2+dx+ey+f=0\) 代表圓的充要條件為 <strong>\(d^2+e^2-4f &gt; 0\)</strong>，圓心 \(\left(-\frac{d}{2}, -\frac{e}{2}\right)\)。
+        <div class="eq-line">\[d &lt; r \implies \text{交兩點，弦長 } = 2\sqrt{r^2-d^2}\]\[\text{圓外一點切線段長 } = \sqrt{\overline{OP}^2-r^2}\]</div>
+        <div class="note-line">兩圓連心線長 \(D=\overline{O_1O_2}\)：外離（\(D&gt;r_1+r_2\)，4 公切）、外切（3）、相交（\(|r_1-r_2|&lt;D&lt;r_1+r_2\)，2）、內切（1）、內離（0）。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">TANGENT 3.4</span>圓切線的三種標準求法</div>
+      <div class="concept-desc">
+        <ol>
+          <li><strong>過圓上一點 \(P(x_0, y_0)\)</strong>（1 條）：代入 \((x_0-h)(x-h)+(y_0-k)(y-k)=r^2\)。</li>
+          <li><strong>已知斜率 \(m\)</strong>（2 條）：設 \(y = mx + k\)，令圓心到直線距離 \(d = r\) 解兩個 \(k\)。</li>
+          <li><strong>過圓外一點 \(P(x_0, y_0)\)</strong>（必有 2 條）：設點斜式令 \(d=r\) 解 \(m\)；<strong>若只算出一個 \(m\)，另一條必為鉛直線 \(x = x_0\)！</strong></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u3-sec-3" data-stage="concepts" data-toc="平面向量與柯西">三、平面向量運算、線性組合與幾何應用</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>核心主題</th>
+          <th>公式與幾何意義</th>
+          <th>考場常用技巧</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>分點與共線</strong></td>
+          <td>\(\vec{OP}=\frac{n}{m+n}\vec{OA}+\frac{m}{m+n}\vec{OB}\)<br>\(A,B,P\) 共線 \(\iff \alpha+\beta=1\)</td>
+          <td>\(\alpha,\beta&gt;0\) 在線段內；有負係數在線段延長線上。</td>
+        </tr>
+        <tr>
+          <td><strong>線性組合區域</strong></td>
+          <td>\(\vec{OP}=\alpha\vec{OA}+\beta\vec{OB}\)<br>（\(\vec{OA}\not\parallel\vec{OB}\)）</td>
+          <td>\(0\le\alpha,\beta\le 1\) 為平行四邊形；\(\alpha,\beta\ge 0,\; \alpha+\beta\le 1\) 為 \(\triangle OAB\)；<br>區域面積 \(=|\Delta\alpha|\cdot|\Delta\beta|\cdot|\vec{OA}\times\vec{OB}|\)。</td>
+        </tr>
+        <tr>
+          <td><strong>內積與正射影</strong></td>
+          <td>\(\vec{a}\cdot\vec{b}=x_1x_2+y_1y_2=|\vec{a}||\vec{b}|\cos\theta\)</td>
+          <td>正射影向量 \(\left(\frac{\vec{a}\cdot\vec{b}}{|\vec{b}|^2}\right)\vec{b}\)；正射影長 \(\frac{|\vec{a}\cdot\vec{b}|}{|\vec{b}|}\)。</td>
+        </tr>
+        <tr>
+          <td><strong>面積與柯西</strong></td>
+          <td>\(S_{\triangle}=\frac{1}{2}|x_1y_2-x_2y_1|\)<br>\((a_1^2+a_2^2)(b_1^2+b_2^2)\ge(a_1b_1+a_2b_2)^2\)</td>
+          <td>柯西等號成立 \(\iff \frac{a_1}{b_1}=\frac{a_2}{b_2}\)；<br>給定平方和求一次式極值首選柯西！</td>
+        </tr>
+        <tr>
+          <td><strong>重心與內心</strong></td>
+          <td>\(\vec{OG}=\frac{1}{3}(\vec{OA}+\vec{OB}+\vec{OC})\)<br>內心由角平分線分邊比例求之</td>
+          <td>\(\vec{PA}+\vec{PB}+\vec{PC}=\vec{0} \implies P\) 為重心；<br>內心利用對邊比例 \(\overline{AB}:\overline{AC}\) 套分點公式。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u3-sec-4" data-stage="practice" data-toc="易錯迷思辨析">四、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>判斷</th>
+          <th>常見錯誤寫法／直覺迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>看到 \(x^2+y^2-4x+6y+15=0\) 直接當成圓心 \((2,-3)\) 的圓。</td>
+          <td><strong>[修正]</strong> 先查 \(d^2+e^2-4f = 16+36-60 = -8 &lt; 0\)（或配方右邊為負），無實數圖形！</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>過 \((3,4)\) 到圓 \(x^2+y^2=9\) 求切線只解出 \(m=\frac{7}{24}\)，誤認只有一條。</td>
+          <td><strong>[修正]</strong> 圓外一點必有兩條切線！另一條垂直 \(x\) 軸的 <strong>\(x=3\)</strong> 無斜率，點斜式解不出須補回。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>圓心不在 \((0,0)\)，仍直接寫「\(x_0 x + y_0 y = r^2\)」當切線。</td>
+          <td><strong>[修正]</strong> 必須寫成 <strong>\((x_0-h)(x-h)+(y_0-k)(y-k)=r^2\)</strong>，或利用垂直半徑求點斜式！</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>求 \(\vec{a}\) 在 \(\vec{b}\) 上的正射影，錯寫成 \(\frac{\vec{a}\cdot\vec{b}}{|\vec{b}|^2}\vec{a}\)。</td>
+          <td><strong>[修正]</strong> 投影落在 \(\vec{b}\) 身上，分母與最後乘的向量都必須是 <strong>\(\vec{b}\)</strong>！</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u3-sec-5" data-stage="practice" data-toc="基礎打底例題">五、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u3-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 3.1</div>
+      <span>切線與圓</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>過圓外一點求兩條切線（含鉛直線防呆）與弦長</h4>
+      <div class="prob">已知圓 \(C: (x-1)^2 + (y-2)^2 = 4\)，試求過圓外一點 \(P(3, 6)\) 與圓 \(C\) 相切的所有直線方程式，並求切線段長。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 切線段長</div>圓心 \(O'(1,2)\)、半徑 \(r=2\)。\(\overline{O'P} = \sqrt{(3-1)^2+(6-2)^2} = \sqrt{20} = 2\sqrt{5}\)，切線段長 \(= \sqrt{20 - 4} = \mathbf{4}\)。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 點斜式＋鉛直線檢驗</div>設切線 \(y-6 = m(x-3) \implies mx - y + (6-3m) = 0\)。令圓心距等於 \(2\)：\[\frac{|m-2+(6-3m)|}{\sqrt{m^2+1}} = \frac{|4-2m|}{\sqrt{m^2+1}} = 2 \implies m = \frac{3}{4}\]消去 \(m^2\) 只剩一解，補檢驗鉛直線 \(x=3\) 到圓心距 \(|3-1|=2=r\) 亦相切！故為 <strong>\(3x-4y+15=0\) 與 \(x=3\)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u3-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 3.2</div>
+      <span>向量與柯西</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>向量正射影、面積與柯西不等式求極值</h4>
+      <div class="prob">
+        <div class="subq">(1) 已知 \(\vec{a}=(4,3),\; \vec{b}=(1,2)\)，求 \(\vec{a}\) 在 \(\vec{b}\) 上的正射影向量與 \(\vec{a},\vec{b}\) 張成的三角形面積。</div>
+        <div class="subq">(2) 若實數 \(x, y\) 滿足 \(x^2 + y^2 = 25\)，求 \(3x + 4y\) 的最大值及此時 \((x,y)\) 坐標。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 投影與面積</div>\(\vec{a}\cdot\vec{b}=4(1)+3(2)=10\)，\(|\vec{b}|^2 = 1+4 = 5\)。正射影向量 \(= \frac{10}{5}(1,2) = \mathbf{(2,4)}\)。三角形面積 \(= \frac{1}{2}|4\cdot 2 - 3\cdot 1| = \mathbf{\frac{5}{2}}\)。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 柯西不等式</div>\((x^2+y^2)(3^2+4^2) \ge (3x+4y)^2 \implies 625 \ge (3x+4y)^2\)。最大值為 <strong>25</strong>，等號成立於 \(\frac{x}{3}=\frac{y}{4}=t&gt;0\)，代入得 \(t=1\)，即 <strong>\((x,y)=(3,4)\)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u3-sec-6" data-stage="exams" data-toc="歷屆真題拆解">六、精選歷屆真題步進拆解</h2>
+
+  <div class="ledger-item" id="ex-u3-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 3.1</div>
+      <span>114 學測 #16</span>
+      <span class="ledger-tag accent">必拿模板</span>
+    </div>
+    <div class="ledger-body">
+      <h4>對稱斜率圓弦長問題</h4>
+      <div class="prob">\(L_1, L_2\) 過 \((3,1)\) 且斜率分別為 \(m, -m\)。圓 \(\Gamma\) 圓心在原點，到 \(L_1\) 距為 \(1\) 且與 \(L_2\) 相切，求弦 \(\overline{AB}\) 長。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>\(L_1: mx-y+(1-3m)=0\)，距原點為 \(1 \Rightarrow \frac{|1-3m|}{\sqrt{m^2+1}}=1 \Rightarrow 8m^2-6m=0 \Rightarrow m=\frac{3}{4}\)（\(m=0\) 兩線重合不合）。</div>
+        <div class="step"><div class="step-kicker">Step 02</div>\(L_2: -mx-y+(1+3m)=0\) 與圓相切，半徑 \(r = \frac{|1+9/4|}{\sqrt{9/16+1}} = \frac{13}{5}\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>\(\overline{AB} = 2\sqrt{r^2-1} = 2\cdot\frac{12}{5} = \mathbf{\frac{24}{5}}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u3-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 3.2</div>
+      <span>112 學測 #15</span>
+      <span class="ledger-tag">穩均核心</span>
+    </div>
+    <div class="ledger-body">
+      <h4>共線外分點與向量垂直</h4>
+      <div class="prob">\(\vec{OA}\perp\vec{OB}\)，\(C, D\) 在直線 \(AB\) 上滿足 \(\vec{OC}=\frac{3}{5}\vec{OA}+\frac{2}{5}\vec{OB}\)、\(3\overline{AD}=8\overline{BD}\) 且 \(\vec{OC}\perp\vec{OD}\)，求 \(\frac{\overline{OB}}{\overline{OA}}\)。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>若 \(D\) 在線段內則係數全正無法與 \(\vec{OC}\) 垂直，故 \(D\) 在 \(AB\) 外側，\(\vec{OD}=-\frac{3}{5}\vec{OA}+\frac{8}{5}\vec{OB}\)。</div>
+        <div class="step"><div class="step-kicker">Step 02</div>展開內積 \(\vec{OC}\cdot\vec{OD}=0\)（因 \(\vec{OA}\cdot\vec{OB}=0\)）：\(-\frac{9}{25}\overline{OA}^2 + \frac{16}{25}\overline{OB}^2 = 0\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>\(16\overline{OB}^2 = 9\overline{OA}^2 \implies \frac{\overline{OB}}{\overline{OA}} = \mathbf{\frac{3}{4}}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u3-3">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 3.3</div>
+      <span>115 學測 #6</span>
+      <span class="ledger-tag accent">共線陷阱</span>
+    </div>
+    <div class="ledger-body">
+      <h4>直線上構成等腰三角形之點數</h4>
+      <div class="prob">平面上有 \(A(2,-2), B(-1,2)\)，試問直線 \(y=-6\) 上有多少個點 \(C\) 使 \(\triangle ABC\) 為等腰三角形？</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>\(\overline{AB}=5\)。(1) 中垂線不水平，交 \(y=-6\) 於 1 點；(2) 以 \(A\) 為圓心半徑 \(5\) 之圓交於 \((5,-6)\) 與 \((-1,-6)\)；(3) \(B\) 到 \(y=-6\) 距為 \(8&gt;5\) 無交點。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>檢驗共線：\(\vec{BA}=(3,-4)\)，\(\vec{AC_1}=(5-2,-6+2)=(3,-4)\)，故 \(C_1(5,-6)\) 與 \(A, B\) 三點共線須剔除！僅剩 <strong>2 個</strong>合法點，選 <strong>(2)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u3-sec-7" data-stage="exams" data-toc="隨堂自我檢測">七、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u3-1" data-unit="直線與圓">
+    <div class="quiz-tag">QUIZ 3.1 ・ 點到直線距離</div>
+    <p class="q">坐標平面上，點 \(P(1,2)\) 到直線 \(L: 3x + 4y - 26 = 0\) 的距離為何？</p>
+    <ol class="opts">
+      <li>\(2\)</li>
+      <li data-ok>\(3\)</li>
+      <li>\(4\)</li>
+      <li>\(5\)</li>
+    </ol>
+    <div class="why">\(d = \frac{|3(1)+4(2)-26|}{\sqrt{3^2+4^2}} = \frac{15}{5} = 3\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u3-2" data-unit="平面向量">
+    <div class="quiz-tag">QUIZ 3.2 ・ 向量長度</div>
+    <p class="q">已知平面向量 \(\vec{a}=(3,4)\)、\(\vec{b}=(-1,2)\)，試問 \(|\vec{a}-\vec{b}|\) 之值為何？</p>
+    <ol class="opts">
+      <li>\(\sqrt{10}\)</li>
+      <li>\(4\)</li>
+      <li data-ok>\(2\sqrt{5}\)</li>
+      <li>\(5\)</li>
+    </ol>
+    <div class="why">\(\vec{a}-\vec{b} = (4,2)\)，長度 \(\sqrt{4^2+2^2} = \sqrt{20} = 2\sqrt{5}\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u3-3" data-unit="直線與圓">
+    <div class="quiz-tag">QUIZ 3.3 ・ 圓一般式與直線相切條件</div>
+    <p class="q">已知方程式 \(x^2 + y^2 - 6x + 4y + k = 0\) 代表一個半徑為 \(3\) 的圓，試問實數 \(k\) 之值為何？</p>
+    <ol class="opts">
+      <li>\(-4\)</li>
+      <li data-ok>\(4\)</li>
+      <li>\(10\)</li>
+      <li>\(13\)</li>
+    </ol>
+    <div class="why">配方為 \((x-3)^2 + (y+2)^2 = 9 + 4 - k = 13 - k\)。因為半徑為 \(3\)，所以 \(13-k = 3^2 = 9 \implies k = 4\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u3-4" data-unit="平面向量">
+    <div class="quiz-tag">QUIZ 3.4 ・ 向量正射影長</div>
+    <p class="q">已知 \(\vec{u}=(5,1)\)、\(\vec{v}=(3,4)\)，試問 \(\vec{u}\) 在 \(\vec{v}\) 方向上的正射影長度為何？</p>
+    <ol class="opts">
+      <li>\(\frac{19}{25}\)</li>
+      <li>\(3\)</li>
+      <li data-ok>\(\frac{19}{5}\)</li>
+      <li>\(5\)</li>
+    </ol>
+    <div class="why">正射影長 \(= \frac{|\vec{u}\cdot\vec{v}|}{|\vec{v}|} = \frac{|5\cdot 3 + 1\cdot 4|}{\sqrt{3^2+4^2}} = \frac{19}{5}\)。</div>
+  </div>
+</section>

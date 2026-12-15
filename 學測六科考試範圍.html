@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>學測六科考試範圍整理（108 課綱・115 學年度起適用）— 學測六科複習全書</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f7f5f0;
+  --surface: #eeebe4;
+  --ink: #141413;
+  --ink2: #5c5850;
+  --ink3: #868178;
+  --rule: #d5d0c5;
+  --accent: #b5382a;
+  --accent-soft: rgba(181, 56, 42, 0.08);
+  --font-serif: "Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
+  --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #111110;
+  --surface: #1b1a18;
+  --ink: #edeae4;
+  --ink2: #a5a096;
+  --ink3: #757168;
+  --rule: #2d2b27;
+  --accent: #e05a47;
+  --accent-soft: rgba(224, 90, 71, 0.12);
+}
+
+* { box-sizing: border-box; }
+
+html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 15.5px;
+  line-height: 1.76;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  background: var(--bg);
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Sticky Top Editorial Navigation Bar */
+.portal-bar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--bg);
+  border-bottom: 1px solid var(--ink);
+}
+.portal-bar-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 10px 28px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 18px;
+}
+.bar-brand {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--ink);
+}
+.bar-brand-code {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}
+.bar-brand-title {
+  font-family: var(--font-serif);
+  font-size: 16.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.bar-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 16px;
+}
+.bar-nav a {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink2);
+  text-decoration: none;
+  padding: 3px 0;
+  border-bottom: 1px solid transparent;
+  white-space: nowrap;
+}
+.bar-nav a:hover, .bar-nav a.active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.bar-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.iconbtn {
+  border: 1px solid var(--rule);
+  background: transparent;
+  color: var(--ink);
+  border-radius: 0;
+  padding: 5px 11px;
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.iconbtn:hover { border-color: var(--ink); }
+
+.wrap {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 36px 28px 80px;
+}
+
+.kicker {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(28px, 3.6vw, 42px);
+  line-height: 1.15;
+  margin: 0 0 12px;
+  letter-spacing: -0.02em;
+}
+h2 {
+  font-family: var(--font-serif);
+  font-size: 23px;
+  margin: 48px 0 10px;
+  padding-top: 16px;
+  border-top: 2px solid var(--ink);
+  line-height: 1.25;
+  scroll-margin-top: 66px;
+}
+h3 {
+  font-family: var(--font-serif);
+  font-size: 17.5px;
+  margin: 26px 0 8px;
+  line-height: 1.3;
+}
+p { margin: 8px 0; }
+.lead {
+  margin: 0 0 16px;
+  color: var(--ink2);
+  font-size: 15.5px;
+  max-width: 68ch;
+  line-height: 1.72;
+}
+.sec-sub {
+  margin: 0 0 16px;
+  color: var(--ink2);
+  font-size: 14.5px;
+  max-width: 78ch;
+}
+
+/* Masthead */
+.masthead-split {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: 36px;
+  padding-bottom: 24px;
+  border-bottom: 2px solid var(--ink);
+  margin-bottom: 20px;
+  align-items: end;
+}
+.stat-ledger {
+  border-top: 1px solid var(--ink);
+}
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.stat-row .slabel { font-size: 13px; color: var(--ink2); }
+.stat-row .sval {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 700;
+  text-align: right;
+}
+.stat-row .sval.accent { color: var(--accent); }
+
+/* Quick Filter / Anchor Strip */
+.anchor-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 24px;
+}
+.anchor-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.tbtn {
+  border: 1px solid var(--rule);
+  background: transparent;
+  color: var(--ink2);
+  border-radius: 0;
+  padding: 5px 12px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+.tbtn:hover { border-color: var(--ink); color: var(--ink); }
+.tbtn.on {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg);
+}
+
+/* Editorial Tables */
+.tblwrap {
+  overflow-x: auto;
+  margin: 14px 0 24px;
+  max-width: 100%;
+}
+table.tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.tbl th, .tbl td {
+  padding: 11px 12px;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.68;
+}
+.tbl th {
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+  background: var(--surface);
+}
+.tbl td.num, .tbl th.num {
+  text-align: right;
+  white-space: nowrap;
+}
+.tbl td.nowrap { white-space: nowrap; }
+.tbl a.cell-link {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid var(--ink3);
+  white-space: nowrap;
+}
+.tbl a.cell-link:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.tbl .cell-sub {
+  display: block;
+  font-size: 12px;
+  color: var(--ink2);
+  margin-top: 2px;
+}
+
+/* Two-Column Editorial Concept List */
+.concept-list {
+  border-top: 2px solid var(--ink);
+  margin: 14px 0 20px;
+}
+.concept-row {
+  display: grid;
+  grid-template-columns: 188px minmax(0, 1fr);
+  gap: 24px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--rule);
+  align-items: start;
+}
+.concept-term {
+  font-family: var(--font-serif);
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.45;
+  padding-top: 2px;
+}
+.concept-term .kicker-sub {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  margin-bottom: 3px;
+}
+.concept-desc { min-width: 0; line-height: 1.78; }
+.concept-desc ul {
+  margin: 6px 0;
+  padding-left: 20px;
+}
+.concept-desc li { margin: 5px 0; }
+
+/* Canonical 15 Texts Grid */
+.canon-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px 18px;
+  margin-top: 8px;
+  padding: 12px 14px;
+  background: var(--surface);
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  font-size: 13.5px;
+}
+.canon-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  border-bottom: 1px dotted var(--rule);
+  padding: 3px 0;
+}
+.canon-era {
+  font-size: 11.5px;
+  color: var(--ink2);
+  white-space: nowrap;
+}
+
+/* Boundary Callout Box */
+.boundary-box {
+  background: var(--surface);
+  border-top: 2px solid var(--accent);
+  border-bottom: 1px solid var(--rule);
+  padding: 14px 18px;
+  margin: 14px 0 18px;
+}
+.boundary-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.boundary-box p, .boundary-box ul {
+  margin: 6px 0;
+  font-size: 14px;
+  line-height: 1.72;
+}
+.boundary-box ul { padding-left: 20px; }
+
+/* Action Row */
+.panel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  border-radius: 0;
+  padding: 7px 14px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn:hover { background: var(--surface); }
+.btn.primary { background: var(--ink); color: var(--bg); }
+.btn.primary:hover { opacity: 0.88; }
+.btn.accent { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+.btn.accent:hover { opacity: 0.88; }
+
+.scope-section.is-hidden { display: none; }
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em;
+  background: var(--surface);
+  padding: 1px 5px;
+  border: 1px solid var(--rule);
+}
+
+/* Footer */
+.portal-foot {
+  margin-top: 56px;
+  padding-top: 18px;
+  border-top: 2px solid var(--ink);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px 24px;
+  font-size: 13px;
+  color: var(--ink2);
+}
+.portal-foot a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--rule);
+}
+.portal-foot a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+@media (max-width: 920px) {
+  .portal-bar { position: static; }
+  .portal-bar-inner { padding: 10px 16px; }
+  .wrap { padding: 24px 16px 64px; }
+  .masthead-split, .concept-row { grid-template-columns: 1fr; gap: 12px; }
+  .canon-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .canon-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<header class="portal-bar">
+  <div class="portal-bar-inner">
+    <a class="bar-brand" href="./index.html">
+      <span class="bar-brand-code">GSAT 112–115</span>
+      <span class="bar-brand-title">學測六科複習全書總站</span>
+    </a>
+    <nav class="bar-nav" aria-label="總站頁面導覽">
+      <a href="./index.html">總目錄首頁</a>
+      <a href="./學測四年命題分析.html">四年命題分析</a>
+      <a href="./學測六科考試範圍.html" class="active">考試範圍整理</a>
+      <a href="./學測官方連結清單.html">官方連結清單</a>
+    </nav>
+    <div class="bar-tools">
+      <button type="button" class="iconbtn" id="themeBtn" aria-label="切換深淺色紙面">切換紙面</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <section class="masthead-split">
+    <div>
+      <div class="kicker">108 CURRICULUM SYLLABUS BOUNDARY ・ 115 學年度起適用最新規格</div>
+      <h1>學測六科考試範圍整理</h1>
+      <p class="lead">依據大學入學考試中心公布之「108 課綱學科能力測驗考試說明」（含 115 學年度起適用英文科新制），整理國文、英文、數學 A、數學 B、社會、自然六科的部定必修測驗範圍、題型結構，以及明確排除之超綱邊界。</p>
+    </div>
+    <div class="stat-ledger" aria-label="考試說明基準摘要">
+      <div class="stat-row">
+        <span class="slabel">適用課綱基準</span>
+        <span class="sval">108 課綱部定必修</span>
+      </div>
+      <div class="stat-row">
+        <span class="slabel">最新考制對齊</span>
+        <span class="sval accent">115 學年度起適用</span>
+      </div>
+      <div class="stat-row">
+        <span class="slabel">核心古文／英文詞彙基準</span>
+        <span class="sval">15 篇 ／ L1–L5</span>
+      </div>
+      <div class="stat-row">
+        <span class="slabel">官方原始文件對照</span>
+        <span class="sval"><a href="./學測官方連結清單.html#official-syllabus" style="color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent);">5 份考試說明 PDF →</a></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Filter & Section Jump -->
+  <div class="anchor-strip">
+    <div class="anchor-group" role="group" aria-label="依科目篩選檢視">
+      <button type="button" class="tbtn on" data-scope-filter="all">全部六科</button>
+      <button type="button" class="tbtn" data-scope-filter="chinese">國文</button>
+      <button type="button" class="tbtn" data-scope-filter="english">英文</button>
+      <button type="button" class="tbtn" data-scope-filter="math">數學 A / B 差異</button>
+      <button type="button" class="tbtn" data-scope-filter="social">社會</button>
+      <button type="button" class="tbtn" data-scope-filter="science">自然</button>
+    </div>
+    <div class="anchor-group">
+      <a class="tbtn" href="#overview-table">規格一覽表</a>
+      <a class="tbtn" href="#scope-math-diff">數 A/B 對照</a>
+    </div>
+  </div>
+
+  <!-- Overview Spec Table -->
+  <section id="overview-table">
+    <h2 style="margin-top:8px;">00 / 六科測驗架構一覽表</h2>
+    <p class="sec-sub">各科單元細項若有任何異動，一律以大考中心最新公告之「考試說明」PDF 原件為準。</p>
+    <div class="tblwrap">
+      <table class="tbl">
+        <thead>
+          <tr>
+            <th>考科</th>
+            <th>課程範圍依據</th>
+            <th class="num">時間／滿分</th>
+            <th>試卷題型與配比結構</th>
+            <th>對應說明與全書</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>國文</strong></td>
+            <td>普通型高中部定必修國語文<span class="cell-sub">含 15 篇核心古文與現代詩文</span></td>
+            <td class="num">90+90m / 100</td>
+            <td>國綜 100×0.5（單選＋多選＋混合非選約 20–28 分）＋ 國寫 50（知性 25 ＋ 情意 25）</td>
+            <td><a class="cell-link" href="#scope-chinese">看範圍</a> · <a class="cell-link" href="./chinese-study/index.html">全書</a></td>
+          </tr>
+          <tr>
+            <td><strong>英文</strong></td>
+            <td>108 課綱部定必修英語文<span class="cell-sub">詞彙表 Level 1–5（約 4,500 字）</span></td>
+            <td class="num">100m / 100</td>
+            <td>選擇 62（詞彙 10・克漏字 10・選填 10・篇章 5 選 4 占 8 分・閱讀 24）＋ 混合 10 ＋ 非選 28</td>
+            <td><a class="cell-link" href="#scope-english">看範圍</a> · <a class="cell-link" href="./english-study/index.html">全書</a></td>
+          </tr>
+          <tr>
+            <td><strong>數學 A</strong></td>
+            <td>高一共同必修 ＋ 高二數 A 類<span class="cell-sub">強調幾何空間、代數運算與三角疊合</span></td>
+            <td class="num">100m / 100</td>
+            <td>第壹部分（單選 30・多選 30・選填 25）＋ 第貳部分（混合題組 15，含非選）</td>
+            <td><a class="cell-link" href="#scope-matha">看範圍</a> · <a class="cell-link" href="./math-a-study/index.html">全書</a></td>
+          </tr>
+          <tr>
+            <td><strong>數學 B</strong></td>
+            <td>高一共同必修 ＋ 高二數 B 類<span class="cell-sub">強調圖形比例、透視與週期成長模型</span></td>
+            <td class="num">100m / 100</td>
+            <td>第壹部分（單選 35・多選 25・選填 25）＋ 第貳部分（混合題組 15，含非選）</td>
+            <td><a class="cell-link" href="#scope-mathb">看範圍</a> · <a class="cell-link" href="./math-b-study/index.html">全書</a></td>
+          </tr>
+          <tr>
+            <td><strong>社會</strong></td>
+            <td>高一、高二部定必修歷史・地理・公民<span class="cell-sub">三科均衡命題，含歷史／田野考察</span></td>
+            <td class="num">110m / 144</td>
+            <td>第壹部分選擇題（每題 2 分，無多選倒扣）＋ 第貳部分混合／非選約占 20–30%（約 32–36 分）</td>
+            <td><a class="cell-link" href="#scope-social">看範圍</a> · <a class="cell-link" href="./social-study/index.html">全書</a></td>
+          </tr>
+          <tr>
+            <td><strong>自然</strong></td>
+            <td>部定必修物理・化學・生物・地科<span class="cell-sub">含「探究與實作」，共 12 學分</span></td>
+            <td class="num">110m / 128</td>
+            <td>第壹部分選擇題（約 32–36 題，72 分）＋ 第貳部分混合／非選擇題組（約 6 大題，56 分）</td>
+            <td><a class="cell-link" href="#scope-science">看範圍</a> · <a class="cell-link" href="./natural-science-study/index.html">全書</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 01 Chinese -->
+  <section class="scope-section" id="scope-chinese" data-scope-group="chinese">
+    <h2>01 / 國文（國綜 100×0.5 ＋ 國寫 50，各占 50%）</h2>
+    <p class="sec-sub">普通型高級中等學校部定必修國語文課程，兼顧文言文與白話文、古典文學與現代文學，採國綜與國寫分節施測。</p>
+
+    <div class="concept-list">
+      <div class="concept-row">
+        <div class="concept-term"><span class="kicker-sub">COMPREHENSIVE</span>國綜知識面向</div>
+        <div class="concept-desc">涵蓋字形、字音、字義、語詞與成語運用、語法結構與虛詞判讀、修辭與表現手法、重要文學家與作品體類流派、以及學術思想與文化知識。</div>
+      </div>
+      <div class="concept-row">
+        <div class="concept-term"><span class="kicker-sub">READING</span>國綜文本面向</div>
+        <div class="concept-desc">強調五大閱讀能力層次：訊息檢索與擷取、文意理解比較分析與統整、內容延伸與反思、形式推究，以及文學文化詮釋與鑑賞。題型包含單選、多選與混合題組（非選擇約 20–28 分）。</div>
+      </div>
+      <div class="concept-row">
+        <div class="concept-term"><span class="kicker-sub">15 CANON TEXTS</span>108 課綱 15 篇推薦選文</div>
+        <div class="concept-desc">
+          部定必修推薦選文作為文言閱讀與文化素養之共同核心材料（共 15 篇）：
+          <div class="canon-grid">
+            <div class="canon-item"><span>〈燭之武退秦師〉</span><span class="canon-era">左傳</span></div>
+            <div class="canon-item"><span>〈大同與小康〉</span><span class="canon-era">禮記</span></div>
+            <div class="canon-item"><span>〈諫逐客書〉</span><span class="canon-era">李斯</span></div>
+            <div class="canon-item"><span>〈鴻門宴〉</span><span class="canon-era">史記</span></div>
+            <div class="canon-item"><span>〈出師表〉</span><span class="canon-era">諸葛亮</span></div>
+            <div class="canon-item"><span>〈桃花源記〉</span><span class="canon-era">陶淵明</span></div>
+            <div class="canon-item"><span>〈師說〉</span><span class="canon-era">韓愈</span></div>
+            <div class="canon-item"><span>〈虯髯客傳〉</span><span class="canon-era">杜光庭</span></div>
+            <div class="canon-item"><span>〈赤壁賦〉</span><span class="canon-era">蘇軾</span></div>
+            <div class="canon-item"><span>〈項脊軒志〉</span><span class="canon-era">歸有光</span></div>
+            <div class="canon-item"><span>〈晚遊六橋待月記〉</span><span class="canon-era">袁宏道</span></div>
+            <div class="canon-item"><span>〈勞山道士〉</span><span class="canon-era">蒲松齡</span></div>
+            <div class="canon-item"><span>〈勸和論〉</span><span class="canon-era">鄭用錫</span></div>
+            <div class="canon-item"><span>〈鹿港乘桴記〉</span><span class="canon-era">洪繻</span></div>
+            <div class="canon-item"><span>〈畫菊自序〉</span><span class="canon-era">張李德和</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="concept-row">
+        <div class="concept-term"><span class="kicker-sub">WRITING</span>國寫（知性 ＋ 情意）</div>
+        <div class="concept-desc">全為非選擇寫作，分兩大題、各 25 分：<strong>知性題</strong>測驗文字與圖表解讀、歸納分析（如 80 字摘要）與提出見解（400 字短文）；<strong>情意題</strong>測驗生活經驗感知、意象聯想與抒情敘事能力。</div>
+      </div>
+    </div>
+
+    <div class="boundary-box">
+      <div class="boundary-label">108 課綱命題邊界提醒</div>
+      <p>大考國文不再以舊課綱「三十篇古文」作為命題默認前提，已移出之選文（如〈臺灣通史序〉等）不會作為記憶背誦考點；課外文言文重在以 15 篇建立之語感與虛詞句式進行遷移判讀。</p>
+    </div>
+
+    <div class="panel-actions">
+      <a class="btn primary" href="./chinese-study/index.html">進入國文複習全書 →</a>
+      <a class="btn" href="./學測四年命題分析.html#chinese">查看四年命題分析</a>
+      <a class="btn" href="./學測官方連結清單.html#official-syllabus">官方考試說明 PDF</a>
+    </div>
+  </section>
+
+  <!-- 02 English -->
+  <section class="scope-section" id="scope-english" data-scope-group="english">
+    <h2>02 / 英文（115 學年度起適用新制）</h2>
+    <p class="sec-sub">範圍為 108 課綱普通型高中部定必修英語文課程；自 115 學年度起，篇章結構正式改為「5 選 4」（5 個選項選填 4 個空格）。</p>
+
+    <div class="concept-list">
+      <div class="concept-row">
+        <div class="concept-term"><span class="kicker-sub">VOCABULARY</span>詞彙級別基準</div>
+        <div class="concept-desc">依據大考中心「高中英文參考詞彙表」<strong>Level 1–5（約 4,500 字）</strong>為主；閱讀測驗偶爾出現 Level 6 單字，皆可由上下文線索或構詞推測詞義。非選擇中譯英之核心拼字集中於 Level 1–4。</div>
+      </div>
+      <div class="concept-row">
+        <div class="concept-term"><span class="kicker-sub">OBJECTIVE (62 PTS)</span>選擇題五大題型</div>
+        <div class="concept-desc">
+          <ul>
+            <li><strong>詞彙題（10 題，10 分）</strong>：測驗字義辨析、詞性結構與常見搭配詞（近年穩定維持 3 名詞＋3 動詞＋3 形容詞＋1 副詞）。</li>
+            <li><strong>綜合測驗／克漏字（2 篇共 10 題，10 分）</strong>：結合單字搭配、片語介系詞、轉折語與核心句型文法。</li>
+            <li><strong>文意選填（1 篇 10 格，10 分）</strong>：10 選 10，透過詞性判斷與前後文意鎖定選項。</li>
+            <li><strong>篇章結構（1 篇 4 格，8 分）</strong>：<strong>115 學年度起為 5 選 4</strong>，多出 1 個語意干擾句，考驗段落主旨與代詞銜接。</li>
+            <li><strong>閱讀測驗（3 篇共 12 題，24 分）</strong>：單選 2 分／題，涵蓋推論、細節比對、圖表判讀與主旨標題。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="concept-row">
+        <div class="concept-term"><span class="kicker-sub">HYBRID &amp; WRITING (38 PTS)</span>混合題與非選擇題</div>
+        <div class="concept-desc"><strong>混合題（10 分）</strong>結合閱讀文本與選擇／詞形變化填空／簡答；<strong>非選擇題（28 分）</strong>包含中譯英 2 單句（8 分）與引導式英文作文（20 分，至少 120 字，通常為兩段式敘述與評析）。</div>
+      </div>
+    </div>
+
+    <div class="panel-actions">
+      <a class="btn primary" href="./english-study/index.html">進入英文複習全書 →</a>
+      <a class="btn" href="./學測四年命題分析.html#english">查看四年命題分析</a>
+      <a class="btn" href="./學測官方連結清單.html#official-syllabus">官方考試說明 PDF</a>
+    </div>
+  </section>
+
+  <!-- 03 Math A -->
+  <section class="scope-section" id="scope-matha" data-scope-group="math">
+    <h2>03 / 數學 A（高一共同必修 ＋ 高二數 A 類）</h2>
+    <p class="sec-sub">面向理工、醫農、資訊與重視高階數學推演之學群。試卷採第壹部分（約 80–85%：單選 30・多選 30・選填 25）＋ 第貳部分（混合題組 15 分含非選）。</p>
+
+    <div class="concept-list">
+      <div class="concept-row">
+        <div class="concept-term"><span class="kicker-sub">GRADE 10 COMMON</span>高一共同必修（數 A / B 共用）</div>
+        <div class="concept-desc">
+          <ul>
+            <li><strong>數與量</strong>：實數系、雙重根號與絕對值不等式、指對數運算與科學記號、數列與級數（等差等比與遞迴關係）、簡易邏輯與充分必要條件。</li>
+            <li><strong>代數與函數</strong>：乘法公式與多項式除法（餘式・因式定理）、一次・二次・三次函數圖形與對稱中心、多項式不等式。</li>
+            <li><strong>幾何</strong>：直線方程式與對稱點、圓方程式與切線判別、廣義角與極坐標、正弦與餘弦定理及三角測量。</li>
+            <li><strong>機率與統計</strong>：集合與排容、一維與二維數據分析（迴歸直線與相關係數）、排列組合計數、古典機率與期望值。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="concept-row">
+        <div class="concept-term"><span class="kicker-sub">GRADE 11 MATH A</span>高二數學 A 專屬單元</div>
+        <div class="concept-desc">
+          <ul>
+            <li><strong>三角函數進階</strong>：弧度量、週期性與圖形伸縮平移、和差角／倍半角公式、正餘弦函數疊合。</li>
+            <li><strong>指數與對數函數</strong>：函數圖形、凹向與單調性比較、對數不等式與科學應用。</li>
+            <li><strong>平面與空間向量</strong>：平面向量內積與正射影、空間坐標與向量運算、空間外積與三階行列式、空間平面與直線方程式、點面距與投影。</li>
+            <li><strong>矩陣與機率</strong>：矩陣運算、線性變換（旋轉・鏡射・伸縮與面積縮放比）、轉移矩陣、三元一次聯立方程組、條件機率與貝氏定理。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel-actions">
+      <a class="btn primary" href="./math-a-study/index.html">進入數 A 複習全書 →</a>
+      <a class="btn" href="./學測四年命題分析.html#matha">查看四年命題分析</a>
+      <a class="btn" href="./學測官方連結清單.html#official-syllabus">官方考試說明 PDF</a>
+    </div>
+  </section>
+
+  <!-- 04 Math B -->
+  <section class="scope-section" id="scope-mathb" data-scope-group="math">
+    <h2>04 / 數學 B（高一共同必修 ＋ 高二數 B 類）</h2>
+    <p class="sec-sub">面向人文、法商、設計與跨領域應用學群。第壹部分為單選 35・多選 25・選填 25，第貳部分為混合題組 15 分，著重生活建模與空間直觀。</p>
+
+    <div class="concept-list">
+      <div class="concept-row">
+        <div class="concept-term"><span class="kicker-sub">GRADE 10 COMMON</span>高一共同必修</div>
+        <div class="concept-desc">與數學 A 完全相同（實數指對數、數列遞迴、多項式與三次函數、直線與圓、基礎三角比、數據分析與古典機率）。</div>
+      </div>
+      <div class="concept-row">
+        <div class="concept-term"><span class="kicker-sub">GRADE 11 MATH B</span>高二數學 B 專屬單元</div>
+        <div class="concept-desc">
+          <ul>
+            <li><strong>週期與按比例成長模型</strong>：弧度量與正弦／餘弦週期模型（如潮汐、摩天輪）、自然指數底數 <code>e</code>、自然對數 <code>ln</code> 與連續複利成長模型。</li>
+            <li><strong>空間概念與圓錐曲線</strong>：空間直線與平面垂直平行判定、球面經緯度與大圓／小圓弧長、單點透視消失點與比例、直圓錐截痕（圓・橢圓・拋物線・雙曲線之幾何判別）。</li>
+            <li><strong>平面向量與比例</strong>：平面向量運算、分點公式、黃金比例與圖形縮放比例。</li>
+            <li><strong>矩陣表格與不確定性</strong>：矩陣與資料表格處理、轉移矩陣、條件機率、獨立事件、貝氏定理、2×2 列聯表與文氏圖判讀。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel-actions">
+      <a class="btn primary" href="./math-b-study/index.html">進入數 B 複習全書 →</a>
+      <a class="btn" href="./學測四年命題分析.html#mathb">查看四年命題分析</a>
+      <a class="btn" href="./學測官方連結清單.html#official-syllabus">官方考試說明 PDF</a>
+    </div>
+  </section>
+
+  <!-- Math A vs B Diff & Out-of-Scope Gate -->
+  <section class="scope-section" id="scope-math-diff" data-scope-group="math">
+    <h2>04-B / 數 A 與數 B 差異對照及 108 課綱防超綱邊界</h2>
+    <p class="sec-sub">準備時務必區分高二 A／B 類專屬分支，並避開舊 99 課綱已刪除或屬於高三選修的內容，把時間留在真正會考的核心觀念。</p>
+
+    <div class="tblwrap">
+      <table class="tbl">
+        <thead>
+          <tr>
+            <th>主題領域</th>
+            <th>數學 A 專屬重點</th>
+            <th>數學 B 專屬重點</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>三角與週期</strong></td>
+            <td>和差角・二倍角・半角公式・正餘弦函數疊合</td>
+            <td>正弦週期函數圖形與參數意義（不考和差角、疊合與倍半角公式）</td>
+          </tr>
+          <tr>
+            <td><strong>指數與對數</strong></td>
+            <td>指對數函數圖形性質、對數方程式與不等式</td>
+            <td>按比例成長模型、連續複利、<code>e</code> 與自然對數 <code>ln</code></td>
+          </tr>
+          <tr>
+            <td><strong>空間幾何</strong></td>
+            <td>空間向量坐標化、外積、三階行列式、空間平面與直線方程式</td>
+            <td>空間概念直觀、球面經緯線與大圓弧長、單點透視、直圓錐截痕（不考外積與空間直線平面方程）</td>
+          </tr>
+          <tr>
+            <td><strong>矩陣應用</strong></td>
+            <td>平面線性變換（旋轉・鏡射・伸縮面積比）、三元一次聯立與高斯消去</td>
+            <td>矩陣表示資料表格、轉移矩陣基本計算（不考高斯消去與三階行列式）</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="boundary-box">
+      <div class="boundary-label">108 課綱明確不考之超綱禁區（數 A / 數 B 共通防線）</div>
+      <ul>
+        <li><strong>舊課綱已刪或高三選修內容</strong>：複數與虛根成對定理、勘根定理、牛頓一次因式檢驗法、拉格朗日插值多項式、無窮等比級數、線性規劃、重複組合（H）、圓錐曲線標準式焦距離心率計算（僅數 B 考直圓錐截痕圖形辨識）、以及複數平面與微積分。</li>
+        <li><strong>記號與定理邊界</strong>：高一數列級數不考 <code>Σ</code> 記號；三角函數僅考 <code>sin</code>、<code>cos</code>、<code>tan</code>（不考 <code>sec</code>、<code>csc</code>、<code>cot</code>）；平面幾何不以「托勒密定理」等超綱公式命題。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 05 Social -->
+  <section class="scope-section" id="scope-social" data-scope-group="social">
+    <h2>05 / 社會（歷史・地理・公民與社會，三科均衡）</h2>
+    <p class="sec-sub">範圍為高一、高二部定必修之歷史、地理、公民與社會（110 分鐘，滿分 144 分），無多選扣分，非選擇題（填充、簡答、繪圖或製表）約占 20–30%。</p>
+
+    <div class="concept-list">
+      <div class="concept-row">
+        <div class="concept-term"><span class="kicker-sub">HISTORY</span>歷史科必修主題</div>
+        <div class="concept-desc">涵蓋「如何認識過去」、臺灣史（多元族群社會形成、經濟文化多樣性、現代國家形塑）、中國與東亞（國家與社會、人群移動與交流、現代化歷程、臺灣與世界）、世界史（歐洲文化與現代世界、文化交會與多元世界、世界變遷與現代性），以及歷史考察（一）（二）（三）。</div>
+      </div>
+      <div class="concept-row">
+        <div class="concept-term"><span class="kicker-sub">GEOGRAPHY</span>地理科必修主題</div>
+        <div class="concept-desc">涵蓋「地理技能」（地圖判讀、GIS 空間分析與統計圖表）、「地理系統」（氣候・地形・水文・人口・都市・農業與工業區位）、「地理視野」（臺灣・東亞・東南亞・歐美與全球化地緣互動）以及「田野實察」。</div>
+      </div>
+      <div class="concept-row">
+        <div class="concept-term"><span class="kicker-sub">CIVICS &amp; SOCIETY</span>公民與社會必修主題</div>
+        <div class="concept-desc">涵蓋「公民身分認同及社群」、「社會生活的組織及制度」（憲政體制・選舉・民刑法與經濟供需市場貿易）、「社會的運作、治理及參與實踐」（公共財・外部性・政府失靈・勞動與分配），以及「民主社會的理想及現實」。</div>
+      </div>
+    </div>
+
+    <div class="boundary-box">
+      <div class="boundary-label">108 課綱與現行法制檢核邊界</div>
+      <p>學測社會僅以高一、二部定必修為範圍，不包含高三「選修歷史／選修地理／選修公民與社會」專屬深化章節。公民法律部分一律依現行制度命題（例如<strong>民法 18 歲成年</strong>、<strong>憲法訴訟法與憲法法庭</strong>），不再使用舊法名詞（如 20 歲成年、大法官會議、禁治產等）。</p>
+    </div>
+
+    <div class="panel-actions">
+      <a class="btn primary" href="./social-study/index.html">進入社會複習全書 →</a>
+      <a class="btn" href="./學測四年命題分析.html#social">查看四年命題分析</a>
+      <a class="btn" href="./學測官方連結清單.html#official-syllabus">官方考試說明 PDF</a>
+    </div>
+  </section>
+
+  <!-- 06 Science -->
+  <section class="scope-section" id="scope-science" data-scope-group="science">
+    <h2>06 / 自然（必修物・化・生・地科 ＋ 探究與實作）</h2>
+    <p class="sec-sub">範圍為高一、高二部定必修物理、化學、生物、地球科學及跨科「探究與實作」，合計 12 學分。第壹部分選擇題約 32–36 題（72 分），第貳部分混合／非選題組約 6 大題（56 分），總分 128 分。</p>
+
+    <div class="concept-list">
+      <div class="concept-row">
+        <div class="concept-term"><span class="kicker-sub">INQUIRY &amp; PRACTICE</span>探究與實作四大能力</div>
+        <div class="concept-desc">官方考試說明並未以繁瑣細目表框限題目，而是強調透過科學文本與數據圖表，評量「<strong>發現問題 → 規劃與研究 → 論證與建模 → 表達與分享</strong>」四階段科學素養，跨科情境常並陳多個自然領域概念。</div>
+      </div>
+      <div class="concept-row">
+        <div class="concept-term"><span class="kicker-sub">PHYSICS</span>必修物理核心主題</div>
+        <div class="concept-desc">物理量與 SI 基本單位、運動學與牛頓運動定律、克卜勒行星定律與萬有引力、能量守恆與熱能轉換、波的反射・折射・干涉繞射、電磁感應・電磁波譜與用電安全、原子模型與核反應質能互換。</div>
+      </div>
+      <div class="concept-row">
+        <div class="concept-term"><span class="kicker-sub">CHEMISTRY</span>必修化學核心主題</div>
+        <div class="concept-desc">物質分類與分離純化、原子結構與週期表趨勢、道耳頓原子說・莫耳與化學計量、反應熱（吸熱／放熱）、溶液濃度與酸鹼概念（pH 判讀）、氧化還原與生活化學（有機與生化高分子）。</div>
+      </div>
+      <div class="concept-row">
+        <div class="concept-term"><span class="kicker-sub">BIOLOGY</span>必修生物核心主題</div>
+        <div class="concept-desc">細胞構造・光合與呼吸作用、有絲與減數分裂、花與生殖構造、孟德爾遺傳法則與性聯遺傳、中心法則與生物技術基本原理、演化證據與親緣關係樹、生物多樣性與人類活動對生態永續的影響。</div>
+      </div>
+      <div class="concept-row">
+        <div class="concept-term"><span class="kicker-sub">EARTH SCIENCE</span>必修地球科學核心主題</div>
+        <div class="concept-desc">宇宙組織尺度・星等與光譜天文觀測、板塊運動・地震與地層相對年代判定、大氣結構與天氣系統（鋒面與颱風）、海洋環流・聖嬰與潮汐海岸變化、氣候變遷與環境永續。</div>
+      </div>
+    </div>
+
+    <div class="boundary-box">
+      <div class="boundary-label">必修與高三選修邊界提醒</div>
+      <p>自然科僅測驗部定必修深度，不要求高三選修量化推導與繁複計算：例如不考微積分推導（<code>∫</code>）、馬克士威方程、混成軌域（<code>sp³</code>）、能斯特方程、溶度積 <code>Ksp</code> 計算、酸鹼滴定突躍與緩衝溶液計算、克氏循環與電子傳遞鏈個別酵素複合物細節。</p>
+    </div>
+
+    <div class="panel-actions">
+      <a class="btn primary" href="./natural-science-study/index.html">進入自然複習全書 →</a>
+      <a class="btn" href="./學測四年命題分析.html#science">查看四年命題分析</a>
+      <a class="btn" href="./學測官方連結清單.html#official-syllabus">官方考試說明 PDF</a>
+    </div>
+  </section>
+
+  <footer class="portal-foot">
+    <div>
+      <strong>學測六科編輯式複習全書總站</strong> ・ 108 課綱範圍依據：大考中心官方考試說明
+    </div>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;">
+      <a href="./index.html">總目錄首頁</a>
+      <a href="./學測四年命題分析.html">四年命題分析</a>
+      <a href="./學測六科考試範圍.html">考試範圍整理</a>
+      <a href="./學測官方連結清單.html">官方連結清單</a>
+    </div>
+  </footer>
+</main>
+
+<script>
+(() => {
+  'use strict';
+
+  const PORTAL_KEY = 'gsat_portal_v1';
+  let portalState = { theme: 'light', track: 'all', examDate: '' };
+  try {
+    const saved = JSON.parse(localStorage.getItem(PORTAL_KEY) || 'null');
+    if (saved && typeof saved === 'object') {
+      portalState = { ...portalState, ...saved };
+    }
+  } catch (_) {}
+
+  function applyTheme(theme) {
+    const next = theme === 'dark' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', next);
+    portalState.theme = next;
+    try {
+      const existing = JSON.parse(localStorage.getItem(PORTAL_KEY) || 'null') || {};
+      localStorage.setItem(PORTAL_KEY, JSON.stringify({ ...existing, theme: next }));
+    } catch (_) {}
+    const btn = document.getElementById('themeBtn');
+    if (btn) btn.textContent = next === 'dark' ? '切換淺紙面' : '切換深紙面';
+  }
+
+  function applyScopeFilter(group) {
+    const target = group || 'all';
+    document.querySelectorAll('[data-scope-filter]').forEach((btn) => {
+      btn.classList.toggle('on', btn.getAttribute('data-scope-filter') === target);
+    });
+    document.querySelectorAll('.scope-section').forEach((sec) => {
+      const show = target === 'all' || sec.getAttribute('data-scope-group') === target;
+      sec.classList.toggle('is-hidden', !show);
+    });
+  }
+
+  function ensureHashVisible() {
+    const id = (location.hash || '').replace('#', '');
+    if (!id) return;
+    const el = document.getElementById(id);
+    if (!el) return;
+    const sec = el.closest('.scope-section');
+    if (sec && sec.classList.contains('is-hidden')) {
+      applyScopeFilter('all');
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    applyTheme(portalState.theme || 'light');
+    document.getElementById('themeBtn')?.addEventListener('click', () => {
+      applyTheme(portalState.theme === 'dark' ? 'light' : 'dark');
+    });
+
+    document.querySelectorAll('[data-scope-filter]').forEach((btn) => {
+      btn.addEventListener('click', () => applyScopeFilter(btn.getAttribute('data-scope-filter')));
+    });
+
+    window.addEventListener('hashchange', ensureHashVisible);
+    ensureHashVisible();
+  });
+})();
+</script>
+</body>
+</html>

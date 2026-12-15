@@ -1,0 +1,271 @@
+<section class="view" id="v-u5">
+  <!-- Type B：全寬標題 -->
+  <div class="ed-header">
+    <div class="kicker">UNIT 05 ・ 空間幾何與向量 ・ 高二 A 類核心（四年平均占比 16.2%）</div>
+    <h1>空間概念、空間向量與空間直線平面</h1>
+    <p class="lead">空間幾何在 113 與 115 兩年皆擔任 15 分混合壓軸。本單元按「核心觀念 → 辨析與打底 → 歷屆實戰與測驗」展開，從立體概念、外積體積到空間平面直線一氣呵成。</p>
+  </div>
+
+  <h2 id="u5-sec-1" data-stage="concepts" data-toc="空間概念與三垂線">一、空間線面關係、三垂線定理與正四面體</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">SPACE 5.1</span>決定平面與歪斜線</div>
+      <div class="concept-desc">
+        決定唯一平面的四條件：不共線三點、一直線與線外一點、兩相交直線、兩平行直線。
+        <div class="note-line">空間中兩直線除了平行、相交，還可能既不平行也不相交，稱為<strong>歪斜線</strong>（不共面且無交點；判夾角可平移其中一條相交再看直角）。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">3-PERP 5.2</span>三垂線定理與兩面角</div>
+      <div class="concept-desc">
+        設直線 \(PA\perp\) 平面 \(E\) 於垂足 \(A\)，平面 \(E\) 上有直線 \(L\)：
+        <div class="eq-line">\[PA \perp E \;\text{ 且 }\; AB \perp L \implies \text{斜線 } PB \perp L\]\[\text{逆定理：} PA\perp E \;\text{ 且 }\; PB\perp L \implies AB\perp L\]</div>
+        <div class="note-line">兩面角定義：兩半平面交於稜線 \(L\)，於 \(L\) 上同一點在兩面內各作垂直於 \(L\) 的兩條射線，其夾角即為兩面角（實戰常用兩平面法向量夾角餘弦求解）。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">TETRA 5.3</span>正四面體重要結論</div>
+      <div class="concept-desc">
+        設正四面體邊長為 \(a\)，四個面皆為正三角形，頂點在底面投影為重心：
+        <div class="eq-line">\[\text{高 } h = \frac{\sqrt{6}}{3}a \qquad \text{體積 } V = \frac{\sqrt{2}}{12}a^3 \qquad \text{相鄰兩側面銳兩面角 } \cos\theta = \frac{1}{3}\]</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u5-sec-2" data-stage="concepts" data-toc="坐標投影與外積體積">二、空間坐標系、內積、外積與三階行列式</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">COORD 5.4</span>投影點、對稱點與軸距</div>
+      <div class="concept-desc">
+        對空間點 \(P(x, y, z)\)：
+        <div class="note-line">• 對 \(xy\) 平面：投影 \((x,y,0)\)、對稱 \((x,y,-z)\)、到平面距 \(|z|\)。<br>• 對 \(x\) 軸：投影 \((x,0,0)\)、對稱 \((x,-y,-z)\)、到軸距 \(\sqrt{y^2+z^2}\)。<br>• 空間柯西不等式：\((a_1^2+a_2^2+a_3^2)(b_1^2+b_2^2+b_3^2) \ge (a_1b_1+a_2b_2+a_3b_3)^2\)。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">CROSS 5.5</span>外積與右手定則</div>
+      <div class="concept-desc">
+        外積同時垂直 \(\vec{u}=(x_1,y_1,z_1)\) 與 \(\vec{v}=(x_2,y_2,z_2)\)（兩向量平行則外積 \(\vec{0}\)）：
+        <div class="eq-line">\[\vec{u}\times\vec{v} = \bigl(y_1z_2-z_1y_2,\; z_1x_2-x_1z_2,\; x_1y_2-y_1x_2\bigr)\]\[\vec{u}\times\vec{v} = -(\vec{v}\times\vec{u})\]</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">VOLUME 5.6</span>面積與三階行列式體積</div>
+      <div class="concept-desc">
+        <div class="eq-line">\[\text{平行四邊形面積} = |\vec{u}\times\vec{v}|\]\[\text{平行六面體體積} = \bigl|\vec{w}\cdot(\vec{u}\times\vec{v})\bigr| = \bigl|\det([\vec{u}\;\vec{v}\;\vec{w}])\bigr|\]</div>
+        <div class="note-line">三角形面積 \(=\frac{1}{2}|\vec{u}\times\vec{v}|\)；四角錐體積 \(=\frac{1}{3}\text{底}\times\text{高}\)；四面體體積 \(=\frac{1}{6}|\vec{w}\cdot(\vec{u}\times\vec{v})|\)。三向量共面 \(\iff\) 體積為 \(0\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lab" id="lab-space3d">
+    <div class="lab-head">
+      <h4>互動實驗室：可拖曳旋轉 3D 平行六面體與外積體積</h4>
+      <span style="font-size:12.5px;color:var(--ink2)">可直接拖曳畫布旋轉視角</span>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>水平旋轉角</span><span data-v="yaw">35°</span></label><input type="range" min="-180" max="180" step="2" value="35" data-k="yaw"></div>
+        <div class="ctrl-row"><label><span>俯仰角</span><span data-v="pitch">25°</span></label><input type="range" min="-80" max="80" step="2" value="25" data-k="pitch"></div>
+        <div class="ctrl-row"><label><span>高度 \(P_z\)</span><span data-v="pz">2.0</span></label><input type="range" min="0.5" max="3.5" step="0.1" value="2.0" data-k="pz"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u5-sec-3" data-stage="concepts" data-toc="空間平面與直線">三、空間平面方程式、直線參數式與距離公式</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>主題</th>
+          <th>標準表達與公式</th>
+          <th>操作步驟與考場重點</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>平面方程式</strong></td>
+          <td>\(a(x-x_0)+b(y-y_0)+c(z-z_0)=0\)<br>截距式：\(\frac{x}{p}+\frac{y}{q}+\frac{z}{r}=1\)</td>
+          <td>找出兩支平面上的方向向量作外積即得法向量 \(\vec{n}=(a,b,c)\)，再代平面上一點即成。</td>
+        </tr>
+        <tr>
+          <td><strong>點面／平行面距</strong></td>
+          <td>點面距 \(D=\frac{|ax_0+by_0+cz_0-d|}{\sqrt{a^2+b^2+c^2}}\)<br>平行面距 \(\frac{|d_1-d_2|}{\sqrt{a^2+b^2+c^2}}\)</td>
+          <td>點 \(P\) 投影點 \(H\)：設參數線 \(P + t\vec{n}\) 代入 \(E\) 解 \(t\)；對稱點 \(P + 2t\vec{n}\)。</td>
+        </tr>
+        <tr>
+          <td><strong>兩平面夾角</strong></td>
+          <td>\(\cos\theta = \frac{|\vec{n}_1\cdot\vec{n}_2|}{|\vec{n}_1||\vec{n}_2|}\)（銳夾角）</td>
+          <td>若問「鈍角」或圖形指定內角，先畫圖確認兩法向量指向同側或異側！</td>
+        </tr>
+        <tr>
+          <td><strong>空間直線表達</strong></td>
+          <td>參數式：\(x=x_0+at,\; y=y_0+bt,\; z=z_0+ct\)<br>比例式：\(\frac{x-x_0}{a}=\frac{y-y_0}{b}=\frac{z-z_0}{c}\)</td>
+          <td>兩面式轉參數式：方向向量 \(\vec{v}=\vec{n}_1\times\vec{n}_2\)，再令 \(z=0\) 找一特解點！</td>
+        </tr>
+        <tr>
+          <td><strong>點線／歪斜線距</strong></td>
+          <td>點線距：設動點 \(Q(t)\)，令 \(\vec{PQ}\cdot\vec{v}=0\) 解 \(t\)<br>歪斜線距：\(D = \frac{|\vec{PQ}\cdot(\vec{v}_1\times\vec{v}_2)|}{|\vec{v}_1\times\vec{v}_2|}\)</td>
+          <td>兩歪斜線公垂方向 \(\vec{n}=\vec{v}_1\times\vec{v}_2\)，將 \(\vec{PQ}\) 投影到 \(\vec{n}\) 上即為最短距！</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u5-sec-4" data-stage="practice" data-toc="易錯迷思辨析">四、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>判斷</th>
+          <th>常見錯誤寫法／直覺迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>空間中不平行的兩直線，延長後一定會相交於一點。</td>
+          <td><strong>[修正]</strong> 平面成立，空間不成立！空間中不平行的兩直線還可能<strong>歪斜</strong>（不在同一平面上且無交點）。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>寫空間直線方程式可以直接寫成 \(2x+3y-z=5\)。</td>
+          <td><strong>[修正]</strong> 一個三元一次式在空間中代表的是<strong>平面</strong>！空間直線必須用參數式、比例式或<strong>兩個平面聯立</strong>表示。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>\(E_1: x-2y+2z=3\) 與 \(E_2: 2x-4y+4z=10\) 距離直接算成 \(\frac{|10-3|}{\sqrt{1^2+2^2+2^2}}=\frac{7}{3}\)。</td>
+          <td><strong>[修正]</strong> 法向量係數必須先乘到完全相同！\(E_1\) 改為 \(2x-4y+4z=6\) 後，距離才是 \(\frac{|10-6|}{6}=\frac{2}{3}\)。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>外積 \(\vec{u}\times\vec{v}\) 滿足交換律，順序顛倒沒差。</td>
+          <td><strong>[修正]</strong> 外積<strong>反對稱</strong>：\(\vec{u}\times\vec{v} = -(\vec{v}\times\vec{u})\)，算右手方向時切忌搞反順序！</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u5-sec-5" data-stage="practice" data-toc="基礎打底例題">五、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u5-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 5.1</div>
+      <span>投影與對稱</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>點在平面上的投影點、對稱點與距離</h4>
+      <div class="prob">空間中已知點 \(P(2, -1, 5)\) 與平面 \(E: x + 2y - 2z = 8\)，試求 \(P\) 在平面 \(E\) 上的投影點 \(H\) 與對稱點 \(P'\) 坐標，以及距離 \(d(P, E)\)。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 過 P 沿法向量寫參數式</div>\(E\) 的法向量 \(\vec{n}=(1, 2, -2)\)。設投影點 \(H(2+t,\; -1+2t,\; 5-2t)\)，代入 \(E\)：\[(2+t) + 2(-1+2t) - 2(5-2t) = 8 \implies 9t - 10 = 8 \implies t = 2\]</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 求 H、P' 與距離</div>將 \(t=2\) 代入得投影點 <strong>\(H(4, 3, 1)\)</strong>；對稱點 \(P' = 2H - P = \mathbf{(6, 7, -3)}\)；距離 \(d(P,E) = |t||\vec{n}| = 2\sqrt{1+4+4} = \mathbf{6}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u5-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 5.2</div>
+      <span>直線與歪斜線</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>兩歪斜線公垂線最短距離標準算式</h4>
+      <div class="prob">空間中兩直線 \(L_1: \frac{x-1}{1}=\frac{y}{2}=\frac{z+1}{-1}\) 與 \(L_2: \frac{x}{2}=\frac{y-3}{1}=\frac{z}{2}\)，判別兩線是否共面，並求兩直線之間的最短距離。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 取點與方向向量求外積</div>\(L_1\) 過 \(P(1,0,-1)\)、\(\vec{v}_1=(1,2,-1)\)；\(L_2\) 過 \(Q(0,3,0)\)、\(\vec{v}_2=(2,1,2)\)。公垂法向量：\[\vec{n} = \vec{v}_1\times\vec{v}_2 = (4-(-1),\; -2-2,\; 1-4) = (5, -4, -3)\]</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 投影求距離</div>\(\vec{PQ} = (-1, 3, 1)\)，\(\vec{PQ}\cdot\vec{n} = -5 - 12 - 3 = -20 \neq 0\)，故兩線<strong>歪斜不共面</strong>！最短距離 \[D = \frac{|\vec{PQ}\cdot\vec{n}|}{|\vec{n}|} = \frac{|-20|}{\sqrt{25+16+9}} = \frac{20}{5\sqrt{2}} = \mathbf{2\sqrt{2}}\]</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u5-sec-6" data-stage="exams" data-toc="歷屆真題拆解">六、精選歷屆真題步進拆解</h2>
+
+  <div class="ledger-item" id="ex-u5-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 5.1</div>
+      <span>114 學測 #6</span>
+      <span class="ledger-tag accent">巧算秒殺</span>
+    </div>
+    <div class="ledger-body">
+      <h4>兩兩垂直向量張成的體積</h4>
+      <div class="prob">空間中三個互相垂直向量 \(\vec{u},\vec{v},\vec{w}\)，已知 \(\vec{u}-\vec{v}=(2,-1,0)\)、\(\vec{v}-\vec{w}=(-1,2,3)\)，求三向量張出之平行六面體體積。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>體積為 \(|\vec{u}||\vec{v}||\vec{w}|\)。由正交性得 \((\vec{u}-\vec{v})\cdot(\vec{v}-\vec{w}) = -|\vec{v}|^2 = -2-2+0 = -4 \implies |\vec{v}|=2\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>\(|\vec{u}|^2 = 5-4=1\)、\(|\vec{w}|^2 = 14-4=10\)，體積 \(= 1\times 2\times\sqrt{10} = \mathbf{2\sqrt{10}}\)，選 <strong>(3)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u5-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 5.2</div>
+      <span>115 學測 #18–20</span>
+      <span class="ledger-tag accent">15 分壓軸</span>
+    </div>
+    <div class="ledger-body">
+      <h4>平行六面體外積反推與最遠頂點</h4>
+      <div class="prob">平行六面體 \(PQRS-ABCD\) 中，\(\vec{AB}\times\vec{AD}=(-5,5,5)\)、\(\vec{AD}\times\vec{AP}=(-2,0,-4)\)、\(\vec{AP}\times\vec{AB}=(6,-10,-8)\)，且 \(\overline{AP}=6, B(1,2,0)\)。求：(18) 底面積；(19) 平面 \(ABCD\)；(20) 體積與距 \(A\) 最長距離。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>(18) 面積 \(= |\vec{AB}\times\vec{AD}| = \mathbf{5\sqrt{3}}\)。(19) 法向量取 \((1,-1,-1)\)，代 \(B(1,2,0)\) 得 \(\mathbf{x-y-z=-1}\)。</div>
+        <div class="step"><div class="step-kicker">Step 02</div>\(\vec{AP}\parallel (-2,0,-4)\times(6,-10,-8)=-20(2,2,-1)\)，長 \(6\) 得 \(\vec{AP}=\pm(4,4,-2)\)。體積 \(= |(4,4,-2)\cdot(-5,5,5)| = \mathbf{10}\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>取 \(\vec{AP}=(4,4,-2)\)，同理反求 \(\vec{AB}=(1,-1,2)\)、\(\vec{AD}=(2,3,-1)\)，比對七個頂點以 \(\vec{AS}=(6,7,-3)\) 最長，距離 \(\mathbf{\sqrt{94}}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u5-sec-7" data-stage="exams" data-toc="隨堂自我檢測">七、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u5-1" data-unit="空間向量">
+    <div class="quiz-tag">QUIZ 5.1 ・ 外積計算</div>
+    <p class="q">已知空間向量 \(\vec{u}=(1,2,-1)\)、\(\vec{v}=(2,-1,3)\)，試問外積 \(\vec{u}\times\vec{v}\) 為何？</p>
+    <ol class="opts">
+      <li>\((5, 5, -5)\)</li>
+      <li data-ok>\((5, -5, -5)\)</li>
+      <li>\((-5, -5, 5)\)</li>
+      <li>\((7, -5, 3)\)</li>
+    </ol>
+    <div class="why">\(x=6-1=5\)、\(y=-2-3=-5\)、\(z=-1-4=-5\)，故為 \((5,-5,-5)\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u5-2" data-unit="空間向量">
+    <div class="quiz-tag">QUIZ 5.2 ・ 平行平面距離</div>
+    <p class="q">試問兩平行平面 \(E_1: 2x - y + 2z = 3\) 與 \(E_2: 2x - y + 2z = 15\) 之間的距離為何？</p>
+    <ol class="opts">
+      <li>\(3\)</li>
+      <li data-ok>\(4\)</li>
+      <li>\(6\)</li>
+      <li>\(12\)</li>
+    </ol>
+    <div class="why">距離 \(d = \frac{|15 - 3|}{\sqrt{2^2+(-1)^2+2^2}} = \frac{12}{3} = 4\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u5-3" data-unit="空間向量">
+    <div class="quiz-tag">QUIZ 5.3 ・ 空間對稱點與軸距</div>
+    <p class="q">已知空間中點 \(P(3, -4, 12)\)，試問 \(P\) 到 \(x\) 軸的距離與 \(P\) 關於 \(xz\) 平面的對稱點坐標依序為何？</p>
+    <ol class="opts">
+      <li>\(5\)；\((-3, -4, -12)\)</li>
+      <li>\(13\)；\((-3, 4, 12)\)</li>
+      <li data-ok>\(4\sqrt{10}\)；\((3, 4, 12)\)</li>
+      <li>\(13\)；\((3, 4, -12)\)</li>
+    </ol>
+    <div class="why">點 \(P\) 到 \(x\) 軸的距離為 \(\sqrt{(-4)^2+12^2} = \sqrt{160} = 4\sqrt{10}\)；關於 \(xz\) 平面對稱時，\(y\) 變號為 \((3, 4, 12)\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u5-4" data-unit="空間向量">
+    <div class="quiz-tag">QUIZ 5.4 ・ 三向量四面體體積</div>
+    <p class="q">已知空間中 \(O(0,0,0), A(2,0,0), B(0,3,0), C(1,2,4)\)，試問四面體 \(O-ABC\) 的體積為何？</p>
+    <ol class="opts">
+      <li data-ok>\(4\)</li>
+      <li>\(6\)</li>
+      <li>\(8\)</li>
+      <li>\(24\)</li>
+    </ol>
+    <div class="why">平行六面體體積 \(= |(1,2,4)\cdot(0,0,6)| = 24\)，四面體為平行六面體的 \(\frac{1}{6}\)，故體積為 \(\frac{24}{6}=4\)。</div>
+  </div>
+</section>

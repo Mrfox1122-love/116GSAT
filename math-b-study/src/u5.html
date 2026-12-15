@@ -1,0 +1,233 @@
+<section class="view" id="v-u5">
+  <!-- Type B：全寬標題＋旁註雙欄 -->
+  <div class="ed-header">
+    <div class="kicker">UNIT 05 ・ 數 B 必考雙星（112–115 連考 4 年無一缺席 ・ 四年平均占比 11.3%）</div>
+    <h1>空間概念、經緯線球面與單點透視法</h1>
+    <p class="lead">數 B 考得最專一的就是這一章！<strong>地球經緯線大圓弧長</strong>與<strong>單點透視法消失點比例</strong>在 112–115 四年間<strong>年年各出現至少 1 題</strong>，加上牆角直角四面體，熟練這三組模型就等同握住數 B 的核心命脈。</p>
+  </div>
+
+  <h2 id="u5-sec-1" data-stage="concepts" data-toc="空間概念與坐標投影">一、空間線面關係、三垂線與空間坐標系</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">SPACE 5.1</span>決定平面與歪斜線</div>
+      <div class="concept-desc">
+        決定唯一平面的四條件：不共線三點、一直線與線外一點、兩相交直線、兩平行直線。
+        <div class="note-line">空間兩直線除平行、相交外，若既不平行也不相交（不共面且無交點）稱為<strong>歪斜線</strong>。兩面角可於稜線上各作垂直線求夾角。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">3-PERP 5.2</span>三垂線與空間點投影對稱</div>
+      <div class="concept-desc">
+        \(PA\perp\) 平面 \(E\) 於 \(A\)，且 \(E\) 上有直線 \(L\)：若 \(AB\perp L \implies PB\perp L\)（逆定理亦成立）。對空間點 \(P(x,y,z)\)：
+        <div class="eq-line">\(\text{對 } xy \text{ 平面：投影 } (x,y,0)\text{、對稱 } (x,y,-z)\text{、距 } |z|\)<br>\(\text{對 } x \text{ 軸：投影 } (x,0,0)\text{、對稱 } (x,-y,-z)\text{、距 } \sqrt{y^2+z^2}\)</div>
+        <div class="note-line"><strong>牆角直角四面體</strong>：三鄰邊 \(\overline{OA},\overline{OB},\overline{OC}\) 兩兩垂直時，體積 \(V=\frac{1}{6}\overline{OA}\cdot\overline{OB}\cdot\overline{OC}\)，再用 \(V=\frac{1}{3}\cdot\triangle ABC\cdot h\) 反求頂點到底面高 \(h\)！</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u5-sec-2" data-stage="concepts" data-toc="地球經緯與大圓劣弧">二、地球經緯線圓半徑與大圓最短路徑</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">LATITUDE 5.3</span>北緯 \(\phi\) 緯圓半徑與航程換算</div>
+      <div class="concept-desc">
+        設地球半徑為 \(R\)。所有經線皆為半徑 \(R\) 的大圓；北緯（或南緯）\(\phi\) 的緯圓平面平行赤道，其半徑縮小為：
+        <div class="eq-line">\[r_\phi = R\cos\phi \qquad \text{北緯 } \phi \text{ 緯圓周長 } = 2\pi R\cos\phi\]</div>
+        <div class="note-line">特例：北緯 \(60^\circ\) 半徑為 \(\frac{1}{2}R\)，故在北緯 \(60^\circ\) 沿緯線移動經度 \(20^\circ\) 等於在赤道移動 \(10^\circ\)。跨過國際換日線 \(180^\circ\) 時，經度差為 \((180^\circ-\lambda_1)+(180^\circ-\lambda_2)\)。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">GREAT CIRCLE 5.4</span>球面大圓最短路徑</div>
+      <div class="concept-desc">
+        球面上任意兩點的最短路徑（測地線），必是過球心 \(O\) 的<strong>大圓劣弧（半徑 \(R\)，弧長 \(R\theta\)）</strong>！
+        <div class="eq-line">\[\text{同北緯 }\phi\text{ 且經度差 }180^\circ：\text{最短路徑必過北極點，圓心角 } \theta = 2(90^\circ-\phi)\]</div>
+        <div class="note-line">若求兩空間坐標點 \(A(x_1,y_1,z_1),\; B(x_2,y_2,z_2)\) 在半徑 \(R\) 球面上的劣弧長，先用內積求圓心角 \(\cos\theta = \frac{\vec{OA}\cdot\vec{OB}}{R^2}\)，再算 \(R\theta\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lab" id="lab-globe">
+    <div class="lab-head">
+      <h4>互動實驗室：3D 球面地球儀（沿緯線距離 vs 大圓最短劣弧）</h4>
+      <div class="preset-row">
+        <button type="button" data-preset="60,20">115 #4 北緯 60°</button>
+        <button type="button" data-preset="30,180">112/114 北緯 30° 差 180°</button>
+        <button type="button" data-preset="45,90">北緯 45° 差 90°</button>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>北緯 \(\phi\)</span><span data-v="phi">60°</span></label><input type="range" min="0" max="75" step="5" value="60" data-k="phi"></div>
+        <div class="ctrl-row"><label><span>經度差 \(\Delta\lambda\)</span><span data-v="lam">90°</span></label><input type="range" min="15" max="180" step="5" value="90" data-k="lam"></div>
+        <div class="ctrl-row"><label><span>水平視角旋轉</span><span data-v="yaw">28°</span></label><input type="range" min="-180" max="180" step="2" value="28" data-k="yaw"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u5-sec-3" data-stage="concepts" data-toc="單點透視法與消失點">三、單點透視法兩大法則與消失點相似比</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">PERSPECTIVE 5.5</span>平行進深線與等高鉛直柱</div>
+      <div class="concept-desc">
+        <ol>
+          <li><strong>消失點法則</strong>：空間中所有與視線平行（沿 \(y\) 軸進深）的直線，在畫布上皆交於同一<strong>消失點 \(V(x_V, y_V)\)</strong>；因此知道畫布上一點 \(P_0\) 與消失點 \(V\)，就能用參數式寫出整條進深線！</li>
+          <li><strong>等高柱相似比</strong>：與畫面平行的鉛直柱子（平行 \(z\) 軸），畫布上仍是鉛直線段，且<strong>實際高度相等時</strong>：
+            <div class="eq-line">\[\text{畫布柱高 } h_{\text{圖}} \propto \bigl|y_V - y_{\text{柱底}}\bigr| \qquad\Longleftrightarrow\qquad H_{\text{實}} \propto \frac{h_{\text{圖}}}{\bigl|y_V - y_{\text{柱底}}\bigr|}\]</div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u5-sec-4" data-stage="practice" data-toc="易錯迷思辨析">四、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>判斷</th>
+          <th>常見錯誤寫法／直覺迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>北緯 \(30^\circ\) 上東經 \(0^\circ\) 到 \(180^\circ\) 最短路徑就是沿北緯 \(30^\circ\) 繞半圈（\(\frac{\sqrt{3}}{2}\pi R\)）。</td>
+          <td><strong>[修正]</strong> 緯線不是大圓！最短路徑必經北極點走大圓劣弧，圓心角 \(2(90^\circ-30^\circ)=120^\circ\)，弧長為 <strong>\(\frac{2}{3}\pi R &lt; \frac{\sqrt{3}}{2}\pi R\)</strong>。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>單點透視畫布上，兩根畫一樣長的柱子，實際高度就一樣高。</td>
+          <td><strong>[修正]</strong> 越靠近地平線（消失線 \(y=y_V\)）的柱子代表離觀察者越遠！圖上同長時，<strong>離地平線越近者實際越高</strong>。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>從西經 \(169^\circ\) 向西航行到東經 \(171^\circ\)，把經度差算成 \(171^\circ - 169^\circ = 2^\circ\)。</td>
+          <td><strong>[修正]</strong> 跨過 \(180^\circ\) 國際換日線時應計算各自到 \(180^\circ\) 的距離和：\((180-169)+(180-171)=20^\circ\)。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>空間中兩直線只要不平行，延長後就一定會相交於一點。</td>
+          <td><strong>[修正]</strong> 平面成立，空間不成立！空間中不平行的兩直線還可能<strong>歪斜</strong>（不在同一平面上且無交點）。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u5-sec-5" data-stage="practice" data-toc="基礎打底例題">五、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u5-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 5.1</div>
+      <span>球面與空間坐標</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>北緯緯圓弧長比較大圓劣弧與空間投影</h4>
+      <div class="prob">
+        <div class="subq">(1) 地球半徑為 \(R\)，比較北緯 \(30^\circ\) 上東經 \(0^\circ\) 至 \(180^\circ\) 的「沿緯線距離」與「大圓最短距離」何者較短。</div>
+        <div class="subq">(2) 空間點 \(P(3,-4,12)\) 對 \(xz\) 平面的對稱點為何？\(P\) 到 \(x\) 軸的距離為何？</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 緯線 vs 大圓</div>沿緯線：\(r=R\cos 30^\circ=\frac{\sqrt{3}}{2}R\)，半圈長 \(\frac{\sqrt{3}}{2}\pi R \approx 0.866\pi R\)。大圓過北極點圓心角 \(120^\circ=\frac{2\pi}{3}\)，弧長 \(\frac{2}{3}\pi R \approx 0.667\pi R\)，故 <strong>大圓劣弧較短</strong>。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 空間投影對稱</div>對 \(xz\) 平面對稱將 \(y\) 變號得 <strong>\((3,4,12)\)</strong>；到 \(x\) 軸距離為 \(\sqrt{(-4)^2+12^2}=\sqrt{160}=\mathbf{4\sqrt{10}}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u5-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 5.2</div>
+      <span>透視與牆角錐</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>單點透視實高判定與牆角直角四面體</h4>
+      <div class="prob">
+        <div class="subq">(1) 消失點 \(V(5,10)\)，畫布上甲柱底 \((1,2)\) 頂 \((1,6)\)，乙柱與甲實際同高且柱底在 \((7,4)\)，求乙柱頂點 \(y\) 坐標。</div>
+        <div class="subq">(2) 牆角 \(O(0,0,0),\; A(2,0,0),\; B(0,2,0),\; C(0,0,1)\)，求四面體 \(O-ABC\) 的體積與 \(O\) 到底面 \(\triangle ABC\) 的高。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 單點透視</div>地平線 \(y=10\)。甲柱畫布高 \(4\)、距地平線 \(10-2=8\)；乙柱距地平線 \(10-4=6\)，故乙畫布高 \(=4\times\frac{6}{8}=3\)，頂點 \(y=4+3=\mathbf{7}\)。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 牆角四面體</div>體積 \(V=\frac{1}{6}(2)(2)(1)=\mathbf{\frac{2}{3}}\)。\(\overline{AB}=2\sqrt{2}\)、斜邊中點 \(M(1,1,0)\) 到 \(C\) 距 \(\sqrt{1^2+1^2+1^2}=\sqrt{3}\)，面積 \(\triangle ABC = \frac{1}{2}(2\sqrt{2})(\sqrt{3})=\sqrt{6}\)，故高 \(h=\frac{3V}{\triangle ABC}=\frac{2}{\sqrt{6}}=\mathbf{\frac{\sqrt{6}}{3}}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u5-sec-6" data-stage="exams" data-toc="歷屆真題拆解">六、精選數 B 歷屆真題步進拆解</h2>
+
+  <div class="ledger-item" id="ex-u5-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 5.1</div>
+      <span>115 學測 #4</span>
+      <span class="ledger-tag accent">經緯換弧長</span>
+    </div>
+    <div class="ledger-body">
+      <h4>北緯 60 度與赤道等速航行經度換算</h4>
+      <div class="prob">甲、乙兩船等速航行：甲沿北緯 \(60^\circ\) 向西、乙沿赤道向東。某刻甲在西經 \(169^\circ\)、乙在東經 \(140^\circ\)。當甲到東經 \(171^\circ\) 時，乙在東經幾度？</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>甲從西經 \(169^\circ\) 向西跨過國際換日線 \(180^\circ\) 到東經 \(171^\circ\)，共跨過經度差 \((180-169)+(180-171) = 11+9 = 20^\circ\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>北緯 \(60^\circ\) 半徑為 \(R\cos 60^\circ = \frac{1}{2}R\)，故甲實際航程相當於赤道經度 \(20^\circ\times\frac{1}{2} = 10^\circ\)。乙向東至東經 \(140^\circ + 10^\circ = \mathbf{150^\circ}\)，選 <strong>(3)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u5-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 5.2</div>
+      <span>115 學測 #17</span>
+      <span class="ledger-tag accent">透視消失點</span>
+    </div>
+    <div class="ledger-body">
+      <h4>單點透視空間三點投影求 \(y\) 坐標</h4>
+      <div class="prob">與 \(y\) 軸平行之直線在畫布消失點為 \((0,15)\)；與 \(z\) 軸平行之直線在畫布皆平行 \(y\) 軸。已知 \((0,0,0)\mapsto(0,0)\)、\((3,4,0)\mapsto(\frac{13}{5},2)\)、\((3,0,3)\mapsto(3,3)\)，求 \((3,4,3)\) 在畫布的 \(y\) 坐標。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>空間直線 \((3,0,3)\text{–}(3,4,3)\) 平行 \(y\) 軸，在畫布上過 \((3,3)\) 與消失點 \((0,15)\)，參數化為 \(\bigl(3t,\; 15-12t\bigr)\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>因 \((3,4,0)\text{–}(3,4,3)\) 平行 \(z\) 軸，畫布上垂直於 \(x=\frac{13}{5}\)。令 \(3t = \frac{13}{5} \implies t = \frac{13}{15}\)，代回得畫布 \(y = 15 - 12\cdot\frac{13}{15} = \mathbf{\frac{23}{5}}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u5-3">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 5.3</div>
+      <span>113 學測 #18–20</span>
+      <span class="ledger-tag">15 分壓軸</span>
+    </div>
+    <div class="ledger-body">
+      <h4>截角長方體與牆角直角四面體</h4>
+      <div class="prob">長方體截去八個角（各通過三鄰邊中點），其中 \(\overline{BC}=8,\; \overline{BD}=\overline{DC}=9\)。求：(18) 截後幾面體；(19) \(\triangle BCD\) 面積；(20) \(\overline{AD}\)、體積及 \(A\) 到底面 \(\triangle BCD\) 之高。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>(18) 原 6 面 ＋ 截 8 角新增 8 個三角形面 \(= \mathbf{14}\) 面體（選 (4)）。(19) 等腰 \(\triangle BCD\) 底 \(8\)、腰 \(9\)，高 \(\sqrt{9^2-4^2}=\sqrt{65}\)，面積 \(= \frac{1}{2}\cdot 8\cdot\sqrt{65} = \mathbf{4\sqrt{65}}\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>(20) \(\overline{AB},\overline{AC},\overline{AD}\) 兩兩垂直！由 \(\overline{BC}=8\) 及對稱 \(\overline{AB}=\overline{AC}=4\sqrt{2}\)，故 \(\overline{AD}=\sqrt{9^2-(4\sqrt{2})^2}=\mathbf{7}\)。體積 \(V = \frac{1}{3}(\frac{1}{2}\cdot 4\sqrt{2}\cdot 4\sqrt{2})\cdot 7 = \mathbf{\frac{112}{3}}\)，反推底面高 \(h = \frac{3V}{\triangle BCD} = \frac{112}{4\sqrt{65}} = \mathbf{\frac{28\sqrt{65}}{65}}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u5-sec-7" data-stage="exams" data-toc="隨堂自我檢測">七、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u5-1" data-unit="空間概念">
+    <div class="quiz-tag">QUIZ 5.1 ・ 緯圓弧長計算</div>
+    <p class="q">在半徑為 \(2\) 的球形地球儀上，試問沿著北緯 \(60^\circ\) 線從東經 \(0^\circ\) 移動到東經 \(90^\circ\) 的路徑長為何？</p>
+    <ol class="opts">
+      <li data-ok>\(\frac{\pi}{2}\)</li>
+      <li>\(\pi\)</li>
+      <li>\(\frac{\sqrt{3}}{2}\pi\)</li>
+      <li>\(2\pi\)</li>
+    </ol>
+    <div class="why">北緯 \(60^\circ\) 的緯圓半徑 \(r = R\cos 60^\circ = 2 \times \frac{1}{2} = 1\)，經度差 \(90^\circ = \frac{\pi}{2}\) 弧度，故路徑長 \(= 1 \times \frac{\pi}{2} = \frac{\pi}{2}\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u5-2" data-unit="空間概念">
+    <div class="quiz-tag">QUIZ 5.2 ・ 牆角直角四面體體積</div>
+    <p class="q">教室牆角 \(O(0,0,0)\) 處三牆面兩兩垂直，一三角形擋板三頂點與牆角之距離分別為 \(\overline{OA}=6,\; \overline{OB}=6,\; \overline{OC}=4\)，試問四面體 \(O-ABC\) 的體積為何？</p>
+    <ol class="opts">
+      <li>\(12\)</li>
+      <li data-ok>\(24\)</li>
+      <li>\(36\)</li>
+      <li>\(72\)</li>
+    </ol>
+    <div class="why">以 \(\triangle OAB\) 為直角三角形底面（面積 \(\frac{1}{2}\times 6\times 6=18\)），高為 \(\overline{OC}=4\)，故體積 \(= \frac{1}{3}\times 18\times 4 = 24\)。</div>
+  </div>
+</section>

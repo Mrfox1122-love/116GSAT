@@ -1,0 +1,201 @@
+<section class="view" id="v-u3">
+  <!-- Type C：互動實驗室先行 -->
+  <div class="ed-header">
+    <div class="kicker">UNIT 03 ・ 國綜混合題組（占國文總分 11.8% ・ 國綜第貳部分 22–24 分）</div>
+    <h1>混合題組與跨文本統整：限字壓縮與官方採分要件</h1>
+    <p class="lead">113 學年度起，國綜第貳部分定型為<strong>「一組跨文本統整閱讀（24 分＝總分 12 分）」</strong>，將古典詩文與當代人文／科學議題並置對讀。單選僅占 4 分，真正拉開均標與頂標的勝負關鍵在 <strong>20 分的非選擇簡答題</strong>。</p>
+  </div>
+
+  <h2 id="u3-sec-1" data-stage="concepts" data-toc="混合題採分體系">一、108 課綱素養混合題：三層閱讀指標與踩點計分規則</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">LEVELS 3.1</span>108 課綱三層級閱讀指標</div>
+      <div class="concept-desc">
+        大考中心考試說明將國綜文本閱讀切分為三層能力，混合題集中於第 2、3 層：
+        <div class="note-line">① <strong>擷取與檢索</strong>：依題幹關鍵字回原文精準定位對應詞句。<br>② <strong>統整與解釋</strong>：將跨文本（甲／乙／丙）的共通原則或對立差異抽象歸納。<br>③ <strong>省思與評鑑</strong>：檢驗推論前提能否成立，並就形式結構或觀點價值提出判斷。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">SCORING 3.2</span>2 分／4 分／6 分非選踩點法則</div>
+      <div class="concept-desc">
+        核對 112–115 官方《非選擇題參考答案與評分原則》，給分呈現嚴格「要件對應」：
+        <div class="eq-line"><strong>2 分題</strong> \(\in \{0,\; 2\}\)（單一概念）<br><strong>4 分題</strong> \(\in \{0,\; 2,\; 4\}\)（雙要素各占 2 分）</div>
+        <div class="note-line"><strong>雙要素典型問法</strong>：① 原因／立場 ＋ 行動／結果；② 甲文本看法 ＋ 乙文本呼應；③ 表格前後格對應。寫出單邊只拿 2 分，兩端齊備穩拿 4 分。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">TRANS 3.3</span>文言轉譯與主詞補全紅線</div>
+      <div class="concept-desc">
+        遇「請用自己的話說明（<strong>不可抄錄原文</strong>）」時，必須完成兩項轉換：
+        <div class="note-line">① <strong>古今詞彙轉譯</strong>：把「寫作四鬮，各拈取一鬮」譯為「各就抽中的人物賦詩」；照抄文言原句即為 0 分。<br>② <strong>主受詞顯性化</strong>：古文常省主語，簡答務必寫明「誰對誰做了什麼」，避免「他覺得很抱歉」這類代詞懸空。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">PRECISION 3.4</span>限字壓縮與專有名詞扣分防線</div>
+      <div class="concept-desc">
+        標點符號通常一併計入格子字數（限 15 / 30 / 40 字）。務必刪去「作者想要表達的是」「我認為」等廢話前綴，把答案結構壓縮為「<strong>基於……，因此……</strong>」或「<strong>①……；②……</strong>」，並反覆檢查專有名詞（如「杏仁核」「海馬迴」「虯髯客」「幽閑貞靜」）勿寫錯別字。
+      </div>
+    </div>
+  </div>
+
+  <div class="lab" id="lab-hybrid">
+    <div class="lab-head">
+      <h4>互動實驗室：模擬大考官方 2 分／4 分非選題閱卷採分機制</h4>
+      <div class="preset-row">
+        <button type="button" data-preset="1,1,1,0">滿分示範：精準雙要素</button>
+        <button type="button" data-preset="1,0,1,0">典型半對：僅答一面 (扣2分)</button>
+        <button type="button" data-preset="1,1,0,1">扣分警訊：關鍵字錯別字/超字</button>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>要素 A・立場/原因/前提</span><span data-v="ka">完整 (2分)</span></label><input type="range" min="0" max="1" step="1" value="1" data-k="ka"></div>
+        <div class="ctrl-row"><label><span>要素 B・行動/結果/關聯</span><span data-v="kb">完整 (2分)</span></label><input type="range" min="0" max="1" step="1" value="1" data-k="kb"></div>
+        <div class="ctrl-row"><label><span>轉譯成白話且不超字數</span><span data-v="kc">符合</span></label><input type="range" min="0" max="1" step="1" value="1" data-k="kc"></div>
+        <div class="ctrl-row"><label><span>關鍵專有名詞寫錯字</span><span data-v="kd">無錯字</span></label><input type="range" min="0" max="1" step="1" value="0" data-k="kd"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u3-sec-2" data-stage="concepts" data-toc="四大高頻破解句式">二、混合非選四大高頻題型與對應答題模板</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead><tr><th>題型分類</th><th>常見提問信號</th><th>標準壓縮句式模板</th></tr></thead>
+      <tbody>
+        <tr><td><strong>共通點歸納</strong></td><td>「共同特質為何？限 10–15 字」</td><td>將多段動詞名詞化（如：「教育栽培子孫」「以感官記憶喚起自我認同」）。</td></tr>
+        <tr><td><strong>雙要素因果</strong></td><td>「基於何種考量，採取什麼行動？（4 分）」</td><td>「基於……（原因／前提），因此……（具體作為）」，兩半缺一即扣 2 分。</td></tr>
+        <tr><td><strong>文言轉譯</strong></td><td>「請轉譯為白話，不可抄錄原文」</td><td>先替換文言單音詞為雙音白話，再補上省略的主詞與受詞。</td></tr>
+        <tr><td><strong>前提推論表</strong></td><td>「由①推論出②，請補齊表格」</td><td>只看原文建立的直接推論關係，切勿套入自己的常識補充。</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u3-sec-3" data-stage="practice" data-toc="易錯迷思辨析">三、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th style="width:76px;white-space:nowrap">判斷</th>
+          <th>常見錯誤寫法／考場迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>遇到文言文混合題，直接擷取原文句子（如「垣牆周庭，以當南日」）抄進格子，認為最不會偏離原意。</td>
+          <td><strong>[修正]</strong> 只要題幹註明「請轉譯／不可抄錄原文」，原封不動抄寫文言詞句直接給 0 分！必須轉寫為「在庭院四周築牆以遮擋南方烈日」。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>4 分題只答到「原因」沒寫「具體行動」，或寫太長超過格子被截斷重點。</td>
+          <td><strong>[修正]</strong> 下筆前先用筆標出題幹兩個問號或兩個關鍵動詞，以 ①、② 或「因……，故……」對位作答，先把核心名詞擺在句子最前面。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u3-sec-4" data-stage="practice" data-toc="基礎打底例題">四、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u3-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 3.1</div>
+      <span>轉譯與主詞補全</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>文言情節轉譯與限字刪除冗詞實作</h4>
+      <div class="prob">
+        <div class="subq">(1) 112 學測《赤壁遊》寫道：「寫作四鬮，各拈取一鬮，吟詩一首」。若題目要求「以 25 字內白話說明眾人如何進行詩會（不可抄錄原文）」，請問「鬮」與「拈」應如何轉譯？</div>
+        <div class="subq">(2) 試將「我覺得他們是因為這篇文章裡面提到的寫作方法很特別，也就是藉由……」改寫為 15 字內的精簡採分語句。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 文言轉譯（17 字）</div>「鬮」譯為「籤／紙籤」，「拈取」譯為「抽取／抽中」。滿分白話轉譯：「<strong>將四人名寫成紙籤，各自抽取一籤並賦詩一首</strong>」（不含任何原文「鬮」「拈」抄字）。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 去冗詞原則</div>刪去「我覺得他們是因為……裡面提到的」，直接留下主詞與核心動作名詞片語，確保在格線內呈現完整主謂賓。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u3-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 3.2</div>
+      <span>雙要素拆解</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>4 分題「雙要素檢核」與表格推理定位</h4>
+      <div class="prob">
+        <div class="subq">(1) 題目問：「根據丙文，主角為何拒絕出席家族聚會？她的內心感受為何？（限 35 字，4 分）」。若考生只回答「因為不願面對長輩關於婚姻的催促」，可得幾分？</div>
+        <div class="subq">(2) 若補齊「內心感受」應如何接續才能拿滿 4 分？</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 要素扣分檢核</div>題幹明確詢問「原因（為何拒絕）」＋「感受（內心感受）」兩半。僅答出原因而遺漏感受，依 4 分三階評分原則僅能取得 <strong>2 分</strong>。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 雙要素滿分句（30 字）</div>改寫為：「<strong>① 拒絕原因：不願面對長輩催婚壓力；② 內心感受：感到愧疚卻仍選擇堅持自我。</strong>」兩半清楚對位，穩拿 4 分。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u3-sec-5" data-stage="exams" data-toc="歷屆真題拆解">五、112–115 歷屆混合題組真題步進拆解</h2>
+
+  <div class="ledger-item" id="ex-u3-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 3.1</div>
+      <span>115 學測 #32–34</span>
+      <span class="ledger-tag accent">20 分非選實戰</span>
+    </div>
+    <div class="ledger-body">
+      <h4>《聽見她的聲音》：歸有光散文、〈水面下〉與曾林阿珠口述史三對讀</h4>
+      <div class="prob">比較甲文（歸有光寫大母持笏、先妣促誦《孝經》、外姑教女儉孝）、乙文（李欣倫對抗長輩高壓教養陪伴孩子）、丙文（曾林阿珠六女兒拒與養兄結婚），拆解 #32–34 三大題滿分答案。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · #32（6 分）</div><strong>(1)</strong> 三位長輩皆期望子女勤學向上／承繼教化，共通點：「<strong>教育栽培子孫</strong>」（2 分）。<br><strong>(2)</strong> 取自「我認為……」之定義：① 取材：<strong>取材女子日常生活的平凡小事</strong>（2 分）；② 標準：<strong>幽閑貞靜之德，能章明王者教化</strong>（2 分）。</div>
+        <div class="step"><div class="step-kicker">Step 02 · #33（6 分）</div><strong>(1)</strong> 乙文「理所當然」指「<strong>長輩所主張的高壓控制方式</strong>」（或打罵碎念管束，2 分）。<br><strong>(2)</strong> 受訪者反應：① <strong>覺得很抱歉</strong>（對不住）；② 原因：<strong>基於習俗約定或養父母對她的疼愛，應該嫁卻不肯嫁</strong>（4 分，缺一扣 2 分）。</div>
+        <div class="step ans"><div class="step-kicker">Step 03 · #34（8 分）</div><strong>(1) 乙文「我」</strong>：基於「<strong>讓孩子學習認識自己的負面情緒</strong>」，因此「<strong>耐心陪伴孩子／忍耐譴責對抗高壓教養</strong>」（4 分）。<br><strong>(2) 丙文「六女兒」</strong>：基於「<strong>婚姻要有感情基礎（與養兄沒感情）</strong>」，因此「<strong>拒絕與養兄結婚（不接受作新娘安排）</strong>」（4 分）。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u3-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 3.2</div>
+      <span>114 學測 #34–36</span>
+      <span class="ledger-tag">概念框架＋西遊記</span>
+    </div>
+    <div class="ledger-body">
+      <h4>〈虯髯客傳〉與《西遊記》「身分框架」因果對譯</h4>
+      <div class="prob">對話文中將〈虯髯客傳〉紅拂、李靖與《西遊記》唐僧、孫悟空皆置於「身分框架」下分析。請問如何精準拿滿 #34–36 的 20 分？</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · #34–35 要點</div><strong>#34(1)</strong> 李靖是「<strong>紅拂的伴侶</strong>」（身分框架），不容許虯髯客對紅拂有非分之想（4 分）。<strong>#34(2)</strong> 唐僧認為損害「<strong>出家人的框架，慈悲為懷</strong>」（2 分）。<br><strong>#35(1)</strong> 紅拂以「<strong>兄妹</strong>」界定彼此並「<strong>立刻下拜，不容虯髯客拒絕</strong>」（4 分）。<strong>#35(2)</strong> 悟空領悟「<strong>捨去做妖仙，要修成正果</strong>」（4 分）。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · #36 推測前提與表格</div><strong>(1)</strong> 虯髯客推測李靖非等閒之輩的前提：「<strong>紅拂聰慧，故李靖應非等閒之輩</strong>」（2 分）。<br><strong>(2)</strong> 表格填充：① <strong>避地太原</strong> → ② <strong>能投明主</strong>（或 ① <strong>吃負心人的心肝</strong> → ② <strong>有膽識</strong>，4 分）。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u3-sec-6" data-stage="exams" data-toc="隨堂自我檢測">六、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u3-1" data-unit="混合題組與統整" data-subj="混合統整">
+    <div class="quiz-tag">QUIZ 3.1 ・ 歸有光女性群像共通點（115 #32(1) 原型）</div>
+    <p class="q">在 115 學測國綜混合題 #32(1) 中，節錄歸有光〈項脊軒志〉（大母持象笏勉勵讀書）、〈先妣事略〉（母夜促誦《孝經》）、〈祭外姑文〉（外姑教女孝順勤儉）。此三段文字中「大母」、「孺人」、「夫人」對自己角色所擔負責任的共通點為何？（限 10 字內）</p>
+    <ol class="opts">
+      <li>反抗宗法家族禮教</li>
+      <li data-ok>教育栽培子孫</li>
+      <li>操持門戶經濟生計</li>
+      <li>追求個人文學才華</li>
+    </ol>
+    <div class="why">三段共通核心皆在於女性長輩對晚輩學業或品行的訓勉督促，官方 2 分滿分答案即為「教育栽培子孫」。</div>
+  </div>
+
+  <div class="quiz" id="q-u3-2" data-unit="混合題組與統整" data-subj="混合統整">
+    <div class="quiz-tag">QUIZ 3.2 ・ 跨文本神經生理路徑（113 #33(2) 原型）</div>
+    <p class="q">在 113 學測國綜混合題中，甲文敘及馬塞爾因椴花茶與瑪德蓮糕喚起童年記憶，乙文解釋其神經生理機制。關於馬塞爾「喚起童年回憶」的感官與大腦路徑，下列何者符合官方參考答案？</p>
+    <ol class="opts">
+      <li>視覺（眼睛）經視丘傳遞至小腦與腦幹</li>
+      <li>聽覺（耳朵）直接進入大腦額葉處理語言記憶</li>
+      <li data-ok>嗅覺（鼻子）繞過視丘，直達大腦「杏仁核＋海馬迴」</li>
+      <li>味覺（舌頭）儲存於大腦短期記憶區 5 至 20 秒後消除</li>
+    </ol>
+    <div class="why">乙文說明產生嗅覺的氣味因子會「繞過視丘直達杏仁核（處理情緒）與海馬迴（處理記憶）」，故嗅覺與情感記憶連結最直接。</div>
+  </div>
+</section>

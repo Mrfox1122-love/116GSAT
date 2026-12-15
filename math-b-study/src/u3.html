@@ -1,0 +1,251 @@
+<section class="view" id="v-u3">
+  <!-- Type C：視覺實驗室先行版式 -->
+  <div class="ed-header">
+    <div class="kicker">UNIT 03 ・ 幾何與比例核心（高一必修＋高二數 B ・ 合計平均占比 18.8%）</div>
+    <h1>直線、圓、平面向量與平面比例</h1>
+    <p class="lead">數 B 在這單元特別偏愛結合情境的平行線距離（領海基線）、視線遮擋斜率、圓與弦長、比例與黃金分割，以及向量旋轉 \(90^\circ\)（星軌攝影）。先用下方 1:1 實驗室體會圓心距 \(d\) 與半徑 \(r\) 的幾何關係！</p>
+  </div>
+
+  <div class="lab" id="lab-circle" style="margin-top:0">
+    <div class="lab-head">
+      <h4>視覺先行實驗室：圓心 \((1,1)\) 與動直線 \(y=mx+c\) 關係（等比例 1:1）</h4>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>直線斜率 \(m\)</span><span data-v="m">0.8</span></label><input type="range" min="-2.5" max="2.5" step="0.1" value="0.8" data-k="m"></div>
+        <div class="ctrl-row"><label><span>直線截距 \(c\)</span><span data-v="c">1.5</span></label><input type="range" min="-4" max="6" step="0.2" value="1.5" data-k="c"></div>
+        <div class="ctrl-row"><label><span>圓半徑 \(r\)</span><span data-v="r">2.5</span></label><input type="range" min="0.8" max="4.5" step="0.1" value="2.5" data-k="r"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u3-sec-1" data-stage="concepts" data-toc="直線、距離與同異側">一、直線方程式、平行線距離與同異側判別</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">LINE 3.1</span>斜率與平行垂直條件</div>
+      <div class="concept-desc">
+        過兩相異點 \((x_1,y_1),(x_2,y_2)\) 斜率 \(m=\frac{y_2-y_1}{x_2-x_1}\)（鉛直線 \(x=k\) 無斜率）。
+        <div class="note-line">兩非鉛直直線：平行 \(\iff m_1=m_2\)（不重合）；垂直 \(\iff m_1 m_2=-1\)（或 \(a_1 a_2+b_1 b_2=0\)）。截距式 \(\frac{x}{p}+\frac{y}{q}=1\) 不可用於過原點或平行坐標軸之直線。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">DISTANCE 3.2</span>點線距、平行距與領海方向</div>
+      <div class="concept-desc">
+        點 \((x_0,y_0)\) 到直線 \(ax+by+c=0\) 與平行線 \(L_1,L_2\) 距離公式（先統一 \(a,b\) 係數）：
+        <div class="eq-line">\[d = \frac{|ax_0+by_0+c|}{\sqrt{a^2+b^2}}\]\[d(L_1,L_2) = \frac{|c_1-c_2|}{\sqrt{a^2+b^2}}\]</div>
+        <div class="note-line"><strong>同異側判別</strong>：令 \(f(x,y)=ax+by+c\)，線段 \(\overline{PQ}\) 與 \(L\) 相交 \(\iff f(P)\cdot f(Q)\le 0\)。領海平行線題算出兩個 \(c\) 後，代已知內側點確認誰在同側、誰在異側！</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u3-sec-2" data-stage="concepts" data-toc="圓方程式與三種切線">二、圓方程式、位置關係與三種切線求法</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">CIRCLE 3.3</span>一般式判圓、弦長與切線長</div>
+      <div class="concept-desc">
+        \(x^2+y^2+dx+ey+f=0\) 為圓的充要條件為 <strong>\(d^2+e^2-4f&gt;0\)</strong>，圓心 \(\left(-\frac{d}{2},-\frac{e}{2}\right)\)。
+        <div class="eq-line">\[d &lt; r \implies \text{弦長} = 2\sqrt{r^2-d^2}\]\[\text{圓外一點切線段長} = \sqrt{\overline{OP}^2-r^2}\]</div>
+        <div class="note-line">兩圓連心距 \(D=\overline{O_1O_2}\)：外離（\(D&gt;r_1+r_2\)，4 公切）、外切（3）、相交（2）、內切（1）、內離（0）。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">TANGENT 3.4</span>圓切線的三種標準求法</div>
+      <div class="concept-desc">
+        <ol>
+          <li><strong>過圓上一點 \(P(x_0,y_0)\)</strong>（1 條）：代入 \((x_0-h)(x-h)+(y_0-k)(y-k)=r^2\)。</li>
+          <li><strong>已知斜率 \(m\)</strong>（2 條）：設 \(y=mx+k\)，令圓心距 \(d=r\) 解出兩個 \(k\)。</li>
+          <li><strong>過圓外一點 \(P(x_0,y_0)\)</strong>（必有 2 條）：設點斜式令 \(d=r\) 解 \(m\)；<strong>若只算出一個 \(m\)，另一條必為鉛直線 \(x=x_0\)！</strong></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u3-sec-3" data-stage="concepts" data-toc="平面向量與平面比例">三、平面向量運算、旋轉 \(90^\circ\) 與平面上的比例</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>核心主題</th>
+          <th>公式與幾何結構</th>
+          <th>數 B 考場實戰關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>旋轉 \(90^\circ\) 與內積</strong></td>
+          <td>\(\vec{v}=(x,y)\) 逆轉 \(90^\circ\) 為 \((-y,x)\)，順轉為 \((y,-x)\)<br>\(\vec{a}\cdot\vec{b}=x_1x_2+y_1y_2=|\vec{a}||\vec{b}|\cos\theta\)</td>
+          <td>垂直判別 \(\vec{a}\cdot\vec{b}=0\)；星軌攝影直接套逆轉 \(90^\circ\) 公式秒殺。</td>
+        </tr>
+        <tr>
+          <td><strong>分點與共線</strong></td>
+          <td>\(\vec{OP}=\frac{n}{m+n}\vec{OA}+\frac{m}{m+n}\vec{OB}\)<br>\(A,B,P\) 共線 \(\iff \alpha+\beta=1\)</td>
+          <td>\(\alpha,\beta&gt;0\) 在線段內；若含負係數則落在線段延長線上。</td>
+        </tr>
+        <tr>
+          <td><strong>線性組合區域</strong></td>
+          <td>\(\vec{OP}=\alpha\vec{OA}+\beta\vec{OB}\)（\(\vec{OA}\not\parallel\vec{OB}\)）</td>
+          <td>\(0\le\alpha,\beta\le 1\) 為平行四邊形；\(\alpha,\beta\ge 0,\; \alpha+\beta\le 1\) 為 \(\triangle OAB\)；面積 \(=\frac{1}{2}|x_1y_2-x_2y_1|\)。</td>
+        </tr>
+        <tr>
+          <td><strong>平面比例與黃金分割</strong></td>
+          <td>A 系列紙張長寬比 \(\sqrt{2}:1\)<br>黃金比例 \(\phi = \frac{1+\sqrt{5}}{2}\approx 1.618\)</td>
+          <td>數 B 獨家比例素養：\(\frac{a+b}{a}=\frac{a}{b}=\phi\) 解出 \(\phi^2-\phi-1=0\)；摺紙對折保持長寬比 \(\sqrt{2}:1\)（切半後仍相似）。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u3-sec-4" data-stage="practice" data-toc="易錯迷思辨析">四、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>判斷</th>
+          <th>常見錯誤寫法／直覺迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>領海平行線算出兩條後，隨便挑距離較遠或常數較大的一條當外側界線。</td>
+          <td><strong>[修正]</strong> 必將已知<strong>內側點</strong>代入兩條直線檢查正負號！與內側點異號或夾在中間者反而是內海。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>過圓外一點求切線用點斜式只解出一個 \(m\)，誤以為只有一條切線。</td>
+          <td><strong>[修正]</strong> 圓外一點必有兩條切線！當 \(m^2\) 項消掉時，另一條是無斜率的鉛直線 <strong>\(x=x_0\)</strong>。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>看到 \(x^2+y^2-4x+6y+15=0\) 直接當成圓心 \((2,-3)\) 的圓。</td>
+          <td><strong>[修正]</strong> 必先檢驗 \(d^2+e^2-4f=16+36-60=-8&lt;0\)，配方右邊為負數代表無實數圖形！</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>把向量 \(\vec{v}=(x,y)\) 逆時針旋轉 \(90^\circ\) 記成 \((y,-x)\)。</td>
+          <td><strong>[修正]</strong> 代 \((1,0)\) 轉逆時針 \(90^\circ\) 變 \((0,1)\)，可知 \((x,y)\mapsto (-y,x)\) 才是<strong>逆時針</strong>，\((y,-x)\) 是順時針！</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u3-sec-5" data-stage="practice" data-toc="基礎打底例題">五、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u3-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 3.1</div>
+      <span>切線與圓心距</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>過圓外一點兩切線（含鉛直線）與弦長計算</h4>
+      <div class="prob">
+        <div class="subq">(1) 已知圓 \(C:(x-1)^2+(y-2)^2=4\)，求過圓外一點 \(P(3,6)\) 的所有切線方程式與切線段長。</div>
+        <div class="subq">(2) 求圓 \(C\) 被直線 \(3x-4y+10=0\) 所截的弦長。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 切線與鉛直線檢驗</div>圓心 \(O'(1,2), r=2\)。\(\overline{O'P}=\sqrt{4+16}=2\sqrt{5}\)，切線長 \(=\sqrt{20-4}=\mathbf{4}\)。設 \(mx-y+(6-3m)=0\) 令 \(d=2\) 解出唯一斜率 \(m=\frac{3}{4}\)（\(3x-4y+15=0\)）；補檢驗鉛直線 <strong>\(x=3\)</strong> 距圓心為 \(2=r\) 亦相切！</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 弦長計算</div>圓心 \((1,2)\) 到直線 \(3x-4y+10=0\) 之距離 \(d=\frac{|3-8+10|}{5}=1 &lt; r\)，故弦長 \(=2\sqrt{2^2-1^2}=\mathbf{2\sqrt{3}}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u3-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 3.2</div>
+      <span>向量與比例</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>向量旋轉 \(90^\circ\)、線性組合判定與黃金比例</h4>
+      <div class="prob">
+        <div class="subq">(1) 設 \(\vec{OA}=(4,0),\; \vec{OB}=(1,3)\)，若 \(\vec{OP}=(3,2)=\alpha\vec{OA}+\beta\vec{OB}\)，問 \(P\) 是否在 \(O,A,B\) 構成之平行四邊形內？並將 \(\vec{OB}\) 逆時針轉 \(90^\circ\)。</div>
+        <div class="subq">(2) 已知長寬比 \(\phi:1\) 的黃金矩形切掉一個邊長 \(1\) 的正方形後，剩下的矩形仍與原矩形相似，求 \(\phi\)。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 線性組合與旋轉</div>\(4\alpha+\beta=3,\; 3\beta=2\implies \beta=\frac{2}{3},\; \alpha=\frac{7}{12}\)，因 \(0\le\alpha,\beta\le 1\) 故 <strong>在平行四邊形內</strong>。\(\vec{OB}=(1,3)\) 逆轉 \(90^\circ\) 為 <strong>\((-3,1)\)</strong>。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 黃金比例</div>剩餘矩形長 \(1\)、寬 \(\phi-1\)，由相似比 \(\frac{\phi}{1} = \frac{1}{\phi-1} \implies \phi^2-\phi-1=0\)，取正根得 <strong>\(\phi = \frac{1+\sqrt{5}}{2}\)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u3-sec-6" data-stage="exams" data-toc="歷屆真題拆解">六、精選數 B 歷屆真題步進拆解</h2>
+
+  <div class="ledger-item" id="ex-u3-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 3.1</div>
+      <span>115 學測 #6</span>
+      <span class="ledger-tag accent">方向防呆</span>
+    </div>
+    <div class="ledger-body">
+      <h4>領海基線外側平行線判定</h4>
+      <div class="prob">領海基線為 \(L: 4x+3y-12=0\)，點 \((5,5)\) 在領海基線內側。領海在 \(L\) 外側距離 \(12\) 浬之間，問領海外界線方程式為何？</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>平行線為 \(4x+3y+c=0\)，由距離公式 \(\frac{|c - (-12)|}{\sqrt{4^2+3^2}} = 12 \implies |c+12|=60 \implies c=48\) 或 \(-72\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>內側點 \((5,5)\) 代入 \(L\) 得 \(20+15-12=+23&gt;0\)。領海在 \(L\) 的另一側，與 \((5,5)\) 之間必須隔著 \(L\)！若選 \(c=-72\) 則 \((5,5)\) 代入得 \(-37&lt;0\)（變成夾在兩線中間的內海）；選 \(c=48\) 則 \((5,5)\) 代入 \(+83&gt;0\)，與 \(L\) 同號且比 \(L\) 更遠（\(L\) 在 \((5,5)\) 與外界線之間），故選 \(4x+3y+48=0\)，即 <strong>(1)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u3-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 3.2</div>
+      <span>115 學測 #18–20</span>
+      <span class="ledger-tag accent">15 分壓軸</span>
+    </div>
+    <div class="ledger-body">
+      <h4>星軌逆時針旋轉 \(90^\circ\) 與圓方程式</h4>
+      <div class="prob">北極星為圓心 \(P\)，所有星星繞 \(P\) 逆時針轉 \(90^\circ\)。甲星起點 \((8,0)\)、終點 \((0,0)\)。求：(18) 起終點中垂線；(19) 圓方程式；(20) 若乙星起點 \(Q(2,8)\)，求 \(\vec{PR}\) 與終點 \(R\)。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>(18) \((8,0)\) 與 \((0,0)\) 連線為 \(x\) 軸，中垂線為 <strong>\(x=4\)</strong>（選 (1)）。</div>
+        <div class="step"><div class="step-kicker">Step 02</div>(19) 令圓心 \(P(4, a)\)。逆時針轉 \(90^\circ\) 使 \(\angle OPA=90^\circ\) 且 \(a&lt;0\)。\(\triangle OPA\) 為等腰直角三角形，得 \(P(4,-4)\)、直線 \(PA\) 斜率為 \(1\)（即 \(L: y=x-8\)）、半徑 \(\overline{OP}=4\sqrt{2}\)，圓方程式為 <strong>\((x-4)^2+(y+4)^2=32\)</strong>。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>(20) \(\vec{PQ}=(2-4, 8-(-4))=(-2,12)\)。逆時針轉 \(90^\circ\) 將 \((x,y)\mapsto (-y,x)\) 得 <strong>\(\vec{PR}=(-12,-2)\)</strong>，故 \(R = (4,-4)+(-12,-2) = \mathbf{(-8,-6)}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u3-3">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 3.3</div>
+      <span>112 學測 #16</span>
+      <span class="ledger-tag">摺紙幾何</span>
+    </div>
+    <div class="ledger-body">
+      <h4>正方形摺紙中垂線截直角三角形面積</h4>
+      <div class="prob">正方形紙張左下角 \(O(0,0)\) 往內摺疊至距左邊界 \(6\)、下邊界 \(8\) 的點 \(P(6,8)\)，求摺進去的直角三角形面積。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>摺痕即為線段 \(\overline{OP}\) 的中垂線！中點 \((3,4)\)，法向量 \(\vec{OP}=(6,8)\parallel (3,4)\)，方程式為 \(3x+4y = 3(3)+4(4) = 25\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>求兩軸截距：\(x\) 截距 \(\frac{25}{3}\)、\(y\) 截距 \(\frac{25}{4}\)，面積 \(= \frac{1}{2}\cdot\frac{25}{3}\cdot\frac{25}{4} = \mathbf{\frac{625}{24}}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u3-sec-7" data-stage="exams" data-toc="隨堂自我檢測">七、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u3-1" data-unit="直線與圓">
+    <div class="quiz-tag">QUIZ 3.1 ・ 圓外切線段長</div>
+    <p class="q">從坐標平面上點 \(P(8, 8)\) 向圓 \(C: (x-3)^2 + (y+4)^2 = 25\) 作切線，試問切線段長為何？</p>
+    <ol class="opts">
+      <li>\(10\)</li>
+      <li data-ok>\(12\)</li>
+      <li>\(13\)</li>
+      <li>\(\sqrt{194}\)</li>
+    </ol>
+    <div class="why">圓心 \(O(3,-4), r=5\)，\(\overline{OP}^2 = (8-3)^2 + (8+4)^2 = 25+144=169\)，切線段長 \(= \sqrt{169 - 25} = 12\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u3-2" data-unit="平面向量">
+    <div class="quiz-tag">QUIZ 3.2 ・ 單點透視等高柱比例</div>
+    <p class="q">單點透視畫布上地平線為 \(y=12\)。甲柱畫布高度為 \(3\)、柱底距地平線縱向距離為 \(6\)；乙柱實際高度與甲相同，且柱底距地平線縱向距離為 \(8\)。則乙柱在畫布上的高度為何？</p>
+    <ol class="opts">
+      <li>\(2.25\)</li>
+      <li>\(3.5\)</li>
+      <li data-ok>\(4\)</li>
+      <li>\(6\)</li>
+    </ol>
+    <div class="why">畫布上等高立柱的高度正比於柱底到地平線（消失線）的縱向距離，故乙柱圖高 \(= 3 \times \frac{8}{6} = 4\)。</div>
+  </div>
+</section>

@@ -1,0 +1,193 @@
+<section class="view" id="v-u5">
+  <!-- Type A：Folio 章號開篇 -->
+  <div class="folio-head">
+    <div class="folio-num">05</div>
+    <div>
+      <div class="kicker">UNIT 05 ・ 高 CP 滿分區（占總分 10.0% ・ 第 21–30 題共 10 格 × 1 分）</div>
+      <h1>文意選填：詞類句法槽位系統與 10 選 10 降維法</h1>
+      <p class="lead">108 課綱文意選填固定提供 10 個不重複選項填入 10 格。本單元先建立名詞、動詞、形容詞、副詞與分詞在英語句構中的「<strong>句法槽位（Syntactic Slots）</strong>」與兼類詞辨識原理，再進行迷思對照、打底演練與真題拆解。</p>
+    </div>
+  </div>
+
+  <h2 id="u5-sec-1" data-stage="concepts" data-toc="詞性句法槽位系統">一、108 課綱英語詞類句法槽位系統（名詞、動詞、形容詞與副詞）</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">NOUN SLOTS 5.1</span>名詞槽位與單複數／不可數限制</div>
+      <div class="concept-desc">
+        名詞必出現在下列句法位置：① 限定詞之後（<code>a / an / the / this / their + (Adj) + N</code>）；② 介系詞受詞（<code>of / for / in / through + N</code>）；③ 雙名詞複合修飾（<code>dementia risk</code>, <code>water absorption</code>）；④ <code>the + 形容詞</code> 轉作複數群體名詞（<code>the faithful</code>＝忠實信徒）。
+        <div class="note-line">單數可數名詞不可無限定詞單獨出現（裸奔）！若某格無冠詞 <code>a/the</code>，只能填入「複數名詞」或「不可數抽象／物質名詞」。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">VERB SLOTS 5.2</span>限定動詞、原形動詞與片語動詞</div>
+      <div class="concept-desc">
+        先確認子句是否缺乏主要述語動詞：① 若主詞後無其他動詞，則填「<strong>時態與單複數吻合的限定動詞</strong>」；② 情態助動詞（<code>can / may / will</code>）、<code>did not</code> 或不定詞 <code>to</code> 之後必接「<strong>原形動詞（Base Form）</strong>」（如 <code>will help retain</code>, <code>may significantly delay</code>）；③ 片語動詞（<code>depend on / point to / reach for</code>）須同步檢查空格後方有無殘留介詞，避免介詞重複。
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">ADJ SLOTS 5.3</span>形容詞槽位與連綴動詞補語</div>
+      <div class="concept-desc">
+        形容詞出現於三大位置：① 名詞前修飾（<code>Adj + N</code>，如 <code>minimal light</code>）；② <strong>連綴動詞後作主詞補語</strong>（<code>be / feel / look / seem / remain / become / fall / grow + Adj</code>，如 <code>fell silent</code>）；③ <strong>使役或認知動詞後作受詞補語</strong>（<code>keep / make / find / render + O + Adj</code>，如 <code>renders the process manageable</code>）。
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">ADV &amp; PARTICIPLE 5.4</span>副詞修飾域、兼類詞與獨立分詞</div>
+      <div class="concept-desc">
+        副詞（多為 <code>-ly</code>）可插入「助動詞與動詞間（<code>may significantly delay</code>）」、「be 動詞與 p.p. 間」或修飾形容詞（<code>surprisingly dramatic</code>）。此外，需提防「兼類詞」與「分詞字尾」：
+        <div class="eq-line"><code>-ed</code> 字尾：可能是過去式限定動詞（<em>survived</em>），也可能是被動形容詞（<em>crowded / packed</em>）<br>兼類名動詞：<code>function / risk / signal / challenge</code> 須先判定該格要填 N 還是 V</div>
+        <div class="note-line">名詞逗點後若出現 <code>, each ______ a distinct name</code>，為主動獨立分詞構句（省略 <em>with</em> 或 <em>and</em>），必選現在分詞 <code>bearing</code>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u5-sec-2" data-stage="concepts" data-toc="詞性降維模擬實驗室">二、10 選 10 詞性分類降維濾網實驗室</h2>
+  <div class="lab" id="lab-pos">
+    <div class="lab-head">
+      <h4>互動實驗室：切換「未分類盲選」vs「N/V/Adj 預分類」，觀察單格候選字數縮減</h4>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>預先標註選項詞性</span><span data-v="tagged">已先標記 N/V/Adj/VP</span></label><input type="range" min="0" max="1" step="1" value="1" data-k="tagged"></div>
+        <div class="ctrl-row"><label><span>已完成填寫格數</span><span data-v="done">已填 4 / 10 格</span></label><input type="range" min="0" max="9" step="1" value="4" data-k="done"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u5-sec-3" data-stage="practice" data-toc="易錯迷思辨析">三、文意選填常見迷思與正誤對照</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th style="width:84px;white-space:nowrap">判斷</th>
+          <th>常見錯誤做題習慣／語法誤判</th>
+          <th>正確句法診斷與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>不分類直接從第 21 題按順序邊讀邊在 10 個選項裡挑中文意思最像的字。</td>
+          <td><strong>[修正]</strong> 必先花 30 秒把 (A)–(J) 標記成 <strong>N / V / Adj / Adv / VP</strong>，且先做「唯一副詞、固定原形動詞」等高確定度空格。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>看到 <code>fell ______</code> 或 <code>renders the task ______</code>，因中文翻成「安靜地／容易地」而想填副詞。</td>
+          <td><strong>[修正]</strong> <code>fall / grow / remain / render + O</code> 皆為連綴或補語架構，後方必接<strong>形容詞</strong>（如 <code>fell silent</code>），不可受中文「地」字誤導填副詞。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>看到 <code>function / risk / appeal</code> 只當作名詞（或只當作動詞），結果漏掉該選項。</td>
+          <td><strong>[修正]</strong> 標記選項詞性時須在兼類詞旁雙註記（如 <code>N/V</code>），第一輪先填死「單一詞性選項」，兼類詞留到第二輪由剩餘詞槽決定。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>見到名詞前面出現「<code>the ______</code> 且後方沒有接名詞」，就斷定空格不能選形容詞。</td>
+          <td><strong>[修正]</strong> <code>the + 形容詞</code> 可作複數群體名詞（如 <code>the faithful</code>＝信徒、<code>the elderly</code>＝長者），需依句意判斷。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u5-sec-4" data-stage="practice" data-toc="基礎打底例題">四、句法槽位與詞性判斷打底例題</h2>
+  <div class="ledger-item" id="ex-u5-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 5.1</div>
+      <span>槽位詞性快判</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>從前後語法結構零翻譯鎖定詞性：連綴補語、複合名詞與獨立分詞</h4>
+      <div class="prob">
+        <div class="subq">(1) 判斷兩格應填詞性與型態：<em>When the power went out, the entire hall fell <u>(a)</u>, with every student <u>(b)</u> a flashlight app.</em>（選項池：<code>activating / silent / silence / active</code>）</div>
+        <div class="subq">(2) 判斷應填詞彙：<em>Public awareness campaigns have helped reduce plastic <u>(c)</u> across major supermarkets.</em>（選項池：<code>consume / consumption / consuming / consumer</code>）</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · (1) 連綴動詞＋with 附帶結構</div>(a) <code>fell</code> 在此為連綴動詞（「變得…」），後接形容詞作補語 → <strong>silent</strong>（不可選名詞 <em>silence</em>）；(b) <code>with + O(every student) + OC</code>，學生「主動開啟」手電筒程式，故用現在分詞 → <strong>activating</strong>。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · (2) 複合名詞核對可數性</div>空格 (c) 位於及物動詞 <code>reduce</code> 之後，且前面無冠詞 <code>a/the</code>。<code>plastic</code> 在此修飾名詞，若填單數可數名詞 <em>consumer</em> 會文法錯誤（缺冠詞或複數 <em>s</em>）；唯有不可數抽象名詞 <strong>consumption（消耗量）</strong>構成複合名詞 <code>plastic consumption</code>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u5-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 5.2</div>
+      <span>兼類詞排除法</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>區分「原形動詞 vs 名詞」與「片語介詞重複陷阱」</h4>
+      <div class="prob">
+        <div class="subq">(1) <em>Regular exercise can significantly ______ stress levels and boost memory.</em>（選項池：<code>reduce / reduction / reduces / reduced</code>）</div>
+        <div class="subq">(2) <em>Success in team sports often ______ mutual trust among players.</em>（選項池：<code>depends / depends on / relies / relies for</code>）</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · (1) 情態助動詞鎖定原形動詞</div><code>can significantly ______</code> 中間雖插入副詞 <code>significantly</code>，但仍受情態助動詞 <code>can</code> 控制，必填<strong>原形動詞</strong> → <strong>reduce</strong>。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · (2) 檢查後方介詞有無缺失</div>空格後方直接接名詞片語 <code>mutual trust</code>，中間沒有 <code>on / upon</code>！因此必須選「選項本身已自帶介詞」的及物動詞片語 <strong>depends on</strong>（選 <em>depends</em> 或 <em>relies</em> 則缺介詞；<em>relies for</em> 搭配錯誤）。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u5-sec-5" data-stage="exams" data-toc="歷屆真題拆解">五、115 與 114 文意選填選項實戰拆解</h2>
+
+  <div class="ledger-item" id="ex-u5-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 5.1</div>
+      <span>115 學測 #21–30</span>
+      <span class="ledger-tag accent">小睡研究詞性組</span>
+    </div>
+    <div class="ledger-body">
+      <h4>115 年《午睡科學》：把 10 個選項拆成 3 名詞＋4 動詞＋3 形容詞</h4>
+      <div class="prob">選項：(A) retain (V)｜(B) depend on (VP)｜(C) atmosphere (N)｜(D) delay (V/N)｜(E) unproductive (Adj)｜(F) risk (N/V)｜(G) function (N/V)｜(H) minimal (Adj)｜(I) dramatic (Adj)｜(J) point to (VP)。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 第一輪鎖定 3 格形容詞 (E/H/I)</div>#21 <code>by no means ___</code>（絕對不是無生產力的）→ <strong>(E) unproductive</strong>；#28 <code>surprisingly ___ benefits</code>（驚人顯著的益處）→ <strong>(I) dramatic</strong>；#29 <code>with ___ light</code>（極少光線）→ <strong>(H) minimal</strong>。形容詞 3 格全清！</div>
+        <div class="step"><div class="step-kicker">Step 02 · 第二輪鎖定名詞群 (C/F/G)</div>#22 <code>brain size and ___</code>（大腦尺寸與功能）→ <strong>(G) function</strong>；#23 <code>increases dementia ___</code>（失智風險）→ <strong>(F) risk</strong>；#30 <code>create a relaxing ___</code>（放鬆氛圍）→ <strong>(C) atmosphere</strong>。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 21–30：E G F D A J B I H C</div>剩餘 4 個動詞／片語：#24 <code>may significantly ___ shrinkage</code>（延緩萎縮）→ <strong>(D) delay</strong>；#25 <code>help ___ acquired knowledge</code>（保留知識）→ <strong>(A) retain</strong>；#26 <code>while others ___ shorter naps</code>（指出／傾向較短午睡）→ <strong>(J) point to</strong>；#27 <code>may ___ a person's condition</code>（取決於）→ <strong>(B) depend on</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u5-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 5.2</div>
+      <span>114 學測 #21–30</span>
+      <span class="ledger-tag">巴黎聖母院鐘聲</span>
+    </div>
+    <div class="ledger-body">
+      <h4>114 年《聖母院鐘聲》：高階考點 <code>the faithful</code> 與 <code>fell silent</code></h4>
+      <div class="prob">為何 #27 <code>to call the ______ to prayer</code> 要選形容詞 (E) faithful？因為 <em>the + 形容詞</em> 代表複數全體群體（「忠實信徒」），正如 <em>the rich / the elderly</em>！</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">官方答案 21–30：I A B F D C E G J H</div>#21 <code>is noted for</code>（以…聞名）；#22 <code>documented reference to</code>；#23 <code>each bearing a name</code>（獨立分詞）；#24 <code>survived the French Revolution</code>；#25 <code>retained its sound</code>；#26 <code>a familiar part</code>；#27 <code>the faithful</code>；#28 <code>in times of celebration</code>；#29 <code>fell silent</code>；#30 <code>process of restoration</code>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u5-sec-6" data-stage="exams" data-toc="隨堂自我檢測">六、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u5-1" data-unit="文意選填" data-subj="文意選填">
+    <div class="quiz-tag">QUIZ 5.1 ・ 獨立分詞構句與詞性鎖定（114 #23 原型）</div>
+    <p class="q"><em>The 10 bells in the cathedral vary in size, each ______ a distinct historical name.</em>（從下面選出唯一文法與語意完全正確的選項）</p>
+    <ol class="opts">
+      <li>reference (N)</li>
+      <li data-ok>bearing (V-ing)</li>
+      <li>retained (p.p.)</li>
+      <li>faithful (Adj)</li>
+    </ol>
+    <div class="why">逗點後方為獨立分詞構句（<code>each</code> ＋ 主動現在分詞），表示「每一口鐘各自帶有（bear）一個名字」，被動 <em>retained</em> 不能直接帶名詞受詞 <em>a distinct name</em>，故選 <strong>bearing</strong>。</div>
+  </div>
+
+  <div class="quiz" id="q-u5-2" data-unit="文意選填" data-subj="文意選填">
+    <div class="quiz-tag">QUIZ 5.2 ・ 動詞片語搭配與結構（112 #21 &amp; #28 原型）</div>
+    <p class="q"><em>Wait until you are thirsty, and there must already have been significant changes in your body for it to eventually ______ your consciousness.</em></p>
+    <ol class="opts">
+      <li>option (N)</li>
+      <li>effective (Adj)</li>
+      <li data-ok>reach for (VP) / reach</li>
+      <li>absorption (N)</li>
+    </ol>
+    <div class="why"><code>for + it + to + V</code> 結構規定空格必為原形及物動詞（片語），表訊息傳遞「觸及意識（reach / reach for your consciousness）」。112 年原題正解即為 (J) <code>reach for</code>。</div>
+  </div>
+</section>

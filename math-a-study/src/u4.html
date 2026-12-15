@@ -1,0 +1,305 @@
+<section class="view" id="v-u4">
+  <!-- Type A：章號開篇 -->
+  <div class="folio-head">
+    <div class="folio-num">04</div>
+    <div>
+      <div class="kicker">UNIT 04 ・ 幾何與函數核心（高一三角比＋高二三角函數 ・ 占比 14.8%）</div>
+      <h1>三角函數、正餘弦定理與疊合</h1>
+      <p class="lead">三角函數常與圓、矩陣及平面測量結合命題。本單元依序從廣義角與象限轉換出發，完整整理弧度與波動圖形、和差倍角推導與限區間疊合，以及解三角形工具箱。</p>
+    </div>
+  </div>
+
+  <h2 id="u4-sec-1" data-stage="concepts" data-toc="廣義角與象限轉換">一、廣義角三角比、基本恆等式與象限轉換</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">ANGLE 4.1</span>廣義角定義與象限符號</div>
+      <div class="concept-desc">
+        置頂點於原點、始邊於 \(+x\) 軸，終邊上一點 \((x,y)\)（\(r=\sqrt{x^2+y^2}\)）：
+        <div class="eq-line">\[\sin\theta = \frac{y}{r} \qquad \cos\theta = \frac{x}{r} \qquad \tan\theta = \frac{y}{x}\;(x\neq 0)\]</div>
+        <div class="note-line">象限正負（<strong>All–Sin–Tan–Cos</strong>）：第一全正、第二 \(\sin\) 正、第三 \(\tan\) 正、第四 \(\cos\) 正。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">IDENTITY 4.2</span>基本恆等式與平方連動</div>
+      <div class="concept-desc">
+        平方關係 \(\sin^2\theta+\cos^2\theta = 1\)；商數關係 \(\tan\theta = \frac{\sin\theta}{\cos\theta}\)。
+        <div class="note-line">遇 \(\sin\theta\pm\cos\theta = k\) 時，兩邊直接平方即得 \(\sin\theta\cos\theta = \frac{k^2-1}{2}\) 或 \(\frac{1-k^2}{2}\)。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">REDUCE 4.3</span>負角同界角轉銳角口訣</div>
+      <div class="concept-desc">
+        把角寫成 \(k\cdot 90^\circ\pm\alpha\)（將 \(\alpha\) 視為銳角）：「<strong>奇變偶不變，符號看象限</strong>」。
+        <div class="note-line">\(k\) 偶數不改名（\(180^\circ\pm\alpha\)）；\(k\) 奇數 \(\sin\leftrightarrow\cos\) 互換（\(90^\circ\pm\alpha\)）；正負看原本整角所在象限。特例補角 \(\sin(180^\circ-\theta)=\sin\theta,\; \cos(180^\circ-\theta)=-\cos\theta\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u4-sec-2" data-stage="concepts" data-toc="弧度與函數圖形">二、弧度量、極坐標與三角函數圖形</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">RADIAN 4.4</span>弧度制、扇形與極坐標</div>
+      <div class="concept-desc">
+        \(\pi\;\text{rad} = 180^\circ\)（\(1\;\text{rad}\approx 57.3^\circ\)）。扇形兩公式中的 \(\theta\) <strong>必用弧度</strong>：
+        <div class="eq-line">\[\text{弧長 } s = r\theta \qquad \text{扇形面積 } A = \frac{1}{2}r^2\theta = \frac{1}{2}rs\]</div>
+        <div class="note-line">極坐標轉換：\(P[r, \theta]\) 化直角坐標為 \((r\cos\theta, r\sin\theta)\)。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">WAVE 4.5</span>\(y = A\sin(\omega x+\phi)+k\) 四參數</div>
+      <div class="concept-desc">
+        基本 \(\sin x, \cos x\) 週期 \(2\pi\)、值域 \([-1,1]\)；\(\tan x\) 週期 \(\pi\)、漸近線 \(x=\frac{\pi}{2}+n\pi\)。
+        <div class="eq-line">\[\text{振幅 } = |A| \qquad \text{週期 } T = \frac{2\pi}{|\omega|}\]\[\text{中線 } y = k \qquad \text{值域 } [k-|A|,\; k+|A|]\]</div>
+        <div class="note-line">相鄰波峰與波谷水平距為 \(\frac{T}{2}\)；波峰鉛直線為對稱軸，波與中線交點皆為對稱中心。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u4-sec-3" data-stage="concepts" data-toc="和差倍角與疊合">三、和差角、倍角推導與正餘弦疊合</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>公式家族</th>
+          <th>核心公式</th>
+          <th>操作重點</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>和差角</strong></td>
+          <td>\(\sin(\alpha\pm\beta)=\sin\alpha\cos\beta\pm\cos\alpha\sin\beta\)<br>\(\cos(\alpha\pm\beta)=\cos\alpha\cos\beta\mp\sin\alpha\sin\beta\)<br>\(\tan(\alpha\pm\beta)=\frac{\tan\alpha\pm\tan\beta}{1\mp\tan\alpha\tan\beta}\)</td>
+          <td>大考附錄有附和角；可求兩斜線夾角公式。</td>
+        </tr>
+        <tr>
+          <td><strong>二倍角</strong></td>
+          <td>\(\sin 2\theta = 2\sin\theta\cos\theta\)<br>\(\cos 2\theta = 2\cos^2\theta-1 = 1-2\sin^2\theta\)</td>
+          <td>遇 \(\sin\theta\cos\theta\) 轉 \(\frac{1}{2}\sin 2\theta\)；平方項先轉 \(\cos 2\theta\) 降次。</td>
+        </tr>
+        <tr>
+          <td><strong>半角（倍角推導）</strong></td>
+          <td>\(\sin^2\frac{\theta}{2}=\frac{1-\cos\theta}{2}\)<br>\(\cos^2\frac{\theta}{2}=\frac{1+\cos\theta}{2}\)</td>
+          <td>由二倍角公式直接降次；開根號正負依 \(\frac{\theta}{2}\) 象限決定！</td>
+        </tr>
+        <tr>
+          <td><strong>正餘弦疊合</strong></td>
+          <td>\(a\sin\theta+b\cos\theta = \sqrt{a^2+b^2}\sin(\theta+\phi)\)</td>
+          <td>無範圍限制時極值 \(\pm\sqrt{a^2+b^2}\)；若 \(\theta\) 有範圍限制，必算 \(\theta+\phi\) 區間比端點！</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="lab" id="lab-trig">
+    <div class="lab-head">
+      <h4>互動實驗室：正餘弦疊合 \(y = a\sin x + b\cos x\)</h4>
+      <div class="preset-row">
+        <button type="button" data-preset="1,1.732">1 sin + √3 cos (R=2)</button>
+        <button type="button" data-preset="3,4">3 sin + 4 cos (R=5)</button>
+        <button type="button" data-preset="1,-1">sin − cos (R=√2)</button>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>係數 \(a\)</span><span data-v="a">1.0</span></label><input type="range" min="-4" max="4" step="0.2" value="1" data-k="a"></div>
+        <div class="ctrl-row"><label><span>係數 \(b\)</span><span data-v="b">1.7</span></label><input type="range" min="-4" max="4" step="0.2" value="1.732" data-k="b"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u4-sec-4" data-stage="concepts" data-toc="正餘弦定理與面積">四、正弦定理、餘弦定理與解三角形</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">LAW 4.6</span>正弦定理 vs 餘弦定理</div>
+      <div class="concept-desc">
+        <div class="eq-line">\[\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}=2R\]\[c^2 = a^2 + b^2 - 2ab\cos C\]</div>
+        <div class="note-line">知「兩角一邊」或「外接圓 \(R\)」用正弦（邊長比 \(a:b:c=\sin A:\sin B:\sin C\)）；知「三邊」或「兩邊夾角」用餘弦；中線兩半角用互補餘弦。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">AREA 4.7</span>面積公式與圓內接四邊形</div>
+      <div class="concept-desc">
+        <div class="eq-line">\[\Delta = \frac{1}{2}ab\sin C = \sqrt{s(s-a)(s-b)(s-c)} = r\cdot s = \frac{abc}{4R}\]\[s = \frac{a+b+c}{2}\]</div>
+        <div class="note-line">圓內接四邊形對角互補 \(\cos B = -\cos D\)；若遇等弦優先用「等弦對等圓周角」搭配兩次餘弦定理。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u4-sec-5" data-stage="practice" data-toc="易錯迷思辨析">五、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>判斷</th>
+          <th>常見錯誤寫法／直覺迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>扇形面積寫 \(\frac{1}{2}r^2\theta\)，\(\theta\) 直接代入 \(60^\circ\)。</td>
+          <td><strong>[修正]</strong> 弧長 \(s=r\theta\) 與面積公式中 \(\theta\) 必須是<strong>弧度</strong>！\(60^\circ\) 須轉成 \(\frac{\pi}{3}\) 代入。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>看到 \(\sin x + \sqrt{3}\cos x\)，不看區間限制直接寫最小值 \(-2\)。</td>
+          <td><strong>[修正]</strong> 若限定 \(0\le x\le\frac{\pi}{2}\)，則 \(x+\frac{\pi}{3}\in[\frac{\pi}{3},\frac{5\pi}{6}]\)，最小值發生在端點 \(x=\frac{\pi}{2}\)（值為 \(\sqrt{3}\)）。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>已知兩邊一非夾角（SSA），正弦算出 \(\sin B=\frac{5}{8}\) 就只取銳角。</td>
+          <td><strong>[修正]</strong> 若 \(b&gt;a\) 且 \(\sin B&lt;1\)，\(\angle B\) 可能是銳角也可能是鈍角，常有<strong>兩組解</strong>！</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>展開 \(\cos(A+B)\) 時誤寫成 \(\cos A\cos B + \sin A\sin B\)。</td>
+          <td><strong>[修正]</strong> \(\cos\) 和差角符號與括號內<strong>相反</strong>（\(\cos A\cos B - \sin A\sin B\)），考場可直接核對末頁附錄。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u4-sec-6" data-stage="practice" data-toc="基礎打底例題">六、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u4-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 4.1</div>
+      <span>廣義角與疊合</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>廣義角象限換算與限區間正餘弦疊合極值</h4>
+      <div class="prob">
+        <div class="subq">(1) 已知 \(\theta\) 為第二象限角且 \(\sin\theta = \frac{5}{13}\)，求 \(\cos 2\theta\) 與 \(\sin\frac{\theta}{2}\)。</div>
+        <div class="subq">(2) 設 \(0 \le x \le \frac{\pi}{2}\)，求 \(f(x) = \sqrt{3}\sin x + \cos x\) 的最大值與最小值。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 象限正負與倍半角</div>\(\theta\) 在第二象限，故 \(\cos\theta = -\frac{12}{13}\)。\(\cos 2\theta = 1 - 2\sin^2\theta = \mathbf{\frac{119}{169}}\)。因為 \(45^\circ &lt; \frac{\theta}{2} &lt; 90^\circ\)（第一象限），\(\sin\frac{\theta}{2} = +\sqrt{\frac{1-\cos\theta}{2}} = \sqrt{\frac{25}{26}} = \mathbf{\frac{5\sqrt{26}}{26}}\)。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 限區間疊合極值</div>\(f(x) = 2\sin\left(x+\frac{\pi}{6}\right)\)。因 \(\frac{\pi}{6} \le x+\frac{\pi}{6} \le \frac{2\pi}{3}\)，最高點達 \(\frac{\pi}{2}\)（\(\sin=1\)），最低點在端點 \(\frac{\pi}{6}\)（\(\sin=\frac{1}{2}\)）。故最大值 <strong>2</strong>、最小值 <strong>1</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u4-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 4.2</div>
+      <span>解三角形</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>海龍面積、內切圓與外接圓半徑一網打盡</h4>
+      <div class="prob">\(\triangle ABC\) 的三邊長分別為 \(a=13,\; b=14,\; c=15\)，試求其面積 \(\Delta\)、內切圓半徑 \(r\)、外接圓半徑 \(R\)，以及 \(\cos B\)。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 海龍與半徑</div>半周長 \(s = \frac{13+14+15}{2} = 21\)。面積 \(\Delta = \sqrt{21\cdot 8\cdot 7\cdot 6} = \mathbf{84}\)。內切圓半徑 \(r = \frac{84}{21} = \mathbf{4}\)。外接圓半徑 \(R = \frac{13\cdot 14\cdot 15}{4\cdot 84} = \mathbf{\frac{65}{8}}\)。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 餘弦求角度</div>\(\cos B = \frac{13^2+15^2-14^2}{2\cdot 13\cdot 15} = \frac{198}{390} = \mathbf{\frac{33}{65}}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u4-sec-7" data-stage="exams" data-toc="歷屆真題拆解">七、精選歷屆真題步進拆解</h2>
+
+  <div class="ledger-item" id="ex-u4-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 4.1</div>
+      <span>113 學測 #6</span>
+      <span class="ledger-tag accent">必拿圖解</span>
+    </div>
+    <div class="ledger-body">
+      <h4>雙砲台等腰與半角餘弦</h4>
+      <div class="prob">相距 \(7\) 公里 \(A, B\) 兩砲台以仰角 \(\theta\) 同擊中 \(9\) 公里外之 \(P\)（\(\theta\) 為銳角）。\(A\) 改向 \(\frac{\theta}{2}\) 擊中 \(9\) 公里外之 \(Q\)，求 \(\overline{BQ}\)。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>由等腰 \(\triangle PAB\)（腰 \(9\)、底 \(7\)）作底邊高得 \(\cos\theta = \frac{7/2}{9} = \frac{7}{18}\)。</div>
+        <div class="step"><div class="step-kicker">Step 02</div>由半角公式得 \(\cos\frac{\theta}{2} = \sqrt{\frac{1+7/18}{2}} = \frac{5}{6}\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>在 \(\triangle QAB\) 代餘弦：\(\overline{BQ} = \sqrt{9^2+7^2-2\cdot 9\cdot 7\cdot\frac{5}{6}} = \sqrt{25} = \mathbf{5}\) 公里，選 <strong>(3)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u4-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 4.2</div>
+      <span>114 學測 #17</span>
+      <span class="ledger-tag">穩均核心</span>
+    </div>
+    <div class="ledger-body">
+      <h4>圓內接四邊形對角互補與兩次餘弦</h4>
+      <div class="prob">\(\triangle ABC\) 中 \(\overline{AB}=\overline{BC}=3, \cos\angle ABC = -\frac{1}{8}\)，外接圓上點 \(D\) 滿足 \(\overline{BD}=4\) 且 \(\overline{AD}\le\overline{CD}\)，求 \(\overline{CD}\)。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>先算對角線：\(\overline{AC}^2 = 9+9-2(9)(-\frac{1}{8}) = \frac{81}{4} \Rightarrow \overline{AC}=\frac{9}{2}\)。</div>
+        <div class="step"><div class="step-kicker">Step 02</div>設 \(\overline{AD}=x, \overline{CD}=y\)。因 \(\overline{AB}=\overline{BC}=3\) 等弦對等圓周角 \(\angle ADB=\angle CDB=\theta\)，由 \(\triangle ABD\) 與 \(\triangle CBD\) 餘弦得 \(\frac{x^2+7}{8x}=\cos\theta=\frac{y^2+7}{8y} \implies xy=7\)（\(x\neq y\)）；再由 \(\triangle ADC\) 餘弦（\(\cos D = +\frac{1}{8}\)）得 \(x^2+y^2-\frac{7}{4} = \frac{81}{4} \implies x^2+y^2=22\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>整理 \((x+y)^2 = 22 + 2(7) = 36 \implies x+y=6\)，解 \(t^2-6t+7=0\) 取大根得 \(\overline{CD} = \mathbf{3+\sqrt{2}}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u4-3">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 4.3</div>
+      <span>114 學測 #10</span>
+      <span class="ledger-tag">圖形對稱</span>
+    </div>
+    <div class="ledger-body">
+      <h4>\(y=\sin(\pi x)\) 週期與交點對稱軸</h4>
+      <div class="prob">\(\Gamma: y=\sin(\pi x)\)（\(0\le x\le 3\)）與水平線 \(y=k\) 交於 \(x_1&lt;x_2&lt;1&lt;x_3\)：(1) \(k&gt;0\)　(2) 恰 3 交點　(3) \(x_1+x_2&lt;1\)　(4) 若 \(2\overline{PQ}=\overline{QR}\) 則 \(k=\frac{1}{2}\)　(5) 所有交點 \(x\) 坐標和大於 \(5\)。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>週期 \(T=2\)，\([0,1]\) 與 \([2,3]\) 皆為正半波，故 \(0&lt;k&lt;1\)（(1)對），共 \(4\) 個交點（(2)錯）。由對稱軸 \(x=\frac{1}{2}\) 與 \(x=\frac{5}{2}\) 得 \(x_1+x_2=1\)（(3)錯）、總和 \(1+5=6&gt;5\)（(5)對）。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>\(x_3=x_1+2 \Rightarrow \overline{PR}=2\)，\(2\overline{PQ}=\overline{QR} \Rightarrow \overline{PQ}=\frac{2}{3}\)，得 \(x_1=\frac{1}{2}-\frac{1}{3}=\frac{1}{6} \Rightarrow k=\sin\frac{\pi}{6}=\frac{1}{2}\)（(4)對）。選 <strong>(1, 4, 5)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u4-sec-8" data-stage="exams" data-toc="隨堂自我檢測">八、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u4-1" data-unit="三角函數">
+    <div class="quiz-tag">QUIZ 4.1 ・ 正餘弦疊合</div>
+    <p class="q">試問函數 \(f(x) = 3\sin x + 4\cos x\) 的最大值為何？</p>
+    <ol class="opts">
+      <li>\(4\)</li>
+      <li data-ok>\(5\)</li>
+      <li>\(7\)</li>
+      <li>\(25\)</li>
+    </ol>
+    <div class="why">疊合振幅 \(R = \sqrt{3^2+4^2} = 5\)，最大值為 \(5\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u4-2" data-unit="三角函數">
+    <div class="quiz-tag">QUIZ 4.2 ・ 正弦定理</div>
+    <p class="q">在 \(\triangle ABC\) 中，已知 \(\overline{BC}=4\) 且 \(\sin A = \frac{2}{3}\)，試問外接圓半徑 \(R\) 為何？</p>
+    <ol class="opts">
+      <li>\(\frac{4}{3}\)</li>
+      <li>\(2\)</li>
+      <li data-ok>\(3\)</li>
+      <li>\(6\)</li>
+    </ol>
+    <div class="why">\(2R = \frac{a}{\sin A} = \frac{4}{2/3} = 6 \implies R = 3\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u4-3" data-unit="三角函數">
+    <div class="quiz-tag">QUIZ 4.3 ・ 廣義角與平方關係</div>
+    <p class="q">已知 \(\sin\theta + \cos\theta = \frac{1}{3}\)，試問 \(\sin 2\theta\) 之值為何？</p>
+    <ol class="opts">
+      <li>\(-\frac{4}{9}\)</li>
+      <li data-ok>\(-\frac{8}{9}\)</li>
+      <li>\(\frac{4}{9}\)</li>
+      <li>\(\frac{8}{9}\)</li>
+    </ol>
+    <div class="why">兩邊平方得 \(\sin^2\theta + 2\sin\theta\cos\theta + \cos^2\theta = \frac{1}{9} \implies 1 + \sin 2\theta = \frac{1}{9} \implies \sin 2\theta = -\frac{8}{9}\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u4-4" data-unit="三角函數">
+    <div class="quiz-tag">QUIZ 4.4 ・ 弧度與扇形面積</div>
+    <p class="q">已知一扇形半徑為 \(6\)、圓心角為 \(60^\circ\)，試問此扇形面積為何？</p>
+    <ol class="opts">
+      <li>\(3\pi\)</li>
+      <li data-ok>\(6\pi\)</li>
+      <li>\(12\pi\)</li>
+      <li>\(1080\)</li>
+    </ol>
+    <div class="why">\(60^\circ = \frac{\pi}{3}\) 弧度，扇形面積 \(A = \frac{1}{2}r^2\theta = \frac{1}{2}\cdot 36\cdot \frac{\pi}{3} = 6\pi\)。</div>
+  </div>
+</section>

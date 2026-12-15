@@ -1,0 +1,240 @@
+<section class="view" id="v-u3">
+  <!-- Type C：視覺實驗室先行版式 -->
+  <div class="ed-header">
+    <div class="kicker">UNIT 03 ・ 化學・計量、物質狀態與週期表（108 課綱必修 ・ 四年合計 14.1% ・ 全科第一大單元反應與計量 8.6%）</div>
+    <h1>化學計量、相變純化與週期規律</h1>
+    <p class="lead">「反應與計量」高居學測自然配分冠軍！本單元先以相圖實驗室直觀感受三態熱量分段，再依「核心觀念 → 迷思與打底 → 真題與測驗」完整串聯物質分類分離、原子週期律、限量試劑與並行反應熱化學。</p>
+  </div>
+
+  <div class="lab" id="lab-phase" style="margin-top:0">
+    <div class="lab-head">
+      <h4>視覺先行實驗室：物質 \(P\)-\(T\) 相圖與定壓加熱總熱量（對應 115 #20）</h4>
+      <div class="preset-row">
+        <button type="button" data-preset="1.0,150,20">115 #20 原題（1 atm, 0→150°C, 20g）</button>
+        <button type="button" data-preset="1.0,240,20">跨越沸點汽化（1 atm, 0→240°C）</button>
+        <button type="button" data-preset="0.4,150,20">低於三相點直接昇華</button>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>固定壓力 \(P\)</span><span data-v="p">1.00 atm</span></label><input type="range" min="0.30" max="1.80" step="0.05" value="1.00" data-k="p"></div>
+        <div class="ctrl-row"><label><span>加熱終溫 \(T_{\text{end}}\)</span><span data-v="tend">150 °C</span></label><input type="range" min="10" max="260" step="10" value="150" data-k="tend"></div>
+        <div class="ctrl-row"><label><span>取樣質量（\(M=100\)）</span><span data-v="mass">20 g</span></label><input type="range" min="10" max="50" step="5" value="20" data-k="mass"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u3-sec-1" data-stage="concepts" data-toc="物質分類、純化分離與相圖">一、物質分類、物理分離純化與相變熱量</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">MATTER 3.1</span>純物質、溶液濃度與膠體</div>
+      <div class="concept-desc">
+        純物質（元素與化合物）具固定組成與定壓熔沸點；同種元素組成不同構造的純物質稱為<strong>同素異形體</strong>（如 \(\text{O}_2\) 與 \(\text{O}_3\)、石墨／金剛石／\(\text{C}_{60}\)）。
+        <div class="eq-line">\[C_M = \frac{n_{\text{溶質}}}{V_{\text{溶液}}(\text{L})},\qquad \text{重量百分率濃度}\;(\%) = \frac{m_{\text{溶質}}}{m_{\text{溶液}}}\times 100\%\]</div>
+        <div class="note-line"><strong>膠體溶液</strong>分散質粒子大小約 \(1\text{–}1000\;\text{nm}\)，可穿過濾紙但不可穿過半透膜，照光時因散射呈現<strong>廷得耳效應</strong>（真溶液無此效應）。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">SEPARATE 3.2</span>五大物理分離與純化原理</div>
+      <div class="concept-desc">
+        依據混合物成分性質差異選擇對應方法：
+        <ul>
+          <li><strong>過濾法</strong>：分離不溶固體與液體（顆粒大小或溶解度差）。</li>
+          <li><strong>再結晶法</strong>：利用溶解度隨溫度變化斜率差異，須經「熱水溶解 \(\to\) <strong>趁熱過濾去不溶雜質</strong> \(\to\) 降溫結晶」。</li>
+          <li><strong>蒸餾／分餾</strong>：沸點差異；<strong>分液漏斗萃取</strong>：溶質於互不相溶兩相（如水層與有機層）的分配差異。</li>
+          <li><strong>色層分析（層析）</strong>：物質在固定相與流動相之間的親和力（滯留／吸附能力）差異。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">PHASE 3.3</span>\(P\)-\(T\) 相圖與定壓加熱熱量</div>
+      <div class="concept-desc">
+        三相點為固、液、氣三相共存之唯一條件；壓力低於三相點時加熱固體將直接昇華為氣體。水之固液共存線斜率為<strong>負斜率</strong>（加壓使冰熔點降低），多數物質如 \(\text{CO}_2\) 則為正斜率。
+        <div class="eq-line">\[Q = \sum n C_{p,m}\Delta T + \sum n\Delta H_{\text{相變}}\]</div>
+        <div class="note-line">計算總熱量時斜坡段算比熱升溫、水平段算熔化／汽化潛熱，並特別核對比熱（常為 \(\text{J}\)）與相變熱（常為 \(\text{kJ}\)）單位是否已統一。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u3-sec-2" data-stage="concepts" data-toc="原子結構、週期律與化學計量">二、原子結構、週期表規律與化學計量</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">ATOMIC 3.4</span>基本定律、原子結構與同位素</div>
+      <div class="concept-desc">
+        質量守恆、定比定律與倍比定律構成道耳頓原子說基礎；現代修訂指出同種元素可能存在質量數不同的<strong>同位素</strong>（質子數 \(Z\) 相同、中子數 \(N\) 不同）。
+        <div class="note-line">同位素因核外價電子排布相同，<strong>化學性質幾乎相同</strong>，但原子質量、密度與放射性等物理性質不同。主族元素族數末位通常對應價電子數，週期數對應電子層（殼層）數。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">PERIODIC 3.5</span>週期表趨勢與三類晶體性質</div>
+      <div class="concept-desc">
+        同週期由左至右：核電荷增加吸引電子，原子半徑漸小、非金屬性增強（同族由上至下：電子層數增多，半徑增大、金屬還原性增強，如 \(\text{K} &gt; \text{Na}\)）。
+        <div class="note-line"><strong>物質導電與結構</strong>：離子化合物（金屬＋非金屬）固態不導電，熔融態或水溶液可導電；共價分子多不導電（酸類溶水可解離導電）；金屬晶體具自由移動電子，固態與液態皆能導電。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">STOICH 3.6</span>莫耳計量、氣體體積與熱化學</div>
+      <div class="concept-desc">
+        平衡反應式係數比 \(=\) 參與反應的分子數比 \(=\) 莫耳數比（同溫同壓下亦等於氣體體積比）：
+        <div class="eq-line">\[n = \frac{m}{M} = \frac{N}{6.02\times 10^{23}},\qquad V_m \approx \begin{cases}22.4\;\text{L/mol} &amp; (0{}^\circ\text{C}, 1\;\text{atm})\\24.5\;\text{L/mol} &amp; (25{}^\circ\text{C}, 1\;\text{atm})\end{cases}\]</div>
+        <div class="note-line"><strong>找限量試劑</strong>：將各反應物莫耳數 \(n\) 除以方程式係數，<strong>最小比值者即為限量試劑</strong>。<strong>並行雙反應</strong>（如同時產 \(\text{CO}/\text{CO}_2\) 或 \(\text{P}_4\text{O}_6/\text{P}_4\text{O}_{10}\)）：依各產物實際生成莫耳數分別乘上莫耳生成熱再加總；放熱反應記為 \(\Delta H &lt; 0\)、吸熱記為 \(\Delta H &gt; 0\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u3-sec-3" data-stage="practice" data-toc="易錯迷思辨析">三、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>判斷</th>
+          <th>常見錯誤寫法／直覺迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>比較 \(\text{Al}\) 與 \(\text{O}_2\) 反應時，看到 \(\text{Al}\) 的質量或莫耳數較少就直接當限量試劑。</td>
+          <td><strong>[修正]</strong> 必須比較「<strong>莫耳數 \(\div\) 平衡係數</strong>」的比值！最小值才是率先耗盡的限量試劑。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>把加熱曲線上比熱（\(\text{J/mol}\cdot{}^\circ\text{C}\)）與熔化熱（\(\text{kJ/mol}\)）算出來的數值直接相加。</td>
+          <td><strong>[修正]</strong> 兩者單位差 <strong>\(1000\) 倍</strong>（\(\text{J}\) vs \(\text{kJ}\)），相加前務必全部統一換算成 \(\text{kJ}\) 或 \(\text{J}\)。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>水沸騰冒出氣泡，或升溫時氣體在水中溶解度會跟著固體一樣上升。</td>
+          <td><strong>[修正]</strong> 氣體溶於水多為放熱過程，<strong>溫度越高、氣體溶解度反而越低</strong>；增高分壓才有助於增加氣體溶量。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>進行再結晶純化含不溶泥沙雜質的粗鹽，加熱溶解後直接放冷析出晶體即可。</td>
+          <td><strong>[修正]</strong> 降溫前若沒先「<strong>趁熱過濾</strong>」，不溶雜質會混進冷卻析出的晶體裡造成二次汙染。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u3-sec-4" data-stage="practice" data-toc="基礎打底例題">四、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u3-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 3.1</div>
+      <span>化學計量</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>限量試劑判斷與熱分解減重氣體體積計算</h4>
+      <div class="prob">
+        <div class="subq">(1) 取 \(11.2\;\text{g}\) 鐵粉（\(\text{Fe}=56\)）與 \(6.4\;\text{g}\) 氧氣（\(\text{O}_2=32\)）充分反應生成 \(\text{Fe}_2\text{O}_3\)（式量 \(160\)），試判斷限量試劑為何，並求最多可生成幾克 \(\text{Fe}_2\text{O}_3\)？</div>
+        <div class="subq">(2) 若將 \(0.20\;\text{mol}\) 碳酸鈣（\(\text{CaCO}_3\)，式量 \(100\)）高溫完全分解為氧化鈣與二氧化碳，試問固體總質量減少幾克？在 \(25{}^\circ\text{C}, 1\;\text{atm}\)（氣體莫耳體積 \(24.5\;\text{L}\)）下收集到的氣體體積為多少公升？</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 寫平衡式找限量</div>反應式為 \(4\text{Fe} + 3\text{O}_2 \to 2\text{Fe}_2\text{O}_3\)。換算莫耳數：\(n(\text{Fe}) = 11.2/56 = 0.20\;\text{mol}\)，\(n(\text{O}_2) = 6.4/32 = 0.20\;\text{mol}\)。除以係數：\(\text{Fe}\) 為 \(0.20/4 = 0.050\)，\(\text{O}_2\) 為 \(0.20/3 \approx 0.067\)，故 <strong>\(\text{Fe}\) 為限量試劑</strong>（氧氣剩 \(0.05\;\text{mol}\)）。可生成 \(\text{Fe}_2\text{O}_3\) \(0.20\times\frac{2}{4} = 0.10\;\text{mol} = 0.10\times 160 = \mathbf{16.0\;\text{g}}\)。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 熱分解逸散氣體</div>\(\text{CaCO}_3(\text{s}) \to \text{CaO}(\text{s}) + \text{CO}_2(\text{g})\uparrow\)，分解 \(0.20\;\text{mol}\) 產生 \(0.20\;\text{mol}\) \(\text{CO}_2\)。固體減重等於逸散氣體重：\(0.20\times 44 = \mathbf{8.8\;\text{g}}\)；氣體體積 \(0.20\times 24.5 = \mathbf{4.9\;\text{L}}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u3-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 3.2</div>
+      <span>相變與純化</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>分段加熱熱量單位統一與再結晶純化操作順序</h4>
+      <div class="prob">
+        <div class="subq">(1) 某純物質 \(0.50\;\text{mol}\) 在 \(1\;\text{atm}\) 下的熔點為 \(40{}^\circ\text{C}\)、沸點為 \(160{}^\circ\text{C}\)，固態與液態莫耳比熱分別為 \(80\) 與 \(100\;\text{J/mol}\cdot{}^\circ\text{C}\)，熔化熱為 \(6.0\;\text{kJ/mol}\)。求將其由 \(20{}^\circ\text{C}\) 定壓加熱至 \(100{}^\circ\text{C}\) 共需吸收多少 \(\text{kJ}\) 熱量？</div>
+        <div class="subq">(2) 現有一份混有少量不溶泥沙與微量高溶解度水溶性雜質的硝酸鉀（\(\text{KNO}_3\)）粗品，簡述如何利用物理分離法取得高純度 \(\text{KNO}_3\) 晶體。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 分段吸熱算式</div>區間 \(20\to 100{}^\circ\text{C}\) 僅跨越 \(40{}^\circ\text{C}\) 熔點（先統一為 \(\text{kJ}\)）：固態升溫 \(0.08\times (40-20) = 1.6\;\text{kJ/mol}\)；熔化 \(6.0\;\text{kJ/mol}\)；液態升溫 \(0.10\times (100-40) = 6.0\;\text{kJ/mol}\)。乘以 \(0.50\;\text{mol}\) 得總熱量 \(= 0.50\times(1.6 + 6.0 + 6.0) = \mathbf{6.8\;\text{kJ}}\)。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 再結晶標準流程</div>依序操作：以少量熱水充分溶解粗品 \(\to\) <strong>趁熱過濾</strong>去除不溶泥沙濾渣 \(\to\) 將濾液緩慢冷卻使 \(\text{KNO}_3\) 飽和析出晶體（雜質仍留於母液中）\(\to\) 過濾並以少量冰水洗滌乾燥。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u3-sec-5" data-stage="exams" data-toc="歷屆真題拆解">五、精選歷屆真題步進拆解</h2>
+
+  <div class="ledger-item" id="ex-u3-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 3.1</div>
+      <span>115 學測 #20</span>
+      <span class="ledger-tag accent">相圖熱量</span>
+    </div>
+    <div class="ledger-body">
+      <h4>由 \(P\)-\(T\) 相圖判讀熔沸點與分段加熱熱量</h4>
+      <div class="prob">化合物甲莫耳質量 \(100.0\;\text{g/mol}\)，熔化熱 \(4.0\;\text{kJ/mol}\)，固／液／氣體莫耳比熱分別為 \(100, 120, 30\;\text{J/mol}\cdot{}^\circ\text{C}\)。由圖 8 在 \(1.0\;\text{atm}\) 讀得熔點 \(50{}^\circ\text{C}\)、沸點 \(200{}^\circ\text{C}\)。求 \(20.0\;\text{g}\) 由 \(0{}^\circ\text{C}\) 加熱至 \(150{}^\circ\text{C}\) 所需熱量。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>莫耳數 \(n = 20.0 / 100.0 = 0.20\;\text{mol}\)。加熱區間 \(0\to 150{}^\circ\text{C}\) 僅跨越 \(50{}^\circ\text{C}\) 熔點（未達 \(200{}^\circ\text{C}\) 沸點）。</div>
+        <div class="step"><div class="step-kicker">Step 02</div>分段計算並統一為 \(\text{kJ}\)：固體升溫 \(0.20\times 0.10\times 50 = 1.0\;\text{kJ}\)；熔化 \(0.20\times 4.0 = 0.8\;\text{kJ}\)；液體升溫 \(0.20\times 0.12\times 100 = 2.4\;\text{kJ}\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (A) 4.2 kJ</div>合計 \(1.0 + 0.8 + 2.4 = \mathbf{4.2\;\text{kJ}}\)，選 <strong>(A)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u3-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 3.2</div>
+      <span>115 學測 #22</span>
+      <span class="ledger-tag">雙路徑熱化學</span>
+    </div>
+    <div class="ledger-body">
+      <h4>未平衡並聯反應式的熱量直接拆算</h4>
+      <div class="prob">\(1\;\text{mol}\) \(\text{P}_4\) 生成 \(\text{P}_4\text{O}_6\) 放熱 \(1640\;\text{kJ}\)，生成 \(\text{P}_4\text{O}_{10}\) 放熱 \(3000\;\text{kJ}\)。今取 \(12.4\;\text{g}\) \(\text{P}_4\) 反應後得 \(5.5\;\text{g}\) \(\text{P}_4\text{O}_6\) 與 \(21.3\;\text{g}\) \(\text{P}_4\text{O}_{10}\)，求反應熱 \(Q\)。（\(\text{P}=31, \text{O}=16\)）</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>換算產物莫耳數：\(M(\text{P}_4\text{O}_6)=220\Rightarrow n_1 = 5.5/220 = 0.025\;\text{mol}\)；\(M(\text{P}_4\text{O}_{10})=284\Rightarrow n_2 = 21.3/284 = 0.075\;\text{mol}\)。合計消耗 \(\text{P}_4\) 恰為 \(0.10\;\text{mol}\)（\(12.4/124\)）。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (C) −266 kJ</div>放熱須寫負號：\(Q = -(0.025\times 1640 + 0.075\times 3000) = -(41 + 225) = \mathbf{-266\;\text{kJ}}\)，選 <strong>(C)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u3-3">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 3.3</div>
+      <span>115 學測 #25–27, #44–46</span>
+      <span class="ledger-tag accent">實驗與計量</span>
+    </div>
+    <div class="ledger-body">
+      <h4>香蕉提取鉀鹽（熱分解減重）與量子點莫耳計量</h4>
+      <div class="prob">(1) 115 #27：高氯酸鉀 \(\text{KClO}_4\)（\(138.5\;\text{g/mol}\)）於 \(600{}^\circ\text{C}\) 分解後重量減少 \(46.2\%\)，判定產物與反應式係數和。(2) 115 #46：樣品 4 得 \(\text{Zn}^{2+} = \text{S}^{2-} = 88.0\times 10^{-6}\;\text{mol}\)，每顆含 \(110\) 個 \(\text{ZnS}\)，求量子點莫耳數與每顆克數。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · #27 減重比例驗證</div>\(\text{KClO}_4 \to \text{KCl} + 2\text{O}_2\uparrow\)，減重比 \(\frac{138.5 - 74.5}{138.5} = \frac{64}{138.5} \approx 46.2\%\) 吻合！最小係數和 \(1+1+2 = 4\)，\(\text{Cl}\) 由 \(+7\) 降為 \(-1\) 被還原（#27 選 <strong>ABE</strong>）。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · #46 非選列式（4 分）</div><strong>(a)</strong> \(\text{ZnS}\) 共 \(88\times 10^{-6}\;\text{mol}\)，除以每顆 \(110\) 個得量子點 \(\frac{88\times 10^{-6}}{110} = \mathbf{8\times 10^{-7}\;\text{mol}}\)（2 分）。<strong>(b)</strong> \(\text{ZnS}\) 式量 \(65.4+32.0=97.4\)，每顆質量 \(\frac{110}{6.02\times 10^{23}}\times 97.4 \approx \mathbf{1.78\times 10^{-20}\;\text{g}}\)（2 分）。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u3-sec-6" data-stage="exams" data-toc="隨堂自我檢測">六、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u3-1" data-unit="反應與計量" data-subj="化學">
+    <div class="quiz-tag">QUIZ 3.1 ・ 質量守恆與限量試劑（仿 113 #25）</div>
+    <p class="q">取 \(5.4\;\text{g}\) 金屬 \(\text{Al}\)（原子量 \(27.0\)）與 \(6.4\;\text{g}\) 氧氣 \(\text{O}_2\)（分子量 \(32.0\)）在密閉容器內完全反應生成 \(\text{Al}_2\text{O}_3\)（式量 \(102.0\)），最多可生成多少克 \(\text{Al}_2\text{O}_3\)？</p>
+    <ol class="opts">
+      <li>\(6.8\;\text{g}\)</li>
+      <li data-ok>\(10.2\;\text{g}\)</li>
+      <li>\(11.8\;\text{g}\)</li>
+      <li>\(13.6\;\text{g}\)</li>
+    </ol>
+    <div class="why">\(n(\text{Al}) = 5.4/27 = 0.20\;\text{mol}\)，\(n(\text{O}_2) = 6.4/32 = 0.20\;\text{mol}\)。由 \(4\text{Al} + 3\text{O}_2 \to 2\text{Al}_2\text{O}_3\)，\(\text{Al}\) 為限量試劑，生成 \(\text{Al}_2\text{O}_3\) \(0.10\;\text{mol} = 0.10\times 102 = 10.2\;\text{g}\)（氧氣剩 \(0.05\;\text{mol}\)）。</div>
+  </div>
+
+  <div class="quiz" id="q-u3-2" data-unit="物質狀態與分離純化" data-subj="化學">
+    <div class="quiz-tag">QUIZ 3.2 ・ 氣體製備與物質純化</div>
+    <p class="q">實驗室欲分離「難溶於水的硫酸鋇（\(\text{BaSO}_4\)）粉末」與「易溶於水的氯化鉀（\(\text{KCl}\)）固體」混合物，先加入足量純水攪拌後，依序應採用哪兩種分離操作即可分別取回兩種純固體？</p>
+    <ol class="opts">
+      <li data-ok>先過濾取得 \(\text{BaSO}_4\) 濾渣，再將濾液蒸發結晶取得 \(\text{KCl}\)</li>
+      <li>先蒸餾分離水分，再以乙醚萃取 \(\text{BaSO}_4\)</li>
+      <li>先進行濾紙層析，再以離心機沉澱 \(\text{KCl}\)</li>
+      <li>先加熱昇華 \(\text{KCl}\)，再加水沉澱 \(\text{BaSO}_4\)</li>
+    </ol>
+    <div class="why">不溶固體與可溶鹽類混合時，加水溶解後以濾紙過濾即分離出不溶濾渣，濾液再蒸發濃縮結晶即可取回可溶鹽。</div>
+  </div>
+</section>

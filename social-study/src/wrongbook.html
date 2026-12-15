@@ -1,0 +1,30 @@
+<section class="view" id="v-wrongbook">
+  <div class="folio-head">
+    <div class="folio-num">WB</div>
+    <div>
+      <div class="folio-kicker">PERSONAL ERROR LEDGER・AUTO-COLLECTED</div>
+      <h1>個人錯題追蹤帳本</h1>
+      <p>凡是在單元隨堂測驗答錯、歷屆試題自我評分標記為「小失誤／需重練」，或三回全真模擬卷扣分與未作答之題目，皆會自動彙整於此並保存於本機瀏覽器。</p>
+    </div>
+  </div>
+
+  <div class="exambar" style="position:static;">
+    <div class="timer-box">
+      <label for="wbUnitFilter" style="font-size:13.5px;font-weight:700;">篩選科別／來源：</label>
+      <select id="wbUnitFilter" style="padding:6px 10px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);font-family:var(--font-sans);border-radius:0;">
+        <option value="ALL">全部待複習錯題</option>
+        <option value="歷史">歷史科</option>
+        <option value="地理">地理科</option>
+        <option value="公民">公民與社會科</option>
+      </select>
+    </div>
+    <div class="solbar" style="margin:0;">
+      <button type="button" id="btnExportWb">匯出進度 (JSON)</button>
+      <button type="button" id="btnImportWb">匯入還原</button>
+      <input type="file" id="inpImportWb" accept="application/json" style="display:none;">
+      <button type="button" class="accent" id="btnClearWb">清空錯題本</button>
+    </div>
+  </div>
+
+  <div id="wbList"></div>
+</section>

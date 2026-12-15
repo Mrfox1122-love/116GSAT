@@ -1,0 +1,277 @@
+<section class="view" id="v-u2">
+  <!-- Type B：全寬大標 -->
+  <div class="ed-header">
+    <div class="kicker">UNIT 02 ・ 代數與函數 ・ 高一實數指數＋高二指對數函數（占比 8.8%）</div>
+    <h1>指數與對數</h1>
+    <p class="lead">指對數是最穩定的單選基本分來源，也是半衰期、分貝與地震規模等生活題工具。本單元按三階段梳理：指數擴充與運算律、單調變號與科學估位、以及實戰驗證。</p>
+  </div>
+
+  <h2 id="u2-sec-1" data-stage="concepts" data-toc="指數律與對數定義">一、指數擴充與對數定義、運算律</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">EXP 2.1</span>指數擴充與底數限制</div>
+      <div class="concept-desc">
+        由整數次方擴充至實數次方時，必須限制底數條件避免矛盾：
+        <div class="eq-line">\[a^0 = 1,\; a^{-n} = \frac{1}{a^n}\;(a\neq 0) \qquad a^{m/n} = \sqrt[n]{a^m}\;(\text{必 } a&gt;0)\]</div>
+        <div class="note-line">比大小先化「同底比指數」或「同指數比底數」（例：\(2^{50}=32^{10} &gt; 3^{30}=27^{10}\)）。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">LOG 2.2</span>對數定義與定義域鐵則</div>
+      <div class="concept-desc">
+        \(a^x = b \iff x = \log_a b\)，寫成對數的充要條件為 <strong>\(a&gt;0,\; a\neq 1,\; b&gt;0\)</strong>。
+        <div class="note-line">函數比較：\(y=\log(x^2)\) 定義域為 \(x\neq 0\)（兩支對稱圖形）；\(y=2\log x\) 僅允許 \(x&gt;0\)（僅右支）！兩者不等價。解方程必代回原真數驗根。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">RULES 2.3</span>對數四大運算律與換底</div>
+      <div class="concept-desc">
+        真數相乘變對數相加、相除變相減；次方可提出為係數比：
+        <div class="eq-line">\[\log_a(xy)=\log_a x+\log_a y \qquad \log_{a^n}(b^m)=\frac{m}{n}\log_a b\]\[\log_a b = \frac{\log_c b}{\log_c a}\]</div>
+        <div class="note-line">實用推論：倒數律 \(\log_a b \cdot \log_b a = 1\)；連鎖乘積 \(\log_a b\cdot\log_b c = \log_a c\)；互換律 \(a^{\log_b c} = c^{\log_b a}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u2-sec-2" data-stage="concepts" data-toc="函數圖形與不等式">二、指對數函數圖形、對稱變換與不等式</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>底數條件</th>
+          <th>指數函數 \(y = a^x\)</th>
+          <th>對數函數 \(y = \log_a x\)</th>
+          <th>單調性與解不等式</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>\(a &gt; 1\)</strong></td>
+          <td>過 \((0,1)\)，漸近線 \(y=0\)<br>嚴格遞增、凹口向上</td>
+          <td>過 \((1,0)\)，漸近線 \(x=0\)<br>嚴格遞增、凹口向下</td>
+          <td>同向保持：<br>\(a^u &gt; a^v \iff u &gt; v\)<br>\(\log_a u &gt; \log_a v \iff u &gt; v &gt; 0\)</td>
+        </tr>
+        <tr>
+          <td><strong>\(0 &lt; a &lt; 1\)</strong></td>
+          <td>過 \((0,1)\)，漸近線 \(y=0\)<br>嚴格遞減、凹口向上</td>
+          <td>過 \((1,0)\)，漸近線 \(x=0\)<br>嚴格遞減、凹口向上</td>
+          <td><strong>必須變號</strong>：<br>\(a^u &gt; a^v \iff u &lt; v\)<br>\(\log_a u &gt; \log_a v \iff 0 &lt; u &lt; v\)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">GRAPH 2.4</span>圖形對稱與平移同義性</div>
+      <div class="concept-desc">
+        \(y = a^x\) 與 \(y = \log_a x\) 互為反函數，圖形關於直線 <strong>\(y = x\)</strong> 對稱。
+        <div class="note-line">對數的水平伸縮相當於鉛直平移：\(y = \log_2(8x) = \log_2 x + 3\)。解方程式遇 \(a^{2x}-5a^x+4=0\) 時令 \(t=a^x&gt;0\)，僅保留正根。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lab" id="lab-exp">
+    <div class="lab-head">
+      <h4>互動實驗室：\(y=a^x\) 與 \(y=\log_a x\) 關於 \(y=x\) 對稱</h4>
+      <div class="preset-row">
+        <button type="button" data-preset="2">a = 2（遞增）</button>
+        <button type="button" data-preset="0.5">a = 0.5（遞減）</button>
+        <button type="button" data-preset="1.4">a = 1.4（緩增）</button>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>底數 \(a\)</span><span data-v="a">2.00</span></label><input type="range" min="0.25" max="3.5" step="0.05" value="2" data-k="a"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u2-sec-3" data-stage="concepts" data-toc="首數尾數與模型">三、常用對數、首尾數科學估位與應用模型</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">SCIENTIFIC 2.5</span>首數與尾數嚴格定義</div>
+      <div class="concept-desc">
+        正實數 \(N = a\times 10^n\)（\(1\le a&lt;10,\; n\in\mathbb{Z}\)）取常用對數：
+        <div class="eq-line">\[\log N = n + \log a \qquad (\text{首數 } n\in\mathbb{Z},\; \text{尾數 } 0 \le \log a &lt; 1)\]</div>
+        <div class="note-line">\(n\ge 0\) 時 \(N\) 為 \(n+1\) 位數；\(n&lt;0\) 時 \(N\) 在小數點後第 \(|n|\) 位始非零。比對 \(\log a\) 落在哪兩 \(\log k\) 之間即知首位數字。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">MODELS 2.6</span>三大跨科與半對數模型</div>
+      <div class="concept-desc">
+        <ul>
+          <li><strong>半衰期／複利</strong>：\(N(t)=N_0\left(\frac{1}{2}\right)^{t/T}\)、\(P(1+r)^n\)。</li>
+          <li><strong>分貝／地震規模</strong>：\(\text{dB}=10\log(I/I_0)\)（差 \(10\) 分貝能量差 \(10\) 倍）；地震規模差 \(2\) 能量差 \(1000\) 倍。</li>
+          <li><strong>半對數直線</strong>：縱軸標 \(\log y\) 呈直線 \(\log y = mx+k \iff y = 10^k (10^m)^x\)。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u2-sec-4" data-stage="practice" data-toc="易錯迷思辨析">四、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>判斷</th>
+          <th>常見錯誤寫法／直覺迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>若 \(\log x = -2.3010\)，首數為 \(-2\)、尾數為 \(-0.3010\)，小數點後第 \(2\) 位不為 \(0\)。</td>
+          <td><strong>[修正]</strong> 尾數必滿足 \(0 \le \beta &lt; 1\)！應改寫為 \(-2.3010 = \mathbf{-3 + 0.6990}\)，故小數點後第 \(3\) 位為 \(5\)。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>\(\log_a(x+y) = \log_a x + \log_a y\) 或 \(\frac{\log_a x}{\log_a y} = \log_a(x-y)\)。</td>
+          <td><strong>[修正]</strong> 真數相加不能拆！唯有真數<strong>相乘</strong>才等於對數相加，唯有兩對數<strong>相減</strong>才等於真數相除。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>解 \(\log_{1/2}(x-1) &gt; -2 \implies x-1 &gt; (1/2)^{-2} = 4\)。</td>
+          <td><strong>[修正]</strong> 底數 \(\frac{1}{2}&lt;1\) 須<strong>變號</strong>（\(x-1&lt;4\)），且真數大於 \(0\)（\(x-1&gt;0\)），正解為 \(1 &lt; x &lt; 5\)。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u2-sec-5" data-stage="practice" data-toc="基礎打底例題">五、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u2-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 2.1</div>
+      <span>對數方程式</span>
+      <span class="ledger-tag">定義域檢查</span>
+    </div>
+    <div class="ledger-body">
+      <h4>對數方程解完務必檢驗真數大於零</h4>
+      <div class="prob">解對數方程式 \(\log_2(x-1) + \log_2(x-3) = 3\)。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 列定義域與合併</div>先列真數條件：\(x-1&gt;0\) 且 \(x-3&gt;0 \implies x &gt; 3\)。合併左式：\[\log_2[(x-1)(x-3)] = 3 \implies (x-1)(x-3) = 2^3 = 8\]</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 解二次方程並捨去增根</div>展開得 \(x^2 - 4x - 5 = 0 \implies (x-5)(x+1) = 0\)。因 \(x&gt;3\)，\(x=-1\) 捨去，唯一正解為 <strong>\(x = 5\)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u2-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 2.2</div>
+      <span>科學估位</span>
+      <span class="ledger-tag">負首數與首位數</span>
+    </div>
+    <div class="ledger-body">
+      <h4>負指數小數首位不為零之位數與數字判斷</h4>
+      <div class="prob">已知 \(\log 2 \approx 0.3010,\; \log 3 \approx 0.4771\)，試問 \((0.6)^{10}\) 化為小數後，從小數點後第幾位開始出現非零數字？該數字為何？</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 取常用對數</div>\(\log(0.6)^{10} = 10(\log 2 + \log 3 - 1) \approx 10(0.3010 + 0.4771 - 1) = -2.219\)。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 拆成整數首數與正尾數</div>改寫成 \(-2.219 = \mathbf{-3} + \mathbf{0.781}\)。首數為 \(-3\)，故小數點後第 <strong>3 位</strong>出現非零數字。因 \(\log 6 \approx 0.7781 &lt; 0.781 &lt; \log 7 \approx 0.8451\)，首位非零數字為 <strong>6</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u2-sec-6" data-stage="exams" data-toc="歷屆真題拆解">六、精選歷屆真題步進拆解</h2>
+
+  <div class="ledger-item" id="ex-u2-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 2.1</div>
+      <span>115 學測 #3</span>
+      <span class="ledger-tag accent">必拿送分</span>
+    </div>
+    <div class="ledger-body">
+      <h4>等差與等比指數連動</h4>
+      <div class="prob">設 \(f(x)=a^x\)（\(a&gt;0\)）。已知 \(c_1, c_2, c_3\) 是公差為 \(\frac{10}{3}\) 的等差數列，且 \(f(c_1), f(c_2), f(c_3)\) 是公比為 \(4\) 的等比數列。則等比數列 \(f(10), f(8), f(6)\) 的公比為何？</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>由公比定義 \(\frac{f(c_2)}{f(c_1)} = a^{c_2-c_1} = a^{10/3} = 4 = 2^2 \implies a = 2^{3/5}\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>\(f(10), f(8), f(6)\) 公差為 \(-2\)，故公比為 \(a^{-2} = (2^{3/5})^{-2} = \mathbf{2^{-6/5}}\)，選 <strong>(1)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u2-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 2.2</div>
+      <span>113 學測 #1</span>
+      <span class="ledger-tag accent">必拿送分</span>
+    </div>
+    <div class="ledger-body">
+      <h4>藥物半衰期模型</h4>
+      <div class="prob">體內殘留量隨時間呈指數型衰退，服用 2 小時後殘留一半劑量。下列哪一選項正確？(1) 3 小時後 \(\frac{1}{3}\)　(2) 4 小時後 \(\frac{1}{4}\)　(3) 6 小時後 \(\frac{1}{6}\)　(4) 8 小時後 \(\frac{1}{8}\)　(5) 10 小時後 \(\frac{1}{10}\)</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">最終答案</div>每 2 小時乘以 \(\frac{1}{2}\)：4 小時為 2 個半衰期，殘留 \(\left(\frac{1}{2}\right)^2 = \mathbf{\frac{1}{4}}\)，選 <strong>(2)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u2-3">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 2.3</div>
+      <span>113 學測 #7</span>
+      <span class="ledger-tag">定義域陷阱</span>
+    </div>
+    <div class="ledger-body">
+      <h4>對數關係式等價判別（多選）</h4>
+      <div class="prob">令圖形 \(\Gamma: y = \log x\)。下列哪些關係式圖形與 \(\Gamma\) 完全相同？(1) \(y+\frac{1}{2}=\log(5x)\)　(2) \(2y=\log(x^2)\)　(3) \(3y=\log(x^3)\)　(4) \(x=10^y\)　(5) \(x^3=10^{(y^3)}\)</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>\(\Gamma\) 要求 \(x&gt;0\) 且 \(y\in\mathbb{R}\)。逐項檢驗：(1) \(\log 5 \neq \frac{1}{2}\) 錯；(2) 允許 \(x&lt;0\)（多出左半支）錯；(5) 取對數為 \(3\log x = y^3\) 錯。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>(3) \(x^3&gt;0 \iff x&gt;0\) 且 \(3y=3\log x\) 等價；(4) \(x=10^y&gt;0\) 等價。選 <strong>(3, 4)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u2-sec-7" data-stage="exams" data-toc="隨堂自我檢測">七、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u2-1" data-unit="指對數">
+    <div class="quiz-tag">QUIZ 2.1 ・ 首尾數估位</div>
+    <p class="q">已知 \(\log 2 \approx 0.3010\)，試問 \(2^{50}\) 展開後是一個幾位數的整數？</p>
+    <ol class="opts">
+      <li>\(15\) 位數</li>
+      <li data-ok>\(16\) 位數</li>
+      <li>\(17\) 位數</li>
+      <li>\(50\) 位數</li>
+    </ol>
+    <div class="why">\(\log(2^{50}) = 50 \times 0.3010 = 15.05\)，首數 \(15\)，故為 \(15 + 1 = 16\) 位數。</div>
+  </div>
+
+  <div class="quiz" id="q-u2-2" data-unit="指對數">
+    <div class="quiz-tag">QUIZ 2.2 ・ 半衰期計算</div>
+    <p class="q">某放射性物質半衰期為 \(4\) 小時，經過 \(12\) 小時後殘留量為原來的幾分之幾？</p>
+    <ol class="opts">
+      <li>\(\frac{1}{3}\)</li>
+      <li>\(\frac{1}{4}\)</li>
+      <li>\(\frac{1}{6}\)</li>
+      <li data-ok>\(\frac{1}{8}\)</li>
+    </ol>
+    <div class="why">經歷 \(12 \div 4 = 3\) 個半衰期，殘留比例為 \(\left(\frac{1}{2}\right)^3 = \frac{1}{8}\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u2-3" data-unit="指對數">
+    <div class="quiz-tag">QUIZ 2.3 ・ 對數換底與運算律</div>
+    <p class="q">試計算 \(\log_2 9 \cdot \log_3 8\) 之值為何？</p>
+    <ol class="opts">
+      <li>\(4\)</li>
+      <li>\(5\)</li>
+      <li data-ok>\(6\)</li>
+      <li>\(12\)</li>
+    </ol>
+    <div class="why">\(\log_2(3^2) \cdot \log_3(2^3) = (2\log_2 3)(3\log_3 2) = 6 \cdot (\log_2 3 \cdot \log_3 2) = 6\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u2-4" data-unit="指對數">
+    <div class="quiz-tag">QUIZ 2.4 ・ 小於 1 底數對數不等式</div>
+    <p class="q">滿足不等式 \(\log_{1/2}(2x - 3) \ge -2\) 的實數 \(x\) 範圍為何？</p>
+    <ol class="opts">
+      <li>\(x \le \frac{7}{2}\)</li>
+      <li>\(\frac{3}{2} \le x \le \frac{7}{2}\)</li>
+      <li data-ok>\(\frac{3}{2} &lt; x \le \frac{7}{2}\)</li>
+      <li>\(x \ge \frac{7}{2}\)</li>
+    </ol>
+    <div class="why">底數 \(\frac{1}{2}&lt;1\) 故不等號反轉：\(0 &lt; 2x-3 \le \left(\frac{1}{2}\right)^{-2} = 4 \implies 3 &lt; 2x \le 7 \implies \frac{3}{2} &lt; x \le \frac{7}{2}\)。</div>
+  </div>
+</section>

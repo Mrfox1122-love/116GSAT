@@ -1,0 +1,73 @@
+<section class="view" id="v-cheat">
+  <div class="ed-header">
+    <div class="kicker">QUICK REFERENCE ・ 30-SECOND DECISION TREE FOR MATH B</div>
+    <h1>考前 30 秒急救箱（數 B 專用版）</h1>
+    <p class="lead">進考場前最後 10 分鐘只讀這一頁：彙整數 B 最常出現的 10 種情境模型決策樹、試卷末頁未附的必背公式，以及 10 個歷屆專扣大意的考場陷阱。</p>
+  </div>
+
+  <h2 id="cheat-sec-1">01 / 數 B 題型決策樹（看見關鍵字立刻反射解法）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead><tr><th>題目出現的關鍵字</th><th>立刻啟動的解法</th><th>對應</th></tr></thead>
+      <tbody>
+        <tr><td>「誤差百分比」「數線上距離和 \(|x-a|+|x-b|=k\)」</td><td>先看兩定點距離 \(|a-b|\)：\(k&gt;|a-b|\) 有 2 解、\(k=|a-b|\) 無限多解、\(k&lt;|a-b|\) 無解。</td><td><button type="button" class="btn" data-jump="v-u1">01</button></td></tr>
+        <tr><td>「連續複利 \(Pe^{rt}\)」「自然對數 \(\ln\)」「年平均成長率」</td><td>兩邊同取 \(\ln\) 消去 \(e\)；\(k\) 年總倍率 \((1+p_1)\cdots(1+p_k)=\frac{Y}{X}\)，年均率為 \(\sqrt[k]{Y/X}-1\)。</td><td><button type="button" class="btn" data-jump="v-u2">02</button></td></tr>
+        <tr><td>「領海平行線」「圓切線／星軌旋轉 \(90^\circ\)」</td><td>平行線常數差除以 \(\sqrt{a^2+b^2}\) 得距離；向量 \((x,y)\) 逆轉 \(90^\circ\) 變 \((-y,x)\)。</td><td><button type="button" class="btn" data-jump="v-u3">03</button></td></tr>
+        <tr><td>「正弦模型 \(a\sin(bx)+c\)」「週期／燈泡／撞球」</td><td>一個正波峰 \(a\sin(bx)\) 從 \(0\) 到正再回 \(0\) 的長度為半週期 \(\pi/b\)；多週期問題找 \(\mathrm{lcm}\)。</td><td><button type="button" class="btn" data-jump="v-u4">04</button></td></tr>
+        <tr><td>「北緯 \(\phi\) 緯圓」「地球儀大圓最短路徑」</td><td>北緯 \(\phi\) 半徑必乘 \(\cos\phi\)（\(r=R\cos\phi\)）；經度差 \(180^\circ\) 兩點最短路徑<strong>必經極點</strong>，弧角為 \(2(90^\circ-\phi)\)。</td><td><button type="button" class="btn" data-jump="v-u5">05</button></td></tr>
+        <tr><td>「單點透視法」「消失點」「地面等高柱」</td><td>圖上垂直線段長正比於「與地平線的縱向距離」，且所有平行進深線皆交於同一消失點 \(V\)。</td><td><button type="button" class="btn" data-jump="v-u5">05</button></td></tr>
+        <tr><td>「直圓錐面」「手電筒／大小燈罩截痕」</td><td>比「平面與軸線交角 \(\beta\)」和「半頂角 \(\alpha\)」：\(\beta=90^\circ\) 圓、\(\beta&gt;\alpha\) 橢圓、\(\beta=\alpha\) 拋物線、\(\beta&lt;\alpha\) 雙曲線。</td><td><button type="button" class="btn" data-jump="v-u6">06</button></td></tr>
+        <tr><td>「已知 \(A\vec{u}_1, A\vec{u}_2\) 求反矩陣或 \(A\vec{v}\)」</td><td>把 \(\vec{v}\) 拆成 \(\vec{u}_1, \vec{u}_2\) 線性組合；記住 \(A\vec{u}_1=\vec{e}_1 \implies A^{-1}\vec{e}_1=\vec{u}_1\)（即為 \(A^{-1}\) 第一行）！</td><td><button type="button" class="btn" data-jump="v-u6">06</button></td></tr>
+        <tr><td>「有近視中…占少數」「同時報考數 A、數 B」</td><td>直接畫 \(2\times 2\) 列聯表或設全體 100 人，依語意「誰是分母」寫出明確不等式或比值。</td><td><button type="button" class="btn" data-jump="v-u7">07</button></td></tr>
+        <tr><td>「百分位數 \(P_k\)」「標準差與迴歸直線」</td><td>\(n\times\frac{k}{100}\) 若為整數 \(m\) 取第 \(m, m+1\) 平均；非整數無條件進位。迴歸斜率 \(m=r\frac{\sigma_Y}{\sigma_X}\)。</td><td><button type="button" class="btn" data-jump="v-u7">07</button></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="cheat-sec-2">02 / 試卷附錄 vs 數 B 必背公式對照</h2>
+  <div class="two-col-ed">
+    <div class="ed-block">
+      <div class="block-label">OFFICIAL APPENDIX / 試卷末頁已附（會用即可）</div>
+      <ul>
+        <li>等差與等比級數前 \(n\) 項和 \(S_n\)</li>
+        <li>\(\triangle ABC\) 正弦定理與餘弦定理</li>
+        <li>一維平均 \(\mu_X\) 與標準差 \(\sigma_X\) 公式</li>
+        <li>二維相關係數 \(r_{X,Y}\) 與迴歸直線 \(y-\mu_Y=r_{X,Y}\frac{\sigma_Y}{\sigma_X}(x-\mu_X)\)</li>
+        <li>參考數值：\(\sqrt{2}\approx 1.414,\; \sqrt{3}\approx 1.732,\; \sqrt{5}\approx 2.236,\; \sqrt{6}\approx 2.449,\; \pi\approx 3.142\)</li>
+        <li>常用對數：\(\log 2\approx 0.3010,\; \log 3\approx 0.4771,\; \log 5\approx 0.6990,\; \log 7\approx 0.8451\)</li>
+      </ul>
+    </div>
+    <div class="ed-block emphasis">
+      <div class="block-label">MUST MEMORIZE / 大考不附的 10 個數 B 救命公式</div>
+      <ol>
+        <li>連續複利與自然對數：\(A(t)=P e^{rt} \iff t = \frac{1}{r}\ln\left(\frac{A}{P}\right)\)。</li>
+        <li>三次對稱中心：\(h = -\frac{b}{3a},\; k=f(h)\)，\(f(x)=a(x-h)^3+p(x-h)+k\)。</li>
+        <li>點線距／平行線距：\(d=\frac{|ax_0+by_0+c|}{\sqrt{a^2+b^2}}\)、\(\frac{|c_1-c_2|}{\sqrt{a^2+b^2}}\)。</li>
+        <li>向量垂直旋轉 \(90^\circ\)：\((x,y)\) 逆時針轉 \(90^\circ\) 為 \((-y,x)\)，順時針為 \((y,-x)\)。</li>
+        <li>北緯 \(\phi\) 緯圓半徑：\(r = R\cos\phi\)；大圓圓心角 \(\theta\) 弧長 \(= R\theta\)（弧度）。</li>
+        <li>單點透視相似比：圖上高度比 \(=\) 到消失線（地平線）的縱向距離比。</li>
+        <li>圓錐截痕判別：\(\beta &gt; \alpha\) 橢圓、\(\beta = \alpha\) 拋物線、\(\beta &lt; \alpha\) 雙曲線（不過頂點）。</li>
+        <li>等分點含 \(60^\circ\) 三角形：\(3k\) 等分點中先數相隔 \(k\) 格底邊再扣正三角形重複計數。</li>
+        <li>角錐／四面體體積：\(V = \frac{1}{3}\times\text{底面積}\times\text{高}\)；海龍面積 \(\sqrt{s(s-a)(s-b)(s-c)}\)。</li>
+        <li>平均年成長率（幾何平均）：\((1+r_{\text{年均}})^n = (1+r_1)(1+r_2)\cdots(1+r_n)\)。</li>
+      </ol>
+    </div>
+  </div>
+
+  <h2 id="cheat-sec-3">03 / 考場 10 大數 B 高頻地雷檢查清單</h2>
+  <div class="ed-block warn-block">
+    <div class="block-label">CRITICAL CHECKLIST / 交卷前務必核對</div>
+    <ol>
+      <li><strong>平均年成長率不是算術平均</strong>：4 年成長率是相乘開 4 次方根，不可相加除以 4（113 #11）。</li>
+      <li><strong>大圓最短路徑不走緯線</strong>：北緯 \(30^\circ\) 兩點（經度差 \(180^\circ\)）最短距離走極點大圓，不是沿緯線走！</li>
+      <li><strong>圓錐半頂角 \(\alpha\) vs 軸線交角 \(\beta\)</strong>：題目給的有時是「全發散角 \(60^\circ\)」，記得先除以 \(2\) 得半頂角 \(30^\circ\)（112 #7）。</li>
+      <li><strong>餘式次數必須嚴格小於除式</strong>：將商式加 1 時若餘式仍是二次（如 \(-x^2\)），可能把多出的 \(x^2+5x+1\) 消成一次餘式 \(5x+1\)（113 #9）。</li>
+      <li><strong>多項式大數比值先判正負號</strong>：兩負數比較大小時，絕對值越大反而越小（115 #9）。</li>
+      <li><strong>單點透視別忽略柱底到地平線距離</strong>：離畫面越遠（靠近地平線）柱子畫得越短，不可直接用畫布長度比大小（114 #7）。</li>
+      <li><strong>週期來回與總次數</strong>：軌道長 \(L\) 來回一趟週期是 \(2L/v\)，不是 \(L/v\)（113 #10）。</li>
+      <li><strong>領海在「外側」要檢查符號</strong>：寫出兩條平行線後，代內側已知點確認兩線是否落在該點同側或異側（115 #6）。</li>
+      <li><strong>「中位數」沒有線性平均推論</strong>：給平均數 \(\mu\) 與比例縮放無法推得中位數數值（115 #10）。</li>
+      <li><strong>多選題寧缺勿濫</strong>：錯 1 剩 3 分、錯 2 剩 1 分、錯 3 歸零；沒有把握的選項絕不亂猜。</li>
+    </ol>
+  </div>
+</section>

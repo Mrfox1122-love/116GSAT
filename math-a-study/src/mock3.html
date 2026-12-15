@@ -1,0 +1,384 @@
+<section class="view mock-view" id="v-mock3" data-round="模擬第三回">
+  <div class="ed-header">
+    <div class="kicker">MOCK EXAM 03 ・ 100 分鐘 ・ 滿分 100 分 ・ 素養與實戰決勝</div>
+    <h1>全真模擬考第三回：衝前實戰卷</h1>
+    <p class="lead">本回納入近年大考高頻的「實境素養題」（分貝倍數、備援感測器機率、氣候轉移矩陣、傾斜太陽能板空間極值），幫你測試面對陌生情境時的拆題速度與穩定度。</p>
+  </div>
+
+  <div class="exambar">
+    <div class="timer-box">
+      <span>模擬考計時：</span>
+      <span class="clock" data-timer="6000">100:00</span>
+      <button type="button" class="btn primary" data-tctl>開始計時</button>
+      <button type="button" class="btn" data-trst>重設</button>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button type="button" class="btn accent" data-mock-grade>交卷批改並診斷</button>
+      <button type="button" class="btn" data-mock-reset>清空重寫</button>
+    </div>
+  </div>
+
+  <div class="report-panel"></div>
+
+  <h2 id="mock3-sec-1">第壹部分：一、單選題（第 1–6 題，每題 5 分，共 30 分）</h2>
+
+  <div class="mcard ledger-item" id="m3-1" data-qtype="single" data-ans="5" data-pts="5" data-unit="機率">
+    <div class="ledger-meta"><div class="ledger-no">01</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">機率</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 1 題（單選 5 分）</h4>
+      <div class="prob">某監測系統裝設了 \(3\) 個彼此獨立運作的備援感測器，已知單一感測器單日正常運作的機率皆為 \(0.8\)。只要至少有 \(1\) 個感測器正常運作，整個系統即可正常運行，試問該系統單日正常運行的機率為何？</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="radio" name="m3q1" value="1"> (1) \(0.512\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q1" value="2"> (2) \(0.800\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q1" value="3"> (3) \(0.960\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q1" value="4"> (4) \(0.984\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q1" value="5"> (5) \(0.992\)</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (5)</div>反面思考「三個全壞」機率為 \(0.2^3 = 0.008\)，故正常機率 \(= 1 - 0.008 = \mathbf{0.992}\)，選 <strong>(5)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-2" data-qtype="single" data-ans="4" data-pts="5" data-unit="數列級數">
+    <div class="ledger-meta"><div class="ledger-no">02</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">數列級數</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 2 題（單選 5 分）</h4>
+      <div class="prob">小華第 \(1\) 個月存入 \(2000\) 元，之後每個月都比前一個月多存 \(500\) 元（即第 \(2\) 個月存 \(2500\) 元、第 \(3\) 個月存 \(3000\) 元……）。試問到第幾個月時，小華的累積總存款會首次超過 \(60000\) 元？</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="radio" name="m3q2" value="1"> (1) 第 \(10\) 個月</label>
+        <label class="mock-opt"><input type="radio" name="m3q2" value="2"> (2) 第 \(11\) 個月</label>
+        <label class="mock-opt"><input type="radio" name="m3q2" value="3"> (3) 第 \(12\) 個月</label>
+        <label class="mock-opt"><input type="radio" name="m3q2" value="4"> (4) 第 \(13\) 個月</label>
+        <label class="mock-opt"><input type="radio" name="m3q2" value="5"> (5) 第 \(14\) 個月</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (4)</div>\(S_n = \frac{n(4000 + 500(n-1))}{2} = 250n(n+7)\)。代入 \(n=12\) 得 \(250\cdot 12\cdot 19 = 57000\)；\(n=13\) 得 \(250\cdot 13\cdot 20 = 65000 &gt; 60000\)，故為 <strong>第 13 個月</strong>，選 <strong>(4)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-3" data-qtype="single" data-ans="3" data-pts="5" data-unit="指對數">
+    <div class="ledger-meta"><div class="ledger-no">03</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">指對數</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 3 題（單選 5 分）</h4>
+      <div class="prob">聲音分貝數 \(L\) 與聲音強度 \(I\) 的關係為 \(L = 10\log_{10}\left(\frac{I}{I_0}\right)\)（其中 \(I_0\) 為基準常數）。若圖書館音量為 \(70\) 分貝，演唱會現場為 \(90\) 分貝，則演唱會的聲音強度是圖書館的幾倍？</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="radio" name="m3q3" value="1"> (1) \(2\) 倍</label>
+        <label class="mock-opt"><input type="radio" name="m3q3" value="2"> (2) \(20\) 倍</label>
+        <label class="mock-opt"><input type="radio" name="m3q3" value="3"> (3) \(100\) 倍</label>
+        <label class="mock-opt"><input type="radio" name="m3q3" value="4"> (4) \(200\) 倍</label>
+        <label class="mock-opt"><input type="radio" name="m3q3" value="5"> (5) \(1000\) 倍</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (3)</div>兩式相減：\(90 - 70 = 10\log_{10}\left(\frac{I_2}{I_1}\right) \implies \log_{10}\left(\frac{I_2}{I_1}\right) = 2 \implies \frac{I_2}{I_1} = \mathbf{100}\)，選 <strong>(3)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-4" data-qtype="single" data-ans="2" data-pts="5" data-unit="排列組合">
+    <div class="ledger-meta"><div class="ledger-no">04</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">排列組合</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 4 題（單選 5 分）</h4>
+      <div class="prob">從 \(5\) 位男生與 \(4\) 位女生中選出 \(4\) 人組成工作小組，規定小組內男生與女生皆至少有 \(1\) 人，試問共有幾種選法？</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="radio" name="m3q4" value="1"> (1) \(110\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q4" value="2"> (2) \(120\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q4" value="3"> (3) \(125\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q4" value="4"> (4) \(126\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q4" value="5"> (5) \(140\)</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (2)</div>全部選法扣掉「全男」與「全女」：\(C^9_4 - C^5_4 - C^4_4 = 126 - 5 - 1 = \mathbf{120}\)，選 <strong>(2)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-5" data-qtype="single" data-ans="1" data-pts="5" data-unit="三角函數">
+    <div class="ledger-meta"><div class="ledger-no">05</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">三角函數</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 5 題（單選 5 分）</h4>
+      <div class="prob">試問函數 \(f(x) = 5\sin x - 12\cos x + 4\) 的最小值為何？</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="radio" name="m3q5" value="1"> (1) \(-9\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q5" value="2"> (2) \(-8\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q5" value="3"> (3) \(-5\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q5" value="4"> (4) \(-3\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q5" value="5"> (5) \(17\)</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (1)</div>疊合振幅 \(R = \sqrt{5^2+(-12)^2} = 13\)，故最小值為 \(-13 + 4 = \mathbf{-9}\)，選 <strong>(1)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-6" data-qtype="single" data-ans="4" data-pts="5" data-unit="空間向量">
+    <div class="ledger-meta"><div class="ledger-no">06</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">空間向量</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 6 題（單選 5 分）</h4>
+      <div class="prob">坐標空間中有一邊長為 \(2\) 的正立方體 \(OABC-DEFG\)，頂點分別為 \(O(0,0,0), A(2,0,0), B(2,2,0), C(0,2,0)\) 與上方對應頂點 \(D(0,0,2), E(2,0,2), F(2,2,2), G(0,2,2)\)。試求內積 \(\vec{OB}\cdot\vec{OF}\) 之值。</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="radio" name="m3q6" value="1"> (1) \(4\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q6" value="2"> (2) \(4\sqrt{2}\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q6" value="3"> (3) \(6\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q6" value="4"> (4) \(8\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q6" value="5"> (5) \(12\)</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (4)</div>\(\vec{OB}=(2,2,0)\)、\(\vec{OF}=(2,2,2)\)，內積 \(= 2(2)+2(2)+0(2) = \mathbf{8}\)，選 <strong>(4)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="mock3-sec-2">二、多選題（第 7–12 題，每題 5 分，共 30 分）</h2>
+
+  <div class="mcard ledger-item" id="m3-7" data-qtype="multi" data-ans="1,2,3,4" data-pts="5" data-unit="多項式與函數">
+    <div class="ledger-meta"><div class="ledger-no">07</div><span class="ledger-tag">穩均</span><span class="ledger-tag">多項式與函數</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 7 題（多選 5 分）</h4>
+      <div class="prob">將三次函數 \(f(x)=x^3-3x\) 的圖形向右平移 \(2\) 單位、向上平移 \(1\) 單位後得到函數 \(g(x)\) 的圖形，試選出正確的選項：</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="checkbox" value="1"> (1) \(y=g(x)\) 圖形的對稱中心為 \((2, 1)\)</label>
+        <label class="mock-opt"><input type="checkbox" value="2"> (2) \(g(1) = 3\) 且 \(g(3) = -1\)</label>
+        <label class="mock-opt"><input type="checkbox" value="3"> (3) 方程式 \(g(x) = 1\) 恰有 \(3\) 個相異實根</label>
+        <label class="mock-opt"><input type="checkbox" value="4"> (4) \(y=g(x)\) 在 \(x=2\) 附近的一次近似直線為 \(y = -3x + 7\)</label>
+        <label class="mock-opt"><input type="checkbox" value="5"> (5) \(g(0) &gt; 0\)</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (1, 2, 3, 4)</div>\(g(x) = (x-2)^3 - 3(x-2) + 1\)。(1) 對稱中心 \((2,1)\) 對；(2) \(g(1)=-1+3+1=3,\; g(3)=1-3+1=-1\) 對；(3) \((x-2)[(x-2)^2-3]=0\) 有 3 實根對；(4) 一次近似 \(-3(x-2)+1=-3x+7\) 對；(5) \(g(0) = -8 + 6 + 1 = -1 &lt; 0\) 錯。選 <strong>(1, 2, 3, 4)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-8" data-qtype="multi" data-ans="1,2,4" data-pts="5" data-unit="統計">
+    <div class="ledger-meta"><div class="ledger-no">08</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">統計</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 8 題（多選 5 分）</h4>
+      <div class="prob">氣象站統計某月每天的攝氏氣溫 \(C\) 與冰品銷量 \(Y\)，已知華氏溫度與攝氏溫度換算公式為 \(F = 1.8C + 32\)，試選出正確的選項：</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="checkbox" value="1"> (1) 華氏溫度的平均數 \(\mu_F = 1.8\mu_C + 32\)</label>
+        <label class="mock-opt"><input type="checkbox" value="2"> (2) 華氏溫度的標準差 \(\sigma_F = 1.8\sigma_C\)</label>
+        <label class="mock-opt"><input type="checkbox" value="3"> (3) 華氏溫度的變異數（標準差平方）為攝氏的 \(1.8\) 倍</label>
+        <label class="mock-opt"><input type="checkbox" value="4"> (4) 改以華氏溫度計算與冰品銷量 \(Y\) 的相關係數，其值與使用攝氏溫度時完全相同</label>
+        <label class="mock-opt"><input type="checkbox" value="5"> (5) 若兩組樣本數相同、平均數皆為 \(20^\circ\text{C}\)，則合併後的總標準差必等於兩組標準差的算術平均</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (1, 2, 4)</div>(3) 變異數應為 \(1.8^2 = 3.24\) 倍，錯；(5) 平均相同時總變異數為兩組變異數的平均，即 \(\sigma_{\text{合}}=\sqrt{\frac{\sigma_1^2+\sigma_2^2}{2}} \ge \frac{\sigma_1+\sigma_2}{2}\)，錯。選 <strong>(1, 2, 4)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-9" data-qtype="multi" data-ans="1,2,3,5" data-pts="5" data-unit="三角函數">
+    <div class="ledger-meta"><div class="ledger-no">09</div><span class="ledger-tag">穩均</span><span class="ledger-tag">三角函數</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 9 題（多選 5 分）</h4>
+      <div class="prob">令 \(\Gamma\) 為函數 \(y = \cos(\pi x)\) 在區間 \([0, 4]\) 上的圖形，試選出正確的選項：</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="checkbox" value="1"> (1) \(y=\cos(\pi x)\) 的最小正週期為 \(2\)</label>
+        <label class="mock-opt"><input type="checkbox" value="2"> (2) 直線 \(y = \frac{1}{2}\) 與 \(\Gamma\) 恰有 \(4\) 個交點</label>
+        <label class="mock-opt"><input type="checkbox" value="3"> (3) 直線 \(y = \frac{1}{2}\) 與 \(\Gamma\) 所有交點的 \(x\) 坐標之和為 \(8\)</label>
+        <label class="mock-opt"><input type="checkbox" value="4"> (4) 在 \([0, 4]\) 內滿足 \(\cos(\pi x)=\frac{1}{2}\) 的最小正實數解為 \(\frac{1}{6}\)</label>
+        <label class="mock-opt"><input type="checkbox" value="5"> (5) 圖形 \(\Gamma\) 關於鉛直線 \(x = 2\) 對稱</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (1, 2, 3, 5)</div>週期 \(T=\frac{2\pi}{\pi}=2\)，\([0,4]\) 恰含兩個週期且關於 \(x=2\) 對稱。(4) \(\cos(\pi x)=\frac{1}{2} \Rightarrow \pi x = \frac{\pi}{3} \Rightarrow x = \frac{1}{3}\)（不是 \(\frac{1}{6}\)！），錯。四交點對稱於 \(x=2\)，兩兩相加為 \(4\)，總和 \(8\)。選 <strong>(1, 2, 3, 5)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-10" data-qtype="multi" data-ans="1,2,3,4" data-pts="5" data-unit="平面向量">
+    <div class="ledger-meta"><div class="ledger-no">10</div><span class="ledger-tag">穩均</span><span class="ledger-tag">平面向量</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 10 題（多選 5 分）</h4>
+      <div class="prob">在 \(\triangle ABC\) 中，點 \(D\) 在邊 \(\overline{BC}\) 上且 \(\overline{BD}:\overline{DC} = 1:2\)，點 \(E\) 為線段 \(\overline{AD}\) 的中點。試選出正確的選項：</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="checkbox" value="1"> (1) \(\vec{AD} = \frac{2}{3}\vec{AB} + \frac{1}{3}\vec{AC}\)</label>
+        <label class="mock-opt"><input type="checkbox" value="2"> (2) \(\vec{AE} = \frac{1}{3}\vec{AB} + \frac{1}{6}\vec{AC}\)</label>
+        <label class="mock-opt"><input type="checkbox" value="3"> (3) \(\triangle ABE\) 的面積為 \(\triangle ABC\) 面積的 \(\frac{1}{6}\)</label>
+        <label class="mock-opt"><input type="checkbox" value="4"> (4) \(\triangle AEC\) 的面積為 \(\triangle ABC\) 面積的 \(\frac{1}{3}\)</label>
+        <label class="mock-opt"><input type="checkbox" value="5"> (5) \(\triangle BEC\) 的面積為 \(\triangle ABC\) 面積的 \(\frac{1}{3}\)</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (1, 2, 3, 4)</div>分點公式 \(\vec{AD}=\frac{2}{3}\vec{AB}+\frac{1}{3}\vec{AC}\)，中點取半得 \(\vec{AE}=\frac{1}{3}\vec{AB}+\frac{1}{6}\vec{AC}\)。\(\triangle ABD = \frac{1}{3}\triangle ABC\)，故 \(\triangle ABE = \frac{1}{6}\triangle ABC\)、\(\triangle AEC = \frac{1}{2}(\frac{2}{3}\triangle ABC) = \frac{1}{3}\triangle ABC\)。(5) \(\triangle BEC = (1 - \frac{1}{6} - \frac{1}{3})\triangle ABC = \frac{1}{2}\triangle ABC\)，錯。選 <strong>(1, 2, 3, 4)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-11" data-qtype="multi" data-ans="1,2,3,5" data-pts="5" data-unit="矩陣與方程組">
+    <div class="ledger-meta"><div class="ledger-no">11</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">矩陣與方程組</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 11 題（多選 5 分）</h4>
+      <div class="prob">某地天氣只有晴天與雨天兩種狀態。若今天晴天，明天晴天機率 \(0.8\)、雨天 \(0.2\)；若今天雨天，明天晴天機率 \(0.4\)、雨天 \(0.6\)。設轉移矩陣為 \(M=\begin{bmatrix}0.8 &amp; 0.4\\ 0.2 &amp; 0.6\end{bmatrix}\)，試選出正確的選項：</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="checkbox" value="1"> (1) \(M\) 的每一行數字之和皆為 \(1\)</label>
+        <label class="mock-opt"><input type="checkbox" value="2"> (2) 若今天為晴天，則兩天後（後天）為晴天的機率為 \(0.72\)</label>
+        <label class="mock-opt"><input type="checkbox" value="3"> (3) 若今天為雨天，則兩天後（後天）為晴天的機率為 \(0.56\)</label>
+        <label class="mock-opt"><input type="checkbox" value="4"> (4) 若今天為雨天，則明天為晴天的機率為 \(0.6\)</label>
+        <label class="mock-opt"><input type="checkbox" value="5"> (5) 長期達到穩定狀態時，晴天的機率為 \(\frac{2}{3}\)</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (1, 2, 3, 5)</div>計算 \(M^2 = \begin{bmatrix}0.64+0.08 &amp; 0.32+0.24\\ 0.16+0.12 &amp; 0.08+0.36\end{bmatrix} = \begin{bmatrix}0.72 &amp; 0.56\\ 0.28 &amp; 0.44\end{bmatrix}\)。(4) 今天雨天明天晴天為 \(0.4\)，錯。(5) 穩定態 \(0.2p = 0.4(1-p) \Rightarrow p = \frac{2}{3}\)。選 <strong>(1, 2, 3, 5)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-12" data-qtype="multi" data-ans="1,2,3,4" data-pts="5" data-unit="直線與圓">
+    <div class="ledger-meta"><div class="ledger-no">12</div><span class="ledger-tag">穩均</span><span class="ledger-tag">直線與圓</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 12 題（多選 5 分）</h4>
+      <div class="prob">坐標平面上，考慮圓 \(C: (x-1)^2 + (y-1)^2 = 4\) 及過定點直線族 \(L_k: y - 1 = k(x - 2)\)（\(k\in\mathbb{R}\)），試選出正確的選項：</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="checkbox" value="1"> (1) 不論實數 \(k\) 為何，直線 \(L_k\) 恆過點 \((2, 1)\)</label>
+        <label class="mock-opt"><input type="checkbox" value="2"> (2) 不論實數 \(k\) 為何，直線 \(L_k\) 與圓 \(C\) 必交於相異兩點</label>
+        <label class="mock-opt"><input type="checkbox" value="3"> (3) \(L_k\) 被圓 \(C\) 所截弦長的最大值為 \(4\)</label>
+        <label class="mock-opt"><input type="checkbox" value="4"> (4) 當 \(k = 1\) 時，\(L_k\) 被圓 \(C\) 所截的弦長為 \(\sqrt{14}\)</label>
+        <label class="mock-opt"><input type="checkbox" value="5"> (5) 圓心 \((1,1)\) 到直線 \(L_k\) 的距離必大於 \(1\)</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (1, 2, 3, 4)</div>定點 \(P(2,1)\) 到圓心 \(O(1,1)\) 距離為 \(1 &lt; r=2\)，故 \(P\) 在圓內部！不論 \(k\) 為何必交兩點，\(k=0\) 過圓心為直徑 \(4\)；當 \(k=1\) 時 \(L: x-y-1=0\)，\(d(O,L)=\frac{|1-1-1|}{\sqrt{2}}=\frac{1}{\sqrt{2}}\)，弦長 \(= 2\sqrt{4-\frac{1}{2}} = \sqrt{14}\)。(5) 圓心到 \(L_k\) 距離恆 \(\le \overline{OP}=1\)，錯。選 <strong>(1, 2, 3, 4)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="mock3-sec-3">三、選填題（第 13–17 題，每題 5 分，共 25 分）</h2>
+
+  <div class="mcard ledger-item" id="m3-13" data-qtype="fill" data-ans="5|8" data-pts="5" data-unit="機率">
+    <div class="ledger-meta"><div class="ledger-no">13</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">機率</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 13 題（選填 5 分）</h4>
+      <div class="prob">某工廠由甲、乙兩條產線生產晶片，甲線占總產量 \(60\%\) 且不良率為 \(2\%\)，乙線占 \(40\%\) 且不良率為 \(5\%\)。今隨機抽檢一片晶片發現是不良品，求此晶片來自乙線的條件機率。（化為最簡分數 \(\frac{\text{分子}}{\text{分母}}\)）</div>
+      <div class="fill-row"><span>分子：</span><input type="text" class="fill-input"><span>分母：</span><input type="text" class="fill-input"></div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 5 / 8</div>\(P(\text{乙}\mid\text{不良}) = \frac{0.4\times 0.05}{0.6\times 0.02 + 0.4\times 0.05} = \frac{20}{12+20} = \frac{20}{32} = \mathbf{\frac{5}{8}}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-14" data-qtype="fill" data-ans="3" data-pts="5" data-unit="指對數">
+    <div class="ledger-meta"><div class="ledger-no">14</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">指對數</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 14 題（選填 5 分）</h4>
+      <div class="prob">已知正實數 \(x\) 滿足 \(\log_2 x\)、\(\log_2(x+6)\)、\(\log_2(9x)\) 三數依序成等差數列，試求 \(x\) 之值。</div>
+      <div class="fill-row"><span>\(x =\)</span><input type="text" class="fill-input" placeholder="輸入整數"></div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 3</div>\(2\log_2(x+6) = \log_2 x + \log_2(9x) \implies (x+6)^2 = 9x^2\)。因 \(x&gt;0\)，直接開方得 \(x+6 = 3x \implies \mathbf{x=3}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-15" data-qtype="fill" data-ans="5" data-pts="5" data-unit="直線與圓">
+    <div class="ledger-meta"><div class="ledger-no">15</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">直線與圓</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 15 題（選填 5 分）</h4>
+      <div class="prob">坐標平面上，一個圓心在原點的圓與直線 \(3x + 4y = 15\) 相交，所截弦長為 \(8\)，試求此圓的半徑 \(r\)。</div>
+      <div class="fill-row"><span>\(r =\)</span><input type="text" class="fill-input" placeholder="輸入整數"></div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 5</div>圓心到直線距 \(d = \frac{15}{\sqrt{3^2+4^2}} = 3\)，半弦長為 \(4\)，故 \(r = \sqrt{3^2+4^2} = \mathbf{5}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-16" data-qtype="fill" data-ans="13" data-pts="5" data-unit="平面向量">
+    <div class="ledger-meta"><div class="ledger-no">16</div><span class="ledger-tag">穩均</span><span class="ledger-tag">平面向量</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 16 題（選填 5 分）</h4>
+      <div class="prob">坐標平面上，已知向量 \(\vec{v}\) 在向量 \((3,4)\) 方向上的正射影長為 \(5\)，在向量 \((-4,3)\) 方向上的正射影長為 \(12\)，試求 \(|\vec{v}|\) 之值。</div>
+      <div class="fill-row"><span>\(|\vec{v}| =\)</span><input type="text" class="fill-input" placeholder="輸入整數"></div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 13</div>因 \((3,4)\cdot(-4,3) = 0\) 兩方向互相垂直，故向量長度即為兩垂直分量畢氏和：\(|\vec{v}| = \sqrt{5^2+12^2} = \mathbf{13}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-17" data-qtype="fill" data-ans="4|-2|4" data-pts="5" data-unit="空間向量">
+    <div class="ledger-meta"><div class="ledger-no">17</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">空間向量</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 17 題（選填 5 分）</h4>
+      <div class="prob">坐標空間中，求原點 \(O(0,0,0)\) 在平面 \(E: 2x - y + 2z = 18\) 上的正射影點 \(H(a,b,c)\) 之坐標。</div>
+      <div class="fill-row">
+        <span>\(a=\)</span><input type="text" class="fill-input" style="width:72px">
+        <span>\(b=\)</span><input type="text" class="fill-input" style="width:72px">
+        <span>\(c=\)</span><input type="text" class="fill-input" style="width:72px">
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (4, −2, 4)</div>設 \(H=(2t, -t, 2t)\) 代入 \(E\)：\(4t+t+4t=18 \implies 9t=18 \implies t=2\)，故 \(H = \mathbf{(4, -2, 4)}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="mock3-sec-4">第貳部分：混合題或非選擇題（第 18–20 題，共 15 分）</h2>
+  <div class="ed-block emphasis">
+    <div class="block-label">MIXED SET ・ 第 18–20 題共用情境</div>
+    坐標空間中（以 \(z=0\) 為水平地面），一塊傾斜架設的太陽能板落在平面 \(E: x + 2y + 2z = 9\) 上，而原點 \(O(0,0,0)\) 為地面控制箱所在位置。
+  </div>
+
+  <div class="mcard ledger-item" id="m3-18" data-qtype="single" data-part="mixed" data-ans="3" data-pts="3" data-unit="空間向量">
+    <div class="ledger-meta"><div class="ledger-no">18</div><span class="ledger-tag accent">必拿 3 分</span><span class="ledger-tag">空間向量</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 18 題（單選 3 分）</h4>
+      <div class="prob">試問太陽能板所在平面 \(E\) 與水平地面 \(z=0\) 所夾<strong>銳角</strong> \(\theta\) 的餘弦值 \(\cos\theta\) 為何？</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="radio" name="m3q18" value="1"> (1) \(\frac{1}{3}\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q18" value="2"> (2) \(\frac{\sqrt{5}}{3}\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q18" value="3"> (3) \(\frac{2}{3}\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q18" value="4"> (4) \(\frac{2\sqrt{2}}{3}\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q18" value="5"> (5) \(\frac{1}{2}\)</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (3)</div>\(\vec{n}_E=(1,2,2)\)（長 \(3\)）、地面法向量 \((0,0,1)\)（長 \(1\)），\(\cos\theta = \frac{|2|}{3\cdot 1} = \mathbf{\frac{2}{3}}\)，選 <strong>(3)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-19" data-qtype="rubric" data-ans="H(1,2,2);3" data-pts="4" data-unit="空間向量">
+    <div class="ledger-meta"><div class="ledger-no">19</div><span class="ledger-tag accent">必拿 4 分</span><span class="ledger-tag">空間向量</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 19 題（非選 4 分）</h4>
+      <div class="prob">試求原點 \(O\) 在平面 \(E\) 上的正射影點 \(H\) 坐標，以及原點 \(O\) 到平面 \(E\) 的距離。</div>
+      <div class="rubric-box">
+        <label><input type="checkbox" value="2"> 正確列出 \(H=(t,2t,2t)\) 代入並算出 \(H(1,2,2)\)（2 分）</label>
+        <label><input type="checkbox" value="2"> 正確求得原點 \(O\) 到 \(E\) 的距離為 \(3\)（2 分）</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">滿分答案 H(1,2,2)；距離 3</div>設 \(H=(t,2t,2t)\)，代入 \(E\) 得 \(t+4t+4t=9 \Rightarrow t=1 \Rightarrow \mathbf{H(1,2,2)}\)。距離 \(d = \frac{|0-9|}{\sqrt{1+4+4}} = \mathbf{3}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-20" data-qtype="rubric" data-ans="y+z=4;0<=y<=4;2√3" data-pts="8" data-unit="空間向量">
+    <div class="ledger-meta"><div class="ledger-no">20</div><span class="ledger-tag">衝前 8 分</span><span class="ledger-tag">空間向量</span></div>
+    <div class="ledger-body">
+      <h4>第三回第 20 題（非選 8 分）</h4>
+      <div class="prob">今欲從點 \(A(3,0,0)\) 拉一條直電纜連接到平面 \(E\) 上滿足 \(x=1\) 且在第一卦限（\(y\ge 0,\; z\ge 0\)）內的點 \(P(1,y,z)\)。試求 \(y\) 與 \(z\) 的關係式、\(y\) 的最大可能範圍，並求電纜長度 \(\overline{AP}\) 的最小值。</div>
+      <div class="rubric-box">
+        <label><input type="checkbox" value="3"> 正確推得 \(y+z=4\) 與 \(y\) 的範圍 \(0\le y\le 4\)（3 分）</label>
+        <label><input type="checkbox" value="2"> 正確寫出 \(\overline{AP}^2 = 2(y-2)^2 + 12\)（2 分）</label>
+        <label><input type="checkbox" value="3"> 驗證 \(y=2\) 落在範圍內並求得最短長度 \(2\sqrt{3}\)（3 分）</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>將 \(P(1,y,z)\) 代入 \(E\)：\(1+2y+2z=9 \implies \mathbf{y+z=4}\)。由 \(y\ge 0\) 且 \(z=4-y\ge 0\)，得範圍 \(\mathbf{0\le y\le 4}\)。</div>
+        <div class="step ans"><div class="step-kicker">滿分答案 y+z=4；0≤y≤4；最短 2√3</div>\(\overline{AP}^2 = (1-3)^2 + y^2 + (4-y)^2 = 4 + 2y^2 - 8y + 16 = 2(y-2)^2 + 12\)。因頂點 \(y=2 \in [0,4]\)，故最小值發生於 \(y=2\)（即 \(P(1,2,2)\)），此時 \(\overline{AP}_{\min} = \sqrt{12} = \mathbf{2\sqrt{3}}\)。</div>
+      </div>
+    </div>
+  </div>
+</section>

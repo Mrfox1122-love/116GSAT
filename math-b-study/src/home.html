@@ -1,0 +1,180 @@
+<section class="view on" id="v-home">
+  <div class="masthead-split">
+    <div>
+      <div class="kicker">GSAT MATH B ・ 112–115 ARCHIVE &amp; 3 MOCK EXAMS</div>
+      <h1>把數學 B 救起來：<br>從生活模型到 60 題實戰</h1>
+      <p class="lead">專為學測數 B 考生編寫的編輯式離線複習全書。聚焦數 B 獨有的「單點透視、地球經緯大圓、圓錐截痕、連續複利 \(\ln\) 與週期模型」，整合 80 題四年真題全解與三回全真模擬卷。</p>
+    </div>
+    <div class="stat-ledger">
+      <div class="stat-row">
+        <span class="slabel">全書完成度</span>
+        <span class="sval" id="homeProgVal">0 / 15</span>
+      </div>
+      <div class="stat-row">
+        <span class="slabel">待複習錯題</span>
+        <span class="sval accent" id="homeWbVal">0</span>
+      </div>
+      <div class="stat-row">
+        <span class="slabel">題型配分結構</span>
+        <span class="sval">35+25+25+15</span>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="home-sec-1">00 / 知識脈絡架構圖（點選節點直達）</h2>
+  <p>學測數學 B 與數 A 最大的差別，在於取消繁瑣的空間向量外積與三元聯立，改以<strong>現實情境建模</strong>（經緯線、單點透視、燈罩圓錐曲線、按比例成長與週期函數）為核心；點選下方單元節點即可進入該章。</p>
+  <div class="mindmap-wrap">
+    <svg viewBox="0 0 920 410" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="學測數學B 七大單元知識脈絡圖">
+      <g stroke="#868178" stroke-width="1.2" fill="none">
+        <path d="M460,205 L245,95"/>
+        <path d="M460,205 L245,205"/>
+        <path d="M460,205 L245,320"/>
+        <path d="M460,205 L660,78"/>
+        <path d="M460,205 L660,168"/>
+        <path d="M460,205 L660,258"/>
+        <path d="M460,205 L660,348"/>
+        <path d="M460,165 L460,76"/>
+        <path d="M460,245 L460,336"/>
+      </g>
+
+      <g class="mm-node" data-go="cheat">
+        <rect x="380" y="165" width="160" height="80" fill="#141413" stroke="#141413" stroke-width="1.5"/>
+        <text x="460" y="198" text-anchor="middle" fill="#f7f5f0" font-size="18" font-weight="700">學測數學 B</text>
+        <text x="460" y="224" text-anchor="middle" fill="#e05a47" font-size="11.5" font-weight="700">※ 考前 30 秒急救箱 →</text>
+      </g>
+
+      <g class="mm-node" data-go="mock1">
+        <rect x="355" y="20" width="210" height="56" fill="#b5382a"/>
+        <text x="460" y="45" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">M1–M3 全真模擬考（60 題）</text>
+        <text x="460" y="63" text-anchor="middle" fill="#f7f5f0" font-size="11">100 分鐘計時 ・ 單35 多25 填25 混15</text>
+      </g>
+
+      <g class="mm-node" data-go="exam115">
+        <rect x="355" y="336" width="210" height="56" fill="#eeebe4" stroke="#141413" stroke-width="1.5"/>
+        <text x="460" y="361" text-anchor="middle" fill="#141413" font-size="14" font-weight="700">112–115 歷屆真題（80 題）</text>
+        <text x="460" y="379" text-anchor="middle" fill="#5c5850" font-size="11">分難度篩選 ・ 官方評分原則</text>
+      </g>
+
+      <g class="mm-node" data-go="u1">
+        <rect x="24" y="58" width="222" height="72" fill="#f7f5f0" stroke="#141413" stroke-width="1.2"/>
+        <text x="40" y="83" fill="#b5382a" font-size="11" font-weight="700">01 / 代數與數列 ・ 22.5%</text>
+        <text x="40" y="102" fill="#141413" font-size="14" font-weight="700">實數、多項式與數列遞迴</text>
+        <text x="40" y="120" fill="#5c5850" font-size="11.5">絕對值距離・因式餘式・稀釋遞迴</text>
+      </g>
+      <g class="mm-node" data-go="u2">
+        <rect x="24" y="169" width="222" height="72" fill="#f7f5f0" stroke="#141413" stroke-width="1.2"/>
+        <text x="40" y="194" fill="#b5382a" font-size="11" font-weight="700">02 / 數B獨家成長 ・ 8.3%</text>
+        <text x="40" y="213" fill="#141413" font-size="14" font-weight="700">指數、自然對數與成長模型</text>
+        <text x="40" y="231" fill="#5c5850" font-size="11.5">連續複利 e・按鍵 ln・幾何平均率</text>
+      </g>
+      <g class="mm-node" data-go="u6">
+        <rect x="24" y="282" width="222" height="72" fill="#f7f5f0" stroke="#141413" stroke-width="1.2"/>
+        <text x="40" y="307" fill="#b5382a" font-size="11" font-weight="700">06 / 數B獨家截痕 ・ 8.8%</text>
+        <text x="40" y="326" fill="#141413" font-size="14" font-weight="700">圓錐曲線與矩陣表格</text>
+        <text x="40" y="344" fill="#5c5850" font-size="11.5">燈罩截圓錐角度・基底反求矩陣</text>
+      </g>
+
+      <g class="mm-node" data-go="u3">
+        <rect x="660" y="42" width="236" height="72" fill="#f7f5f0" stroke="#141413" stroke-width="1.2"/>
+        <text x="676" y="67" fill="#b5382a" font-size="11" font-weight="700">03 / 幾何基礎 ・ 18.8%</text>
+        <text x="676" y="86" fill="#141413" font-size="14" font-weight="700">直線、圓與平面向量</text>
+        <text x="676" y="104" fill="#5c5850" font-size="11.5">領海平行線・圓心距 d・旋轉 90°</text>
+      </g>
+      <g class="mm-node" data-go="u4">
+        <rect x="660" y="132" width="236" height="72" fill="#f7f5f0" stroke="#141413" stroke-width="1.2"/>
+        <text x="676" y="157" fill="#b5382a" font-size="11" font-weight="700">04 / 週期與弧度 ・ 9.3%</text>
+        <text x="676" y="176" fill="#141413" font-size="14" font-weight="700">三角、弧度與週期模型</text>
+        <text x="676" y="194" fill="#5c5850" font-size="11.5">日照 UVI 正弦・弧長・燈號與撞球</text>
+      </g>
+      <g class="mm-node" data-go="u5">
+        <rect x="660" y="222" width="236" height="72" fill="#f7f5f0" stroke="#141413" stroke-width="1.2"/>
+        <text x="676" y="247" fill="#b5382a" font-size="11" font-weight="700">05 / 數B壓軸雙星 ・ 11.3%</text>
+        <text x="676" y="266" fill="#141413" font-size="14" font-weight="700">空間概念、球面與透視法</text>
+        <text x="676" y="284" fill="#5c5850" font-size="11.5">北緯 cos φ・大圓劣弧・單點消失點</text>
+      </g>
+      <g class="mm-node" data-go="u7">
+        <rect x="660" y="312" width="236" height="72" fill="#f7f5f0" stroke="#141413" stroke-width="1.2"/>
+        <text x="676" y="337" fill="#b5382a" font-size="11" font-weight="700">07 / 機統基本盤 ・ 21.3%</text>
+        <text x="676" y="356" fill="#141413" font-size="14" font-weight="700">排組、列聯機率與統計</text>
+        <text x="676" y="374" fill="#5c5850" font-size="11.5">2×2 列聯表・百分位數・迴歸斜率</text>
+      </g>
+    </svg>
+  </div>
+
+  <h2 id="home-sec-2">01 / 復習順位表與 100 分鐘考場配速</h2>
+  <div class="asym-split">
+    <div class="ed-block emphasis" style="margin-top:0">
+      <div class="block-label">EXAM PACING / 100 MIN (數B 7單+5多+5填+3混)</div>
+      <div class="block-title">穩均衝前考場時間分配</div>
+      <ul>
+        <li><strong>00–30 分</strong>：單選 1–7（35 分）＋ 選填 13–15；前五題多為基礎計算，卡關 3 分鐘立刻跳。</li>
+        <li><strong>30–65 分</strong>：多選 8–12（25 分），寧缺勿濫；錯 1 個剩 3 分，錯 2 個剩 1 分，錯 3 個歸零。</li>
+        <li><strong>65–90 分</strong>：選填 16–17 ＋ 混合題 18–20（15 分）；畫出單點透視或空間坐標即可搶滿步驟分。</li>
+        <li><strong>90–100 分</strong>：檢查負號、最簡分數化簡與選填劃記欄位。</li>
+      </ul>
+    </div>
+
+    <div class="tblwrap" style="margin-top:0">
+      <table class="tbl">
+        <thead>
+          <tr>
+            <th>順位</th>
+            <th>單元</th>
+            <th class="num">四年平均</th>
+            <th>為什麼先攻？（數 B 考情分析）</th>
+            <th>入口</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>01</strong></td>
+            <td>05 球面經緯與單點透視 ＋ 06 圓錐曲線與矩陣</td>
+            <td class="num">20.1 分</td>
+            <td>連考四年不間斷！掌握 <code>R cos φ</code>、消失點與 <code>β vs α</code> 就先贏過大半考生。</td>
+            <td><button type="button" class="btn" data-go="u5">U5</button> <button type="button" class="btn" data-go="u6">U6</button></td>
+          </tr>
+          <tr>
+            <td><strong>02</strong></td>
+            <td>07 排組、機率與統計</td>
+            <td class="num">21.3 分</td>
+            <td>列聯表條件機率、百分位數與迴歸直線固定每屆出現 20 分上下，CP 值最高。</td>
+            <td><button type="button" class="btn" data-go="u7">U7</button></td>
+          </tr>
+          <tr>
+            <td><strong>03</strong></td>
+            <td>01 實數、多項式與數列遞迴</td>
+            <td class="num">22.5 分</td>
+            <td>最高配分大宗！餘式判定、對稱中心與逐項遞迴套路固定。</td>
+            <td><button type="button" class="btn" data-go="u1">U1</button></td>
+          </tr>
+          <tr>
+            <td><strong>04</strong></td>
+            <td>03 直線、圓與平面向量</td>
+            <td class="num">18.8 分</td>
+            <td>115 混合題星軌考了 15 分，圓心距、垂直內積與旋轉 90° 是解題關鍵。</td>
+            <td><button type="button" class="btn" data-go="u3">U3</button></td>
+          </tr>
+          <tr>
+            <td><strong>05</strong></td>
+            <td>02 指對數與成長 ＋ 04 週期三角模型</td>
+            <td class="num">17.6 分</td>
+            <td>連續複利按鍵 <code>ln</code>、幾何平均減碳率與日照 UVI 正弦模型常考壓軸。</td>
+            <td><button type="button" class="btn" data-go="u2">U2</button> <button type="button" class="btn" data-go="u4">U4</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2 id="home-sec-3">02 / 三回全真模擬考梯度設計（共 60 題）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead><tr><th>回次</th><th>題數與計時</th><th>測驗定位（完全依照數 B 7+5+5+3 規格）</th><th>開始作答</th></tr></thead>
+      <tbody>
+        <tr><td><strong>第一回</strong></td><td>20 題 ／ 100 分鐘</td><td>基礎穩均定心卷（連續複利 ln、經緯線弧長、圓錐截痕、列聯表與牆角三稜錐）</td><td><button type="button" class="btn primary" data-go="mock1">進入第一回 →</button></td></tr>
+        <tr><td><strong>第二回</strong></td><td>20 題 ／ 100 分鐘</td><td>跨單元聯動卷（代點求係數、軌道相遇週期、等分點內角、單點透視路燈混合題）</td><td><button type="button" class="btn primary" data-go="mock2">進入第二回 →</button></td></tr>
+        <tr><td><strong>第三回</strong></td><td>20 題 ／ 100 分鐘</td><td>素養實戰衝前卷（溶液稀釋遞迴、廣告循環、棋盤轉移、摺紙面積與潮汐 sin 模型）</td><td><button type="button" class="btn accent" data-go="mock3">進入第三回 →</button></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>

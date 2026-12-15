@@ -1,0 +1,242 @@
+<section class="view" id="v-u1">
+  <!-- Type A：Folio 章號開篇 -->
+  <div class="folio-head">
+    <div class="folio-num">01</div>
+    <div>
+      <div class="kicker">UNIT 01 ・ 物理・力學與熱能（108 課綱必修 ・ 四年合計 7.8% ・ 力學 6.2% + 熱學 1.6%）</div>
+      <h1>力學、運動圖表與熱能轉換</h1>
+      <p class="lead">本單元依「核心觀念 → 迷思與打底 → 真題與測驗」三階段展開，完整涵蓋 SI 基本單位、\(v\)-\(t\) 圖斜率與面積、牛頓運動定律、衝量動量、圓軌道衛星、功動能定理與克氏溫標熱力學。</p>
+    </div>
+  </div>
+
+  <h2 id="u1-sec-1" data-stage="concepts" data-toc="物理量、運動圖表與力學">一、物理量、運動圖表與牛頓力學定律</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">UNITS 1.1</span>SI 基本單位與數量級換算</div>
+      <div class="concept-desc">
+        國際單位制七大基本量為長度（\(\text{m}\)）、質量（\(\text{kg}\)）、時間（\(\text{s}\)）、電流（\(\text{A}\)）、熱力學溫度（\(\text{K}\)）、物質的量（\(\text{mol}\)）、發光強度（\(\text{cd}\)）。
+        <div class="eq-line">\[1\;\text{kWh} = 3.6\times 10^6\;\text{J},\qquad 1\;\text{m/s} = 3.6\;\text{km/h}\]</div>
+        <div class="note-line">解題前務必先將能量（\(\text{J}\) vs \(\text{kJ}\)）、距離（\(\text{m}\) vs \(\text{km}\)）與時間（\(\text{s}\) vs \(\text{min}\)）統一為標準 SI 單位，避免數量級百倍、千倍誤差。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">KINEMATICS 1.2</span>\(v\)-\(t\) 圖斜率與面積</div>
+      <div class="concept-desc">
+        讀運動圖表先檢查縱軸與橫軸物理量！在速度—時間（\(v\)-\(t\)）圖上：
+        <div class="eq-line">\[a = \frac{\Delta v}{\Delta t} \;\text{（曲線切線斜率）}\]\[\Delta x = v\text{-}t\text{ 圖與時間軸所圍面積}\]</div>
+        <div class="note-line">面積位於時間軸上方為正向位移、下方為負向位移；等加速度運動之平均速度為 \(\bar{v} = \frac{v_i + v_f}{2}\)。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">NEWTON 1.3</span>牛頓三大定律與四大力</div>
+      <div class="concept-desc">
+        第一定律定義慣性；第二定律揭示受力與加速度的瞬時因果；第三定律強調作用力與反作用力成對出現：
+        <div class="eq-line">\[\vec{F}_{\text{net}} = m\vec{a} \;\text{（}\vec{a}\text{ 永遠與 }\vec{F}_{\text{net}}\text{ 同向）}\]</div>
+        <div class="note-line">減速運動時，速度 \(\vec{v}\) 與合力 \(\vec{F}_{\text{net}}\) 反向，但加速度 \(\vec{a}\) 仍與 \(\vec{F}_{\text{net}}\) 同向。作用力與反作用力等大反向、作用於<strong>不同物體</strong>上，不可互相抵銷。微觀交互作用強度為：強力＞電磁力＞弱力\(\gg\)重力；巨觀天體因電中性且強弱力極短程，由重力主導。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">MOMENTUM 1.4</span>衝量、圓軌道與終端速度</div>
+      <div class="concept-desc">
+        由牛頓第二定律推得衝量—動量變化關係，並應用於碰撞緩衝與天體圓軌道：
+        <div class="eq-line">\[F_{\text{avg}}\Delta t = m\Delta v,\qquad \frac{GMm}{r^2} = \frac{mv^2}{r}\]</div>
+        <div class="note-line">安全氣囊延長接觸時間 \(\Delta t\) 可大幅壓低平均衝擊力 \(F_{\text{avg}}\)。圓軌道衛星軌道半徑 \(r\) 愈小，繞行速率 \(v\) 愈快、週期愈短；自由落體達終端等速時重力與空氣阻力平衡（\(mg = \alpha v^\beta\)），可由質量比與末速比反推阻力次方 \(\beta\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lab" id="lab-vt">
+    <div class="lab-head">
+      <h4>互動實驗室：\(v\)-\(t\) 圖位移面積與煞車作功</h4>
+      <div class="preset-row">
+        <button type="button" data-preset="5,5,10,10">115 #10 原題參數</button>
+        <button type="button" data-preset="4,8,4,16">對稱加減速</button>
+        <button type="button" data-preset="3,4,12,15">長距離滑行減速</button>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>加速時間 \(t_1\)</span><span data-v="t1">5 s</span></label><input type="range" min="2" max="10" step="1" value="5" data-k="t1"></div>
+        <div class="ctrl-row"><label><span>等速時間 \(t_2\)</span><span data-v="t2">5 s</span></label><input type="range" min="2" max="12" step="1" value="5" data-k="t2"></div>
+        <div class="ctrl-row"><label><span>減速時間 \(t_3\)</span><span data-v="t3">10 s</span></label><input type="range" min="2" max="15" step="1" value="10" data-k="t3"></div>
+        <div class="ctrl-row"><label><span>最大車速 \(v\)</span><span data-v="v">10 m/s</span></label><input type="range" min="4" max="20" step="1" value="10" data-k="v"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u1-sec-2" data-stage="concepts" data-toc="功、能量守恆與熱力學">二、功與能量守恆、溫標及熱力學轉換</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">ENERGY 1.5</span>功與動能定理、力學能守恆</div>
+      <div class="concept-desc">
+        算出起點與終點速率後，直接代功與動能定理即可求合力（或阻力）作功，無須先解過程加速度：
+        <div class="eq-line">\[W_{\text{net}} = \Delta K = \frac{1}{2}mv_f^2 - \frac{1}{2}mv_i^2,\qquad \Delta U_g = mg\Delta h\]</div>
+        <div class="note-line">僅有重力或理想彈力作功時力學能守恆（\(K + U = \text{定值}\)）；若存在摩擦力或空氣阻力，非保守力作負功將部分力學能轉為熱能，總能量依然守恆。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">THERMO 1.6</span>克氏溫標、潛熱與熱機熱泵</div>
+      <div class="concept-desc">
+        理想氣體分子平均動能正比於<strong>絕對溫度</strong>（非攝氏溫度！）；熱量分段計算須區分升溫顯熱與相變潛熱：
+        <div class="eq-line">\[T(\text{K}) = t({}^\circ\text{C}) + 273\]\[Q_{\text{總}} = \sum m S \Delta T + \sum m L\]</div>
+        <div class="note-line">熱傳播包含傳導、對流、輻射三機制。電冰箱靠壓縮機輸入電功 \(W\)，從低溫庫內吸熱 \(Q_C\) 並向室溫排熱 \(Q_H = Q_C + W\)，性能係數 \(\text{COP} = \frac{Q_C}{W}\)；若在密閉絕熱室打開冰箱門運轉，淨電功持續轉為內能，<strong>室溫反而持續升高</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u1-sec-3" data-stage="practice" data-toc="易錯迷思辨析">三、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>判斷</th>
+          <th>常見錯誤寫法／直覺迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>重物被向上吊起但正在減速時，速度向上，所以加速度也向上。</td>
+          <td><strong>[修正]</strong> 加速度 \(\vec{a}\) 永遠與合力 \(\vec{F}\) 同向！向上減速代表合力與 <strong>\(\vec{a}\) 皆向下</strong>（僅速度 \(\vec{v}\) 仍暫時向上）。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>\(273{}^\circ\text{C}\) 的氣體分子平均動能是 \(1{}^\circ\text{C}\) 氣體的 \(273\) 倍。</td>
+          <td><strong>[修正]</strong> 分子平均動能正比於<strong>克氏溫度 \(T(\text{K}) = t + 273\)</strong>，正確比值應為 \(\frac{546}{274} \approx 1.99\) 倍。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>把密閉房間內的電冰箱門打開，就能當冷氣機讓室溫持續下降。</td>
+          <td><strong>[修正]</strong> 冰箱放熱 \(Q_H = Q_C + W\) 大於吸熱 \(Q_C\)，且壓縮機持續耗電作功轉成熱能，密閉室內溫度只會<strong>升高</strong>。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>作用力與反作用力大小相等、方向相反，所以兩力合力為零互相抵銷。</td>
+          <td><strong>[修正]</strong> 作用力與反作用力分別施於<strong>兩個不同物體</strong>上，分析單一物體受力時絕不可將兩者相消。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u1-sec-4" data-stage="practice" data-toc="基礎打底例題">四、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u1-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 1.1</div>
+      <span>運動與熱學</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>\(v\)-\(t\) 圖位移、煞車平均阻力與冰水相變總熱量</h4>
+      <div class="prob">
+        <div class="subq">(1) 質量 \(1200\;\text{kg}\) 汽車以 \(20\;\text{m/s}\) 行駛，踩煞車後在 \(5.0\;\text{s}\) 內等減速至完全停止。求煞車期間行駛的位移與平均煞車阻力大小。</div>
+        <div class="subq">(2) 將 \(500\;\text{g}\)、\(0{}^\circ\text{C}\) 的冰塊加熱，使之完全熔化並升溫至 \(20{}^\circ\text{C}\) 純水，共需吸收多少千卡（\(\text{kcal}\)）熱量？（冰熔化熱 \(L_f = 80\;\text{cal/g}\)，水比熱 \(S = 1.0\;\text{cal/g}\cdot{}^\circ\text{C}\)）</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 位移與功動能</div>\(v\)-\(t\) 圖形為直角三角形，位移 \(\Delta x = \frac{1}{2}(5.0)(20) = \mathbf{50\;\text{m}}\)。由功與動能定理 \(-F\Delta x = 0 - \frac{1}{2}(1200)(20^2) = -2.4\times 10^5\;\text{J}\)，得平均阻力 \(F = \frac{2.4\times 10^5}{50} = \mathbf{4800\;\text{N}}\)（亦可用 \(F = m|\Delta v|/\Delta t = 1200\times 4 = 4800\;\text{N}\) 驗算）。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 分段算潛熱與顯熱</div>熔化吸熱 \(Q_1 = m L_f = 500\times 80 = 40000\;\text{cal}\)；水升溫吸熱 \(Q_2 = m S \Delta T = 500\times 1.0\times (20-0) = 10000\;\text{cal}\)。總吸熱 \(Q = 40000 + 10000 = 50000\;\text{cal} = \mathbf{50\;\text{kcal}}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u1-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 1.2</div>
+      <span>氣體與終端速</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>克氏溫度動能比與流體阻力終端速率尺度律</h4>
+      <div class="prob">
+        <div class="subq">(1) 同一理想氣體分別處於 \(27{}^\circ\text{C}\) 與 \(327{}^\circ\text{C}\)，試求兩狀態下氣體分子平均動能的比值。</div>
+        <div class="subq">(2) 兩同半徑實心球體在空氣中由高空落下，質量比 \(m_1 : m_2 = 1 : 8\)。若空氣阻力公式為 \(F_d = \alpha v^\beta\) 且達等速終端速率比 \(v_1 : v_2 = 1 : 2\)，求次方 \(\beta\) 值，以及終端時較重球所受空氣阻力是較輕球的幾倍？</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 先轉絕對溫度</div>\(T_1 = 27 + 273 = 300\;\text{K}\)，\(T_2 = 327 + 273 = 600\;\text{K}\)。分子平均動能正比於克氏溫度，故比值為 \(300 : 600 = \mathbf{1 : 2}\)。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 終端平衡受力</div>等速終端時重力與阻力平衡：\(mg = \alpha v^\beta\)，故 \(\frac{m_2}{m_1} = \left(\frac{v_2}{v_1}\right)^\beta \implies 8 = 2^\beta \implies \beta = \mathbf{3}\)。因平衡時 \(F_d = mg\)，較重球所受空氣阻力為較輕球的 <strong>\(8\) 倍</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u1-sec-5" data-stage="exams" data-toc="歷屆真題拆解">五、精選歷屆真題步進拆解</h2>
+
+  <div class="ledger-item" id="ex-u1-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 1.1</div>
+      <span>115 學測 #10</span>
+      <span class="ledger-tag accent">必拿圖表</span>
+    </div>
+    <div class="ledger-body">
+      <h4>\(v\)-\(t\) 圖位移比與減速阻力作功（陷阱：單位數量級）</h4>
+      <div class="prob">質量 \(1000\;\text{kg}\) 汽車由靜止加速（0–5 s 至 \(10\;\text{m/s}\)），等速前進（5–10 s），再失去動力減速停止（10–20 s）。試判別選項敘述何者正確。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>計算加速度與位移：加速段 \(a_1 = 10/5 = 2\;\text{m/s}^2\)、位移 \(\frac{1}{2}(5)(10) = 25\;\text{m}\)；減速段 \(|a_3| = 10/10 = 1\;\text{m/s}^2\)、位移 \(\frac{1}{2}(10)(10) = 50\;\text{m}\)。</div>
+        <div class="step"><div class="step-kicker">Step 02</div>檢驗阻力作功：\(W = \Delta K = 0 - \frac{1}{2}(1000)(10^2) = -5\times 10^4\;\text{J}\)，選項 (B) 寫 \(-5\times 10^6\;\text{J}\) 故意差百倍為誘答！</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (C)</div>減速階段位移 \(50\;\text{m}\) 恰好為加速階段 \(25\;\text{m}\) 的 <strong>2 倍</strong>（總位移為 \(25+50+50=125\;\text{m}\)），故選 <strong>(C)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u1-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 1.2</div>
+      <span>115 學測 #11–12</span>
+      <span class="ledger-tag">觀念連動</span>
+    </div>
+    <div class="ledger-body">
+      <h4>塔式起重機鉛直上拉之受力方向與能量變化</h4>
+      <div class="prob">重物由地面甲靜止上拉，甲→乙加速、乙→丙等速、丙→丁減速停於丁點。比較三段之合力 \(F\)、加速度 \(a\)、速度 \(v\) 方向，以及位能變化 \(\Delta U\) 與動能變化 \(\Delta K\)。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>#11 受力與向量：甲→乙向上加速（\(F, a\) 向上）；丙→丁仍向上移動（\(D, v\) 向上）但正在減速，故 <strong>\(a\) 與 \(F\) 皆向下</strong>（\(v\) 與 \(F\) 反向，\(a\) 與 \(F\) 永遠同向！）→ <strong>(D)(E)</strong>。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 #11 DE ｜ #12 BE</div>#12 能量：整個過程起點甲與終點丁皆靜止，故 \(\Delta K_{\text{甲乙}} + \Delta K_{\text{乙丙}} + \Delta K_{\text{丙丁}} = 0\)，且 \(\Delta K_{\text{乙丙}}=0 \implies \Delta K_{\text{甲乙}}+\Delta K_{\text{丙丁}}=0\)（(B) 對）；高度持續上升故總重力位能變化 \(\Delta U_{\text{總}} &gt; 0\)（(E) 對）。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u1-3">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 1.3</div>
+      <span>115 學測 #17</span>
+      <span class="ledger-tag accent">絕對溫標</span>
+    </div>
+    <div class="ledger-body">
+      <h4>月球赤道氣體分子平均動能日夜比值</h4>
+      <div class="prob">表 1 列出月球赤道日間均溫 \(121{}^\circ\text{C}\)、夜間均溫 \(-133{}^\circ\text{C}\)。已知氣體分子平均動能正比於克氏溫度，求日間與夜間平均動能比值。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>先換算絕對溫度 \(T = t({}^\circ\text{C}) + 273\)：日間 \(T_{\text{日}} = 121 + 273 = 394\;\text{K}\)；夜間 \(T_{\text{夜}} = -133 + 273 = 140\;\text{K}\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (E) 394/140</div>平均動能比等於克氏溫度比：\(\frac{394}{140}\)，選 <strong>(E)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u1-sec-6" data-stage="exams" data-toc="隨堂自我檢測">六、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u1-1" data-unit="力學與能量" data-subj="物理">
+    <div class="quiz-tag">QUIZ 1.1 ・ 力學與衝量計算</div>
+    <p class="q">質量 \(60\;\text{kg}\) 的測試假人以 \(20\;\text{m/s}\) 撞擊安全氣囊，在 \(0.04\;\text{s}\) 內速度降至 \(8\;\text{m/s}\)。此過程中假人所受的平均水平緩衝力大小約為多少牛頓？</p>
+    <ol class="opts">
+      <li>\(12000\;\text{N}\)</li>
+      <li data-ok>\(18000\;\text{N}\)</li>
+      <li>\(24000\;\text{N}\)</li>
+      <li>\(30000\;\text{N}\)</li>
+    </ol>
+    <div class="why">由衝量動量定理 \(F = \frac{m|\Delta v|}{\Delta t} = \frac{60\times (20-8)}{0.04} = \frac{720}{0.04} = 18000\;\text{N}\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u1-2" data-unit="熱學" data-subj="物理">
+    <div class="quiz-tag">QUIZ 1.2 ・ 絕對溫度與電冰箱 COP</div>
+    <p class="q">某理想熱泵型電冰箱的性能係數（\(\text{COP} = Q_C / W\)）為 \(3.0\)，若輸入 \(2.0\;\text{kWh}\)（\(2.0\) 度）電能，則可從冷凍庫內轉移多少焦耳熱能到室外？（\(1\;\text{kWh} = 3.6\times 10^6\;\text{J}\)）</p>
+    <ol class="opts">
+      <li>\(7.2\times 10^6\;\text{J}\)</li>
+      <li>\(1.08\times 10^7\;\text{J}\)</li>
+      <li data-ok>\(2.16\times 10^7\;\text{J}\)</li>
+      <li>\(2.88\times 10^7\;\text{J}\)</li>
+    </ol>
+    <div class="why">輸入功 \(W = 2.0\times 3.6\times 10^6 = 7.2\times 10^6\;\text{J}\)，轉移熱能 \(Q_C = \text{COP}\times W = 3.0\times 7.2\times 10^6 = 2.16\times 10^7\;\text{J}\)。</div>
+  </div>
+</section>

@@ -1,0 +1,242 @@
+<section class="view" id="v-u4">
+  <!-- Type A：Folio 章號開篇 -->
+  <div class="folio-head">
+    <div class="folio-num">04</div>
+    <div>
+      <div class="kicker">UNIT 04 ・ 化學・酸鹼、氧化還原與有機生化（108 課綱必修 ・ 四年合計 9.7% ・ 混題實驗常客）</div>
+      <h1>酸鹼指示劑、電化反應與分子結構</h1>
+      <p class="lead">本單元依「核心觀念 → 迷思與打底 → 真題與測驗」三階段呈現，幾乎年年在第貳部分混合題組占關鍵非選分數，涵蓋 \(\text{pH}\) 換算、五大指示劑區間交集、電池鹽橋流向、路易斯孤對電子與有機生物巨分子。</p>
+    </div>
+  </div>
+
+  <h2 id="u4-sec-1" data-stage="concepts" data-toc="酸鹼鹽類、pH 與指示劑">一、酸鹼水溶液、\(\text{pH}\) 換算與五大指示劑</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">ACID 4.1</span>常見物質溶水酸鹼性</div>
+      <div class="concept-desc">
+        依阿瑞尼斯酸鹼定義，溶於水可解離出 \(\text{H}^+\) 者為酸、產生 \(\text{OH}^-\) 者為鹼。大考高頻分類如下：
+        <ul>
+          <li><strong>呈酸性</strong>：常見酸類、非金屬氧化物（\(\text{SO}_2, \text{CO}_2, \text{NO}_2\)）、弱鹼強酸鹽（如 \(\text{NH}_4\text{NO}_3\)）。</li>
+          <li><strong>呈鹼性</strong>：活潑金屬與鹼土氧化物（\(\text{Na}, \text{CaO}\)）、氨水（\(\text{NH}_3\)）、強鹼弱酸鹽／酸式鹽（如 \(\text{NaHCO}_3, \text{Na}_2\text{CO}_3\)）。</li>
+          <li><strong>呈中性</strong>：強酸強鹼正鹽（如 \(\text{NaCl}, \text{KNO}_3\)）。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">PH 4.2</span>\(\text{pH}\) 對數換算與指示劑數線</div>
+      <div class="concept-desc">
+        在 \(25{}^\circ\text{C}\) 純水或水溶液中，離子積恆滿足固定關係：
+        <div class="eq-line">\[\text{pH} = -\log_{10}[\text{H}^+],\qquad [\text{H}^+][\text{OH}^-] = 10^{-14}\;\text{（}25{}^\circ\text{C 時 }\text{pH}+\text{pOH}=14\text{）}\]</div>
+        <div class="note-line">\(\text{pH}\) 每降 \(1\) 單位，\([\text{H}^+]\) 變為 \(10\) 倍；善用 \(\log_{10} 2 \approx 0.30\)（如 \(\text{pH}\) 降 \(1.3 \implies [\text{H}^+]\) 增為 \(10^{1.3} = 20\) 倍）。判讀多重指示劑時，務必先畫 \(0\text{–}14\) 數線標出各自區間再取交集（呈「中間色」即代表 \(\text{pH}\) 落於變色範圍內）。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lab" id="lab-ph">
+    <div class="lab-head">
+      <h4>互動實驗室：五大常見酸鹼指示劑變色區間對照（115 #21）</h4>
+      <div class="preset-row">
+        <button type="button" data-preset="3.5">甲（甲基紅呈紅）</button>
+        <button type="button" data-preset="3.8">丙（甲基橙呈橙）</button>
+        <button type="button" data-preset="6.8">乙（BTB 呈綠）</button>
+        <button type="button" data-preset="8.5">丁（酚紅呈紅）</button>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>溶液酸鹼度 \(\text{pH}\)</span><span data-v="ph">6.8</span></label><input type="range" min="1.0" max="12.0" step="0.1" value="6.8" data-k="ph"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u4-sec-2" data-stage="concepts" data-toc="氧化還原、電池與分子結構">二、氧化還原、電化電池與分子結構</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">REDOX 4.3</span>氧化數判讀與電子轉移</div>
+      <div class="concept-desc">
+        氧化數上升＝失去電子＝被氧化（本身為還原劑）；氧化數下降＝得到電子＝被還原（本身為氧化劑）。
+        <div class="note-line">常見規則：元素態氧化數為 \(0\)；化合物中 \(\text{F}=-1\)、鹼金屬 \(+1\)、\(\text{H}\) 通常 \(+1\)、\(\text{O}\) 通常 \(-2\)（過氧化物如 \(\text{H}_2\text{O}_2\) 為 \(-1\)）。計算莫耳電子消耗時，直接比對前後氧化數差乘以原子數（如 \(\text{CO}_2\) 中 \(\text{C}=+4\) 還原為 \(\text{CH}_3\text{OH}\) 中 \(\text{C}=-2\) 須得 \(6\;\text{e}^-\)）。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">ELECTRO 4.4</span>伏打電池與電解槽統一律</div>
+      <div class="concept-desc">
+        不論發電（伏打電池）或耗電（電解槽），極性名稱永遠遵守「<strong>陽極＝氧化、陰極＝還原</strong>」：
+        <ul>
+          <li><strong>伏打電池（自發反應）</strong>：活性較大者當<strong>負極（陽極）</strong>失去電子，外電路電子流由負極 \(\to\) 正極；鹽橋中<strong>陽離子移向正極、陰離子移向負極</strong>維持兩杯電中性。</li>
+          <li><strong>電解槽（外接電源）</strong>：接電源負極的電極為陰極（行還原），接電源正極的電極為陽極（行氧化）。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">LEWIS 4.5</span>路易斯結構與孤對電子計數</div>
+      <div class="concept-desc">
+        中性共價分子若各原子皆滿足八隅體（\(\text{H}\) 為雙隅體），可由價電子與成鍵數直接速算未鍵結孤對電子：
+        <div class="eq-line">\[\text{C}\;(\text{接 }4\text{ 鍵}) \to 0\;\text{對},\quad \text{N}\;(\text{接 }3\text{ 鍵}) \to \mathbf{1\;\text{對}},\quad \text{O}\;(\text{接 }2\text{ 鍵}) \to \mathbf{2\;\text{對}},\quad \text{鹵素}\;(\text{接 }1\text{ 鍵}) \to \mathbf{3\;\text{對}}\]</div>
+        <div class="note-line">畫路易斯結構題時，非金屬周圍的孤對電子圓點切記不可遺漏（如 115 #42(b) 尼古丁中的兩個氮原子）。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">ORGANIC 4.6</span>同分異構物與生物巨分子</div>
+      <div class="concept-desc">
+        <strong>同分異構物</strong>要求「分子式完全相同、結構不同」；若原子種類或個數不同（如 \(\text{C}_{10}\text{H}_{12}\text{O}\) 與 \(\text{C}_{10}\text{H}_{14}\text{N}_2\)）絕非異構物。有機常見氧化路徑：醇 \(\to\) 醛 \(\to\) 羧酸（含 \(\text{C}=\text{O}\) 雙鍵，溶水呈弱酸且可與 \(\text{NaHCO}_3\) 冒 \(\text{CO}_2\) 氣泡）。
+        <div class="note-line"><strong>四大生物分子單體</strong>：澱粉與纖維素由葡萄糖聚合、蛋白質由胺基酸以醯胺鍵（胜肽鍵）縮合、核酸由核苷酸聚合；而油脂是由一分子甘油與三分子脂肪酸縮合的三酸甘油酯，<strong>並非重複單體聚合物</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u4-sec-3" data-stage="practice" data-toc="易錯迷思辨析">三、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>判斷</th>
+          <th>常見錯誤寫法／直覺迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>把電池「負極」誤當成陰極，或認為電子會透過鹽橋在水溶液中游到正極。</td>
+          <td><strong>[修正]</strong> 電池負極行氧化故為<strong>陽極</strong>；電子只在<strong>外導線</strong>移動，鹽橋內靠<strong>離子遷移</strong>（陽向正、陰向負）平衡電荷。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>看到 \(\text{pH}=2\) 溶液稀釋成 \(20\) 倍體積，直接算成 \(\text{pH}=40\) 或 \(\text{pH}=4\)。</td>
+          <td><strong>[修正]</strong> 稀釋 \(20\) 倍使 \([\text{H}^+]\) 降為 \(\frac{1}{20}\)，\(\text{pH}\) 僅增加 \(\log_{10} 20 = 1 + 0.30 = 1.30\)，故 \(\text{pH} = \mathbf{3.30}\)。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>在路易斯結構中只數 \(\text{C}\) 與 \(\text{O}\)，常把滿足八隅體的氮原子（\(\text{N}\)）當作沒有孤對電子。</td>
+          <td><strong>[修正]</strong> 第 15 族氮原子價電子為 \(5\)，形成 \(3\) 個共價鍵後必剩 <strong>\(1\) 對（\(2\) 個）孤對電子</strong>。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>將「油脂（三酸甘油酯）」和澱粉、蛋白質、DNA 並列為天然高分子聚合物。</td>
+          <td><strong>[修正]</strong> 油脂分子量僅數百至千餘，是由甘油與脂肪酸縮合的小分子酯類，<strong>不屬於高分子聚合物</strong>。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u4-sec-4" data-stage="practice" data-toc="基礎打底例題">四、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u4-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 4.1</div>
+      <span>酸鹼與指示劑</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>稀釋 \(\text{pH}\) 對數計算與指示劑變色區間交集</h4>
+      <div class="prob">
+        <div class="subq">(1) 在 \(25{}^\circ\text{C}\) 下，將 \(\text{pH} = 2.0\) 的鹽酸水溶液以純水稀釋至總體積為原來的 \(20\) 倍，試求稀釋後溶液之 \(\text{pH}\) 值。（已知 \(\log_{10} 2 \approx 0.30\)）</div>
+        <div class="subq">(2) 某未知水溶液分別滴入指示劑：使酚紅（\(6.8\text{–}8.4\) 黃→紅）呈黃色；使溴瑞香草酚藍（BTB，\(6.0\text{–}7.6\) 黃→藍）呈綠色；使甲基紅（\(4.2\text{–}6.3\) 紅→黃）呈黃色。寫出此溶液的 \(\text{pH}\) 範圍。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 稀釋倍數與對數</div>原 \([\text{H}^+] = 10^{-2}\;\text{M}\)，稀釋 \(20\) 倍後 \([\text{H}^+] = \frac{10^{-2}}{20} = 5\times 10^{-4}\;\text{M}\)。\(\text{pH} = -\log_{10}(5\times 10^{-4}) = 4 - \log_{10} 5 = 4 - (1 - 0.30) = \mathbf{3.30}\)（或直接 \(2.0 + \log_{10} 20 = 3.30\)）。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 三條區間取交集</div>酚紅黃 \(\implies \text{pH} \le 6.8\)；BTB 綠 \(\implies 6.0 &lt; \text{pH} &lt; 7.6\)；甲基紅黃 \(\implies \text{pH} \ge 6.3\)。三區間交集為 <strong>\(6.3 \le \text{pH} \le 6.8\)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u4-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 4.2</div>
+      <span>電化與結構</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>鋅銅電池離子流向與尿素分子孤對電子計數</h4>
+      <div class="prob">
+        <div class="subq">(1) 以 \(\text{KNO}_3\) 為鹽橋組成鋅銅電池（\(\text{Zn}|\text{ZnSO}_4 \parallel \text{CuSO}_4|\text{Cu}\)），寫出放電時陽極半反應式、外導線電子流向，以及鹽橋內 \(\text{K}^+\) 與 \(\text{NO}_3^-\) 的移動方向。</div>
+        <div class="subq">(2) 尿素結構式為 \(\text{H}_2\text{N}-\text{C}(=\text{O})-\text{NH}_2\)，在所有原子皆滿足八隅體（\(\text{H}\) 為雙隅體）的中性分子內，共有幾對孤對電子？</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 電池雙向流動</div>\(\text{Zn}\) 活性較大作負極（陽極行氧化）：\(\text{Zn}(\text{s}) \to \text{Zn}^{2+}(\text{aq}) + 2\text{e}^-\)。外導線電子由 <strong>\(\text{Zn}\) 流向 \(\text{Cu}\)</strong>；鹽橋中陽離子 <strong>\(\text{K}^+\) 移向正極（\(\text{Cu}\) 杯）</strong>，陰離子 <strong>\(\text{NO}_3^-\) 移向負極（\(\text{Zn}\) 杯）</strong>。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 孤對電子加總</div>分子含 \(1\) 個雙鍵 \(\text{O}\)（\(2\) 對孤對）與 \(2\) 個三鍵 \(\text{N}\)（各 \(1\) 對孤對），\(\text{C}\) 與 \(\text{H}\) 無孤對，總計 \(2 + 2\times 1 = \mathbf{4\;\text{對}}\) 孤對電子。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u4-sec-5" data-stage="exams" data-toc="歷屆真題拆解">五、精選歷屆真題步進拆解</h2>
+
+  <div class="ledger-item" id="ex-u4-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 4.1</div>
+      <span>115 學測 #21</span>
+      <span class="ledger-tag accent">酸鹼必拿</span>
+    </div>
+    <div class="ledger-body">
+      <h4>利用多種指示劑顏色排出 \([\text{H}^+]\) 大小</h4>
+      <div class="prob">五種溶液滴入指示劑結果：甲使甲基紅（4.2–6.3 紅→黃）呈紅色；乙使 BTB（6.0–7.6 黃→藍）呈綠色；丙使甲基橙（3.2–4.4 紅→黃）呈橙色；丁使酚紅（6.8–8.4 黃→紅）呈紅色；戊使酚酞（8.2–10.0 無→紅）呈無色。比較氫離子濃度。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>標出各溶液 \(\text{pH}\) 範圍：丙 \(3.2 \sim 4.4\)、甲 \(&lt; 4.2\)、乙 \(6.0 \sim 7.6\)、丁 \(&gt; 8.4\)、戊 \(&lt; 8.2\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (E) 丙＞乙＞丁</div>甲（\(\text{pH}\le 4.2\)）與丙（\(3.2\sim 4.4\)）區間重疊無法比出前後；但丙的 \(\text{pH}&lt;4.4\) 必小於乙（\(6.0\sim 7.6\)），乙必小於丁（\(\ge 8.4\)），故唯一必定成立的是 <strong>\([\text{H}^+]\)：丙 ＞ 乙 ＞ 丁</strong>，選 <strong>(E)</strong>！</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u4-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 4.2</div>
+      <span>115 學測 #42–43</span>
+      <span class="ledger-tag accent">路易斯結構</span>
+    </div>
+    <div class="ledger-body">
+      <h4>苄丙酮與尼古丁分子式、孤對電子與結構比較</h4>
+      <div class="prob">(1) 依結構圖寫出苄丙酮分子式；(2) 於尼古丁結構式畫出孤對電子；(3) 比較兩者性質。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · #42(a) 數原子與 #42(b) 畫孤對（4 分）</div>數苄丙酮骨架：苯環 \(6\;\text{C}\) ＋ 側鏈 \(4\;\text{C}\) ＝ \(10\;\text{C}\)，配 \(12\;\text{H}\) 與 \(1\;\text{O}\) 得 <strong>\(\text{C}_{10}\text{H}_{12}\text{O}\)</strong>（2 分）。尼古丁有 2 個氮原子（各接 3 個共價鍵），故 <strong>兩個 \(\text{N}\) 原子周圍各畫一對孤對電子</strong>（共 2 對，畫對 1 個得 1 分，全對 2 分）。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · #43 單選正解 (E)</div>苄丙酮的氧有 2 對孤對電子，尼古丁的 2 個氮各有 1 對孤對電子，故兩分子皆有 <strong>2 對（相同數目）孤對電子</strong>，選 <strong>(E)</strong>！</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u4-3">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 4.3</div>
+      <span>113 學測 #49</span>
+      <span class="ledger-tag">電化計量</span>
+    </div>
+    <div class="ledger-body">
+      <h4>電化學還原 \(\text{CO}_2\) 產物價格與電子莫耳數比</h4>
+      <div class="prob">(a) 正丙醇（\(\text{C}_3\text{H}_7\text{OH}\)，\(60\;\text{g/mol}\)）市價 \(45.0\;\text{元/kg}\)，生成 \(1\;\text{mol}\) 需 \(18\;\text{mol}\;\text{e}^-\)，求轉換價格（元/莫耳電子）。(b) 若 \(1\;\text{mol}\) 甲醇（需 \(6\;\text{e}^-\)）與正丙醇混和物共耗 \(10.8\;\text{mol}\;\text{e}^-\)，求莫耳數比。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · (a) 計算正丙醇每莫耳電子價格（2 分）</div>\(1\;\text{kg}\) 正丙醇莫耳數 \(= \frac{1000}{60}\;\text{mol}\)，消耗電子 \(\frac{1000}{60}\times 18 = 300\;\text{mol}\;\text{e}^-\)，故單價 \(= \frac{45}{300} = \mathbf{0.15\;\text{元/莫耳電子}}\)。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · (b) 雞兔同籠聯立（2 分）</div>設甲醇 \(m\;\text{mol}\)、正丙醇 \((1-m)\;\text{mol}\)：\(6m + 18(1-m) = 10.8 \implies 12m = 7.2 \implies m = 0.6\)，故比例為 \(0.6:0.4 = \mathbf{3:2}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u4-sec-6" data-stage="exams" data-toc="隨堂自我檢測">六、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u4-1" data-unit="酸鹼與溶液" data-subj="化學">
+    <div class="quiz-tag">QUIZ 4.1 ・ pH 與氫離子濃度倍率</div>
+    <p class="q">已知 \(\log_{10} 2 \approx 0.30\)。將某酸性溶液稀釋或反應後，其 \(\text{pH}\) 值由 \(4.3\) 變為 \(5.0\)，試問該溶液中氫離子濃度 \([\text{H}^+]\) 變為原來的幾倍？</p>
+    <ol class="opts">
+      <li>\(0.1\) 倍</li>
+      <li data-ok>\(0.2\) 倍</li>
+      <li>\(0.5\) 倍</li>
+      <li>\(5.0\) 倍</li>
+    </ol>
+    <div class="why">\(\Delta\text{pH} = 5.0 - 4.3 = +0.7\)，故 \([\text{H}^+]_{\text{新}} / [\text{H}^+]_{\text{舊}} = 10^{-0.7} = 10^{-1 + 0.3} = 0.1\times 2 = 0.2\) 倍。</div>
+  </div>
+
+  <div class="quiz" id="q-u4-2" data-unit="有機與生化高分子" data-subj="化學">
+    <div class="quiz-tag">QUIZ 4.2 ・ 孤對電子計數</div>
+    <p class="q">在甘胺酸（\(\text{H}_2\text{N}-\text{CH}_2-\text{COOH}\)）的中性分子路易斯結構中，所有原子皆滿足八隅體（\(\text{H}\) 為雙隅體），試問整個分子共含有幾對未參與鍵結的孤對電子？</p>
+    <ol class="opts">
+      <li>\(3\) 對</li>
+      <li>\(4\) 對</li>
+      <li data-ok>\(5\) 對</li>
+      <li>\(6\) 對</li>
+    </ol>
+    <div class="why">分子含 1 個 \(\text{N}\)（1 對孤對）與 2 個 \(\text{O}\)（各 2 對，共 4 對），\(\text{C}\) 與 \(\text{H}\) 無孤對，總計 \(1 + 4 = 5\) 對孤對電子（10 個未鍵結價電子）。</div>
+  </div>
+</section>

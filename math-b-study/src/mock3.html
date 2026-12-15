@@ -1,0 +1,379 @@
+<section class="view mock-view" id="v-mock3" data-round="模擬第三回">
+  <div class="ed-header">
+    <div class="kicker">學測數B 全真模擬測驗 ・ 100 分鐘 ・ 滿分 100 分（單35＋多25＋填25＋混15）</div>
+    <h1>全真模擬考第三回：素養實戰衝前卷</h1>
+    <p class="lead">本回為考前最終實戰測試：整合連續複利 \(\ln\)、手電筒雙截痕、溶液稀釋遞迴、廣告循環、格點隨機漫步、列聯表雙邊不等式，以及壓軸「潮汐週期與水深指數衰減混合題」。</p>
+  </div>
+
+  <div class="exambar">
+    <div class="timer-box">
+      <span>模擬考計時：</span>
+      <span class="clock" data-timer="6000">100:00</span>
+      <button type="button" class="btn primary" data-tctl>開始計時</button>
+      <button type="button" class="btn" data-trst>重設</button>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button type="button" class="btn primary" data-mock-grade>交卷批改並診斷</button>
+      <button type="button" class="btn" data-mock-reset>清空重寫</button>
+    </div>
+  </div>
+
+  <div class="report-panel"></div>
+
+  <h2 id="mock3-sec-1">第壹部分：一、單選題（第 1–7 題，每題 5 分，共 35 分）</h2>
+
+  <div class="mcard ledger-item" id="m3-1" data-qtype="single" data-ans="3" data-pts="5" data-unit="實數與絕對值">
+    <div class="ledger-meta"><div class="ledger-no">01</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">實數與絕對值</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 1 題（單選 5 分）</h4>
+      <div class="prob">當標準值為 \(80\)，試問有幾個整數 \(N\) 與標準值的誤差百分比 \(\frac{|N-80|}{80}\times 100\%\) 小於 \(4\%\)？</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="radio" name="m3q1" value="1"> (1) \(5\) 個</label>
+        <label class="mock-opt"><input type="radio" name="m3q1" value="2"> (2) \(6\) 個</label>
+        <label class="mock-opt"><input type="radio" name="m3q1" value="3"> (3) \(7\) 個</label>
+        <label class="mock-opt"><input type="radio" name="m3q1" value="4"> (4) \(8\) 個</label>
+        <label class="mock-opt"><input type="radio" name="m3q1" value="5"> (5) \(9\) 個</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (3)</div>\(|N-80| &lt; 80\times 0.04 = 3.2 \implies 76.8 &lt; N &lt; 83.2\)，整數為 \(77\sim 83\) 共 <strong>\(7\) 個</strong>，選 <strong>(3)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-2" data-qtype="single" data-ans="4" data-pts="5" data-unit="指對數與成長">
+    <div class="ledger-meta"><div class="ledger-no">02</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">指對數與成長</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 2 題（單選 5 分）</h4>
+      <div class="prob">本金 \(50\) 萬元投入連續複利帳戶，當本利和成長至 \(80\) 萬元時滿足 \(50 e^{0.04t} = 80\)，則所需時間 \(t\) 為下列何者？</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="radio" name="m3q2" value="1"> (1) \(25\ln(30)\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q2" value="2"> (2) \(0.04\ln\left(\frac{8}{5}\right)\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q2" value="3"> (3) \(4\ln\left(\frac{8}{5}\right)\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q2" value="4"> (4) \(25\ln\left(\frac{8}{5}\right)\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q2" value="5"> (5) \(50\ln\left(\frac{8}{5}\right)\)</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (4)</div>\(e^{0.04t}=\frac{8}{5} \implies t = \mathbf{25\ln\left(\frac{8}{5}\right)}\)，選 <strong>(4)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-3" data-qtype="single" data-ans="4" data-pts="5" data-unit="三角與週期">
+    <div class="ledger-meta"><div class="ledger-no">03</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">三角與週期</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 3 題（單選 5 分）</h4>
+      <div class="prob">地面上甲樓高於乙樓，兩樓水平距離為 \(120\) 公尺。從甲樓頂拉一條直線纜繩到乙樓頂，並測得俯角為 \(28^\circ\)，試問纜繩長度（公尺）為何？</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="radio" name="m3q3" value="1"> (1) \(120\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q3" value="2"> (2) \(120\sin 28^\circ\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q3" value="3"> (3) \(120\cos 28^\circ\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q3" value="4"> (4) \(\frac{120}{\cos 28^\circ}\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q3" value="5"> (5) \(\frac{120}{\sin 28^\circ}\)</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (4)</div>水平距為鄰邊 \(120\)、夾角 \(28^\circ\)，纜繩斜邊為 \(\mathbf{\frac{120}{\cos 28^\circ}}\)，選 <strong>(4)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-4" data-qtype="single" data-ans="4" data-pts="5" data-unit="圓錐曲線">
+    <div class="ledger-meta"><div class="ledger-no">04</div><span class="ledger-tag accent">數B必考</span><span class="ledger-tag">圓錐曲線</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 4 題（單選 5 分）</h4>
+      <div class="prob">手電筒光線為發散夾角 \(60^\circ\) 之直圓錐面，軸線垂直於牆壁與地板之交線 \(L\)（牆地垂直）。若地板上出現的光線邊緣為「雙曲線」的一部分，則牆壁上的光線邊緣必為何者？</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="radio" name="m3q4" value="1"> (1) 兩相交直線</label>
+        <label class="mock-opt"><input type="radio" name="m3q4" value="2"> (2) 正圓</label>
+        <label class="mock-opt"><input type="radio" name="m3q4" value="3"> (3) 拋物線</label>
+        <label class="mock-opt"><input type="radio" name="m3q4" value="4"> (4) 長短軸不相等的橢圓</label>
+        <label class="mock-opt"><input type="radio" name="m3q4" value="5"> (5) 雙曲線</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (4)</div>半頂角 \(\alpha = 30^\circ\)。地板為雙曲線代表軸與地板交角 \(\beta_{\text{地}} &lt; 30^\circ\)（且大於 \(0^\circ\) 因軸照向兩面交界），故軸與牆交角 \(\beta_{\text{牆}} = 90^\circ - \beta_{\text{地}} &gt; 60^\circ\)（且非 \(90^\circ\)），必為 <strong>長短軸不相等的橢圓</strong>，選 <strong>(4)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-5" data-qtype="single" data-ans="5" data-pts="5" data-unit="直線與圓">
+    <div class="ledger-meta"><div class="ledger-no">05</div><span class="ledger-tag">穩均</span><span class="ledger-tag">直線與圓</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 5 題（單選 5 分）</h4>
+      <div class="prob">坐標平面上某海岸基線為直線 \(L: 5x - 12y + 20 = 0\)，點 \((0,0)\) 位於內側陸地。若向外海推進 \(6\) 單位距離作為海域邊界線，該外界線方程式為何？</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="radio" name="m3q5" value="1"> (1) \(5x - 12y + 98 = 0\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q5" value="2"> (2) \(5x - 12y + 58 = 0\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q5" value="3"> (3) \(5x - 12y - 20 = 0\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q5" value="4"> (4) \(5x - 12y - 38 = 0\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q5" value="5"> (5) \(5x - 12y - 58 = 0\)</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (5)</div>距 \(6\) 平行線 \(\frac{|c - 20|}{13} = 6 \implies c = 98\) 或 \(-58\)。內側 \((0,0)\) 代入 \(L\) 得 \(+20&gt;0\)，外側應跨過 \(L\) 進入負向側；若取 \(c=98\) 則 \((0,0)\) 代入為 \(+98&gt;0\) 變成被夾在兩線之間不合（應選使 \((0,0)\) 到新線較遠且方向相反者：\(c=-58\) 代 \((0,0)\) 得 \(-58&lt;0\) 與 \(L\) 異號，確實隔著 \(L\)！）。選 <strong>(5)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-6" data-qtype="single" data-ans="3" data-pts="5" data-unit="機率">
+    <div class="ledger-meta"><div class="ledger-no">06</div><span class="ledger-tag">穩均</span><span class="ledger-tag">機率</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 6 題（單選 5 分）</h4>
+      <div class="prob">A、B、C 三袋中獎機率分別為 \(\frac{1}{2},\; \frac{2}{3},\; \frac{3}{4}\) 且互相獨立。設「在 A 中獎條件下至少有兩袋中獎」的機率為 \(p\)，「在至少有兩袋中獎條件下 A 中獎」的機率為 \(q\)，求 \(\frac{p}{q}\)。</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="radio" name="m3q6" value="1"> (1) \(\frac{11}{12}\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q6" value="2"> (2) \(\frac{13}{12}\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q6" value="3"> (3) \(\frac{17}{12}\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q6" value="4"> (4) \(\frac{19}{12}\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q6" value="5"> (5) \(\frac{24}{17}\)</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (3)</div>\(\frac{p}{q} = \frac{P(\text{至少兩中})}{P(A)}\)。\(P(\text{至少兩中}) = \frac{1}{2}\cdot\frac{2}{3}\cdot\frac{1}{4} + \frac{1}{2}\cdot\frac{1}{3}\cdot\frac{3}{4} + \frac{1}{2}\cdot\frac{2}{3}\cdot\frac{3}{4} + \frac{1}{2}\cdot\frac{2}{3}\cdot\frac{3}{4} = \frac{2+3+6+6}{24} = \frac{17}{24}\)。除以 \(P(A)=\frac{1}{2}\) 得 \(\mathbf{\frac{17}{12}}\)，選 <strong>(3)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-7" data-qtype="single" data-ans="1" data-pts="5" data-unit="矩陣">
+    <div class="ledger-meta"><div class="ledger-no">07</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">矩陣</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 7 題（單選 5 分）</h4>
+      <div class="prob">已知實數矩陣乘法滿足 \(\begin{bmatrix}0&amp;1\\1&amp;0\end{bmatrix}\begin{bmatrix}a&amp;b\\c&amp;d\end{bmatrix}\begin{bmatrix}2&amp;0\\0&amp;-1\end{bmatrix}=\begin{bmatrix}6&amp;-4\\-8&amp;3\end{bmatrix}\)，試問 \(b + c\) 之值為何？</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="radio" name="m3q7" value="1"> (1) \(0\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q7" value="2"> (2) \(2\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q7" value="3"> (3) \(4\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q7" value="4"> (4) \(6\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q7" value="5"> (5) \(-6\)</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (1)</div>左式展開為 \(\begin{bmatrix}2c&amp;-d\\2a&amp;-b\end{bmatrix}\)，故 \(2c=6\ (c=3)\) 且 \(-b=3\ (b=-3)\)，因此 \(b+c = \mathbf{0}\)，選 <strong>(1)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="mock3-sec-2">二、多選題（第 8–12 題，每題 5 分，共 25 分）</h2>
+
+  <div class="mcard ledger-item" id="m3-8" data-qtype="multi" data-ans="1,3,5" data-pts="5" data-unit="三角與週期">
+    <div class="ledger-meta"><div class="ledger-no">08</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">三角與週期</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 8 題（多選 5 分）</h4>
+      <div class="prob">試選出與函數 \(y = 2\cos\left(\frac{\pi}{3}x - \pi\right) + 4\) 在所有實數 \(x\) 上函數值皆相同的函數：</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="checkbox" value="1"> (1) \(y = -2\cos\left(\frac{\pi}{3}x\right) + 4\)</label>
+        <label class="mock-opt"><input type="checkbox" value="2"> (2) \(y = 2\cos\left(\frac{\pi}{3}x\right) + 4\)</label>
+        <label class="mock-opt"><input type="checkbox" value="3"> (3) \(y = 2\cos\left(\frac{\pi}{3}x + \pi\right) + 4\)</label>
+        <label class="mock-opt"><input type="checkbox" value="4"> (4) \(y = -2\sin\left(\frac{\pi}{3}x\right) + 4\)</label>
+        <label class="mock-opt"><input type="checkbox" value="5"> (5) \(y = 2\sin\left(\frac{\pi}{3}x - \frac{\pi}{2}\right) + 4\)</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (1, 3, 5)</div>原式利用 \(\cos(\theta-\pi)=-\cos\theta\) 化為 \(-2\cos(\frac{\pi}{3}x)+4\)。(1) 相同；(3) \(\cos(\theta+\pi)=-\cos\theta\) 相同；(5) \(\sin(\theta-\frac{\pi}{2})=-\cos\theta\) 亦相同！選 <strong>(1, 3, 5)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-9" data-qtype="multi" data-ans="1,3,4" data-pts="5" data-unit="數列級數與遞迴">
+    <div class="ledger-meta"><div class="ledger-no">09</div><span class="ledger-tag">穩均</span><span class="ledger-tag">數列級數與遞迴</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 9 題（多選 5 分）</h4>
+      <div class="prob">A 瓶內有含糖 60 公克的飲料 600 mL，B 瓶內有無糖飲料 300 mL。每次從 A 混勻倒 300 mL 到 B，再將 B 混勻倒 300 mL 回 A，稱為一次稀釋。令第 \(n\) 次稀釋後 A 瓶含糖 \(a_n\) 公克。試選出正確選項：</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="checkbox" value="1"> (1) \(a_1 = 45\)</label>
+        <label class="mock-opt"><input type="checkbox" value="2"> (2) 第 \(n\) 次稀釋完，B 瓶含糖量為 \(30 - \frac{1}{2}a_n\)</label>
+        <label class="mock-opt"><input type="checkbox" value="3"> (3) \(a_{n+1} = \frac{1}{4}a_n + 30\)</label>
+        <label class="mock-opt"><input type="checkbox" value="4"> (4) 數列 \(\langle a_n - 40\rangle\) 是公比為 \(\frac{1}{4}\) 的等比數列</label>
+        <label class="mock-opt"><input type="checkbox" value="5"> (5) 第 \(100\) 次稀釋完，A 瓶含糖量小於 \(38\) 公克</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (1, 3, 4)</div>\(a_{n+1} = \frac{1}{2}a_n + \frac{1}{2}(60 - \frac{1}{2}a_n) = \frac{1}{4}a_n + 30\)。(1) \(a_1 = 15+30=45\) 對；(2) B 瓶剩 \(60-a_n\) 錯；(3) 對；(4) \(a_{n+1}-40 = \frac{1}{4}(a_n-40)\) 對；(5) \(a_n\) 恆大於極限 40 錯。選 <strong>(1, 3, 4)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-10" data-qtype="multi" data-ans="2,4" data-pts="5" data-unit="多項式與函數">
+    <div class="ledger-meta"><div class="ledger-no">10</div><span class="ledger-tag">穩均</span><span class="ledger-tag">多項式與函數</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 10 題（多選 5 分）</h4>
+      <div class="prob">設多項式 \(f(x) = (2-x)(x-1)^2(x+3)\)，試選出正確的選項：</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="checkbox" value="1"> (1) \(f(x)\) 除以 \((2-x)(x-1)(x+3)\) 的餘式為 \(x-1\)</label>
+        <label class="mock-opt"><input type="checkbox" value="2"> (2) 若表為 \(a(x-1)^4+b(x-1)^3+c(x-1)^2\)，則 \(c=4\)</label>
+        <label class="mock-opt"><input type="checkbox" value="3"> (3) 不等式 \(f(x)&gt;0\) 的解區間為 \((-3, 2)\)</label>
+        <label class="mock-opt"><input type="checkbox" value="4"> (4) \(f(2026) &lt; f(-2024)\)</label>
+        <label class="mock-opt"><input type="checkbox" value="5"> (5) \(\frac{f(2026)}{f(-2024)} &lt; 1\)</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (2, 4)</div>(1) 整除餘式為 0 錯；(2) 設 \(t=x-1\)，\(f=(1-t)t^2(t+4)=-t^4-3t^3+4t^2 \Rightarrow c=4\) 對；(3) \(f(1)=0\) 不滿足嚴格大於 0，錯；(4)(5) \(f(2026)=-2024\cdot 2025^2\cdot 2029 &lt; 0\)、\(f(-2024)=-2026\cdot 2025^2\cdot 2021 &lt; 0\)，因 \(2024\cdot 2029 &gt; 2026\cdot 2021\)（\(4106696 &gt; 4094546\)），故負得更多：\(f(2026)&lt;f(-2024)\) 對且比值 \(&gt;1\)。選 <strong>(2, 4)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-11" data-qtype="multi" data-ans="1,3,5" data-pts="5" data-unit="三角與週期">
+    <div class="ledger-meta"><div class="ledger-no">11</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">三角與週期</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 11 題（多選 5 分）</h4>
+      <div class="prob">電子看板輪流播放 A、B 兩廣告，每段皆播 \(T\) 分鐘（\(T\) 為正整數）。小華在剛開始播 A 時經過，\(45\) 分鐘後回來看到恰好剛開始播 B。試選出可能是 \(T\) 的選項：</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="checkbox" value="1"> (1) \(15\)</label>
+        <label class="mock-opt"><input type="checkbox" value="2"> (2) \(10\)</label>
+        <label class="mock-opt"><input type="checkbox" value="3"> (3) \(9\)</label>
+        <label class="mock-opt"><input type="checkbox" value="4"> (4) \(6\)</label>
+        <label class="mock-opt"><input type="checkbox" value="5"> (5) \(5\)</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (1, 3, 5)</div>須經過奇數個 \(T\)，即 \(\frac{45}{T}\) 為奇正整數！檢查 \(45\div 15=3\)、\(45\div 9=5\)、\(45\div 5=9\) 皆合，選 <strong>(1, 3, 5)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-12" data-qtype="multi" data-ans="1,3,4" data-pts="5" data-unit="機率">
+    <div class="ledger-meta"><div class="ledger-no">12</div><span class="ledger-tag">穩均</span><span class="ledger-tag">機率</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 12 題（多選 5 分）</h4>
+      <div class="prob">在 \(2\times 2\) 棋盤上（左上 \(A\)、右上 \(B\)、左下 \(C\)、右下 \(D\)），機器人初始在 \(A\)，每步等機率選上下左右四方向之一移動一格，若會出界則停在原地。執行 \(n\) 次後停在 \(A,B,C,D\) 機率為 \(a_n,b_n,c_n,d_n\)。選出正確選項：</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="checkbox" value="1"> (1) \(b_1 = \frac{1}{4}\)</label>
+        <label class="mock-opt"><input type="checkbox" value="2"> (2) \(b_2 = \frac{1}{8}\)</label>
+        <label class="mock-opt"><input type="checkbox" value="3"> (3) \(b_{50} = c_{50}\)</label>
+        <label class="mock-opt"><input type="checkbox" value="4"> (4) \(a_{80} + d_{80} = \frac{1}{2}\)</label>
+        <label class="mock-opt"><input type="checkbox" value="5"> (5) \(a_{80} + d_{80} &gt; \frac{1}{2}\)</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (1, 3, 4)</div>(1) \(b_1=\frac{1}{4}\) 對；對稱性使 \(b_n=c_n\) 恆成立（(3) 對）；而每一位置都有一半機率留原地、一半跨去對色區，故 \(a_n+d_n = \frac{1}{2}\) 恆成立（(4) 對、(5) 錯），且因此 \(b_2 = c_2 = \frac{1}{4}\)（(2) 錯）。選 <strong>(1, 3, 4)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="mock3-sec-3">三、選填題（第 13–17 題，每題 5 分，共 25 分）</h2>
+
+  <div class="mcard ledger-item" id="m3-13" data-qtype="fill" data-ans="1|5|1|4" data-pts="5" data-unit="機率">
+    <div class="ledger-meta"><div class="ledger-no">13</div><span class="ledger-tag">穩均</span><span class="ledger-tag">機率</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 13 題（選填 5 分）</h4>
+      <div class="prob">全班調查喜歡數學占 \(\frac{3}{5}\)、喜歡英文占 \(\frac{1}{2}\)，設兩者都不喜歡占 \(p\)。已知「喜歡數學的同學中，不喜歡英文的占少數；不喜歡英文的同學中，不喜歡數學的也占少數」。試求 \(p\) 的範圍 \(\frac{\;\Box\;}{\;\Box\;} &lt; p &lt; \frac{\;\Box\;}{\;\Box\;}\)（依序填入四個最簡分數數字）。</div>
+      <div class="fill-row"><span>左分子：</span><input type="text" class="fill-input" style="width:65px"><span>左分母：</span><input type="text" class="fill-input" style="width:65px"><span>右分子：</span><input type="text" class="fill-input" style="width:65px"><span>右分母：</span><input type="text" class="fill-input" style="width:65px"></div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 1/5 &lt; p &lt; 1/4</div>四格比例：皆喜 \(p+\frac{1}{10}\)、喜數不喜英 \(\frac{1}{2}-p\)、喜英不喜數 \(\frac{2}{5}-p\)、皆不喜 \(p\)。條件 1：\(\frac{1}{2}-p &lt; p+\frac{1}{10} \Rightarrow p &gt; \frac{1}{5}\)；條件 2：\(p &lt; \frac{1}{2}-p \Rightarrow p &lt; \frac{1}{4}\)。故為 <strong>\(\frac{1}{5} &lt; p &lt; \frac{1}{4}\)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-14" data-qtype="fill" data-ans="6" data-pts="5" data-unit="空間概念">
+    <div class="ledger-meta"><div class="ledger-no">14</div><span class="ledger-tag accent">數B必考</span><span class="ledger-tag">空間概念</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 14 題（選填 5 分）</h4>
+      <div class="prob">單點透視畫布上，與空間 \(y\) 軸平行的直線消失點為 \((0,12)\)，與 \(z\) 軸平行的直線皆平行畫布 \(y\) 軸。已知 \((0,0,0)\mapsto(0,0)\)、\((2,3,0)\mapsto(\frac{3}{2},3)\)、\((2,0,4)\mapsto(2,4)\)，求 \((2,3,4)\) 繪在畫布上的 \(y\) 坐標。</div>
+      <div class="fill-row"><span>\(y =\)</span><input type="text" class="fill-input"></div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 6</div>畫布連接 \((2,4)\) 與 \((0,12)\) 之線為 \((2t, 12-8t)\)。又 \((2,3,4)\) 鉛直對齊 \((2,3,0)\) 的 \(x=\frac{3}{2}\)，得 \(2t=\frac{3}{2} \Rightarrow t=\frac{3}{4}\)，代入得 \(y = 12 - 8(\frac{3}{4}) = \mathbf{6}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-15" data-qtype="fill" data-ans="7" data-pts="5" data-unit="三角與週期">
+    <div class="ledger-meta"><div class="ledger-no">15</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">三角與週期</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 15 題（選填 5 分）</h4>
+      <div class="prob">直線 \(L_1\) 通過原點 \(O\) 且斜角為 \(75^\circ\)；直線 \(L_2\) 通過點 \((-10,0)\) 且斜角為 \(30^\circ\)，求兩直線交點到原點的距離（四捨五入至整數）。</div>
+      <div class="fill-row"><span>距離整數值：</span><input type="text" class="fill-input"></div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 7</div>交角 \(75^\circ-30^\circ=45^\circ\)，由正弦定理 \(\overline{OP} = \frac{10\sin 30^\circ}{\sin 45^\circ} = 5\sqrt{2} \approx 7.07 \to \mathbf{7}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-16" data-qtype="fill" data-ans="24" data-pts="5" data-unit="排列組合">
+    <div class="ledger-meta"><div class="ledger-no">16</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">排列組合</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 16 題（選填 5 分）</h4>
+      <div class="prob">將數字 \(1,2,3,4,5,6\) 排成一個六位數，要求 \(1,2\) 相鄰、\(3,4\) 相鄰且 \(4,5\) 相鄰，共可排出幾個六位數？</div>
+      <div class="fill-row"><span>個數：</span><input type="text" class="fill-input"></div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 24</div>捆成 \(\{1,2\}\)、\(\{3,4,5\}\)（4 必在正中間，有 345 或 543 共 2 種）與 \(6\) 共 3 塊排列：\(3!\times 2!\times 2 = 6\times 2\times 2 = \mathbf{24}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-17" data-qtype="fill" data-ans="625|96" data-pts="5" data-unit="直線與圓">
+    <div class="ledger-meta"><div class="ledger-no">17</div><span class="ledger-tag">穩均</span><span class="ledger-tag">直線與圓</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 17 題（選填 5 分）</h4>
+      <div class="prob">正方形紙張左下角 \(O(0,0)\) 往內摺至點 \(P(3,4)\)，試求摺進去的直角三角形面積（化為最簡分數）。</div>
+      <div class="fill-row"><span>分子：</span><input type="text" class="fill-input"><span>分母：</span><input type="text" class="fill-input"></div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 625 / 96</div>\(\overline{OP}\) 中垂線過 \((\frac{3}{2}, 2)\)、法向量 \((3,4)\)，為 \(3x+4y=\frac{25}{2}\)。兩軸截距 \(\frac{25}{6}\) 與 \(\frac{25}{8}\)，面積 \(= \frac{1}{2}\cdot\frac{25}{6}\cdot\frac{25}{8} = \mathbf{\frac{625}{96}}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="mock3-sec-4">第貳部分：混合題或非選擇題（第 18–20 題，共 15 分）</h2>
+  <div class="ed-block emphasis"><div class="block-label">MIXED SET ・ 第 18–20 題共用情境（海洋潮汐與指數水深）</div>
+    某主海港當日 \(t\) 小時（\(0\le t\le 12\)）潮汐水深可用 \(h(t) = a\sin(bt) + 4\) 公尺表示（\(a,b&gt;0\)）。已知在 \(t=0\) 與 \(t=6\) 時水深皆為 \(4\) 公尺，\(0&lt;t&lt;6\) 間水深大於 \(4\) 公尺，且在 \(t=1\) 時水深為 \(6\) 公尺。
+  </div>
+
+  <div class="mcard ledger-item" id="m3-18" data-qtype="single" data-part="mixed" data-ans="3" data-pts="3" data-unit="指對數與成長">
+    <div class="ledger-meta"><div class="ledger-no">18</div><span class="ledger-tag accent">必拿3分</span><span class="ledger-tag">指對數與成長</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 18 題（單選 3 分）</h4>
+      <div class="prob">鄰近一處海灣水深從岸邊 \(20\) 公尺起，每往海中推進 \(100\) 公尺水深便減少 \(5\%\)（呈指數遞減）。則在距離岸邊 \(800\) 公尺處水深為多少公尺？</div>
+      <div class="mock-opts">
+        <label class="mock-opt"><input type="radio" name="m3q18" value="1"> (1) \(20(1-0.05\times 8)\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q18" value="2"> (2) \(20(1-0.05^8)\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q18" value="3"> (3) \(20(1-0.05)^8\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q18" value="4"> (4) \(20(1+0.05)^{-8}\)</label>
+        <label class="mock-opt"><input type="radio" name="m3q18" value="5"> (5) \(20\times 100(1-0.05)^8\)</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">正解 (3)</div>推進 \(800\div 100 = 8\) 段，每段乘以 \((1-0.05)\)，水深為 \(\mathbf{20(1-0.05)^8}\)，選 <strong>(3)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-19" data-qtype="rubric" data-ans="a=4;b=π/6" data-pts="6" data-unit="三角與週期">
+    <div class="ledger-meta"><div class="ledger-no">19</div><span class="ledger-tag accent">非選6分</span><span class="ledger-tag">三角與週期</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 19 題（非選 6 分）</h4>
+      <div class="prob">試求主海港潮汐函數 \(h(t) = a\sin(bt)+4\) 中之常數 \(a, b\)。</div>
+      <div class="rubric-box">
+        <div style="font-size:12.5px;font-weight:700;margin-bottom:4px">評分檢核：</div>
+        <label><input type="checkbox" value="3"> 由 \(0&lt;t&lt;6\) 恆正且 \(h(6)=4\) 列出 \(6b=\pi\)，解得 \(b=\frac{\pi}{6}\)（3 分）</label>
+        <label><input type="checkbox" value="3"> 代 \(t=1\) 得 \(a\sin(\frac{\pi}{6})+4=6\)，解得 \(a=4\)（3 分）</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">滿分答案 a=4；b=π/6</div>半週期為 \(6\)，\(6b=\pi \implies b=\mathbf{\frac{\pi}{6}}\)。代 \(t=1\)：\(a\sin(\frac{\pi}{6})+4 = 6 \implies \frac{1}{2}a=2 \implies a=\mathbf{4}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mcard ledger-item" id="m3-20" data-qtype="rubric" data-ans="3/2<=t<=2;4<=t<=9/2" data-pts="6" data-unit="三角與週期">
+    <div class="ledger-meta"><div class="ledger-no">20</div><span class="ledger-tag">非選6分</span><span class="ledger-tag">三角與週期</span></div>
+    <div class="ledger-body">
+      <h4>模擬第 20 題（非選 6 分）</h4>
+      <div class="prob">某貨輪要求在 \(0\le t\le 12\) 之間水深必須介於 \(4+2\sqrt{2}\) 公尺與 \(4+2\sqrt{3}\) 公尺之間（含端點）才能入港。試求該貨輪可入港時間 \(t\) 的最大可能範圍。</div>
+      <div class="rubric-box">
+        <div style="font-size:12.5px;font-weight:700;margin-bottom:4px">評分檢核：</div>
+        <label><input type="checkbox" value="3"> 化簡不等式得 \(\frac{\sqrt{2}}{2} \le \sin(\frac{\pi}{6}t) \le \frac{\sqrt{3}}{2}\)（3 分）</label>
+        <label><input type="checkbox" value="3"> 正確解出兩段時段 \(\frac{3}{2}\le t\le 2\) 及 \(4\le t\le \frac{9}{2}\)（3 分）</label>
+      </div>
+      <div class="mock-res"></div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">滿分答案 3/2&lt;=t&lt;=2 及 4&lt;=t&lt;=9/2</div>\(2\sqrt{2} \le 4\sin(\frac{\pi}{6}t) \le 2\sqrt{3} \implies \frac{\sqrt{2}}{2} \le \sin(\frac{\pi}{6}t) \le \frac{\sqrt{3}}{2}\)。於 \(0\le\frac{\pi}{6}t\le 2\pi\) 中，\(\frac{\pi}{4}\le\frac{\pi}{6}t\le\frac{\pi}{3}\) 或 \(\frac{2\pi}{3}\le\frac{\pi}{6}t\le\frac{3\pi}{4}\)，解得 <strong>\(\frac{3}{2}\le t\le 2\) 及 \(4\le t\le\frac{9}{2}\)</strong>。</div>
+      </div>
+    </div>
+  </div>
+</section>

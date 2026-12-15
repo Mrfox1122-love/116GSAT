@@ -1,0 +1,1917 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>學測六科編輯式複習全書 — 總目錄首頁</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f7f5f0;
+  --surface: #eeebe4;
+  --ink: #141413;
+  --ink2: #5c5850;
+  --ink3: #868178;
+  --rule: #d5d0c5;
+  --accent: #b5382a;
+  --accent-soft: rgba(181, 56, 42, 0.08);
+  --font-serif: "Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
+  --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #111110;
+  --surface: #1b1a18;
+  --ink: #edeae4;
+  --ink2: #a5a096;
+  --ink3: #757168;
+  --rule: #2d2b27;
+  --accent: #e05a47;
+  --accent-soft: rgba(224, 90, 71, 0.12);
+}
+
+* { box-sizing: border-box; }
+
+html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 15.5px;
+  line-height: 1.72;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+/* Sticky Top Editorial Navigation Bar */
+.portal-bar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--bg);
+  border-bottom: 1px solid var(--ink);
+}
+.portal-bar-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 10px 28px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 18px;
+}
+.bar-brand {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--ink);
+}
+.bar-brand-code {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}
+.bar-brand-title {
+  font-family: var(--font-serif);
+  font-size: 16.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.bar-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 16px;
+}
+.bar-nav a {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink2);
+  text-decoration: none;
+  padding: 3px 0;
+  border-bottom: 1px solid transparent;
+  white-space: nowrap;
+}
+.bar-nav a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.bar-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Main Page Container */
+.wrap {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 36px 28px 80px;
+}
+
+/* Typography & Rules */
+.kicker {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(30px, 3.8vw, 44px);
+  line-height: 1.15;
+  margin: 0 0 14px;
+  letter-spacing: -0.02em;
+}
+h2 {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  margin: 48px 0 14px;
+  padding-top: 14px;
+  border-top: 2px solid var(--ink);
+  line-height: 1.25;
+}
+h3 {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  margin: 0 0 6px;
+  line-height: 1.3;
+}
+p { margin: 8px 0; }
+.lead {
+  margin: 0 0 18px;
+  color: var(--ink2);
+  font-size: 15.5px;
+  max-width: 60ch;
+  line-height: 1.72;
+}
+.sec-sub {
+  margin: 0 0 18px;
+  color: var(--ink2);
+  font-size: 14.5px;
+  max-width: 74ch;
+}
+
+/* Buttons & Links */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  border-radius: 0;
+  padding: 7px 14px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.12s, color 0.12s, border-color 0.12s;
+}
+.btn:hover { background: var(--surface); }
+.btn.primary {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+.btn.primary:hover { opacity: 0.88; background: var(--ink); }
+.btn.accent {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}
+.btn.accent:hover { opacity: 0.88; background: var(--accent); }
+.btn.sm {
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+.iconbtn {
+  border: 1px solid var(--rule);
+  background: transparent;
+  color: var(--ink);
+  border-radius: 0;
+  padding: 5px 11px;
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.iconbtn:hover { border-color: var(--ink); }
+
+/* Masthead Split */
+.masthead-split {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: 36px;
+  padding-bottom: 28px;
+  border-bottom: 2px solid var(--ink);
+  margin-bottom: 24px;
+  align-items: end;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+.stat-ledger {
+  border-top: 1px solid var(--ink);
+}
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.stat-row .slabel {
+  font-size: 13px;
+  color: var(--ink2);
+}
+.stat-row .sval {
+  font-family: var(--font-serif);
+  font-size: 21px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.stat-row .sval.accent { color: var(--accent); }
+
+/* Filter & Countdown Strip */
+.control-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 20px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 22px;
+}
+.track-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.track-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--ink3);
+  margin-right: 6px;
+}
+.tbtn {
+  border: 1px solid var(--rule);
+  background: transparent;
+  color: var(--ink2);
+  border-radius: 0;
+  padding: 5px 12px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.tbtn:hover { border-color: var(--ink); color: var(--ink); }
+.tbtn.on {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg);
+}
+
+.date-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--ink2);
+  font-variant-numeric: tabular-nums;
+}
+.date-input {
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  padding: 4px 8px;
+  font-variant-numeric: tabular-nums;
+}
+.days-badge {
+  font-weight: 700;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subject Directory Grid (2-Column Broadsheet) */
+.subj-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 28px;
+}
+.subj-card {
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+  padding: 18px 0 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+.subj-card.is-muted {
+  opacity: 0.42;
+}
+.subj-card.is-hidden {
+  display: none;
+}
+.subj-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+}
+.subj-id {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+.subj-title-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.subj-title-row h3 {
+  font-size: 23px;
+  margin: 2px 0 0;
+}
+.subj-en {
+  font-size: 12px;
+  color: var(--ink3);
+  letter-spacing: 0.06em;
+  font-weight: 600;
+}
+.subj-folio {
+  font-family: var(--font-serif);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--ink3);
+  font-variant-numeric: tabular-nums;
+}
+.subj-spec {
+  font-size: 13px;
+  color: var(--ink2);
+  margin: 2px 0 0;
+}
+.subj-desc {
+  font-size: 14px;
+  color: var(--ink);
+  margin: 0;
+}
+
+/* Subject 4-Cell Ledger Strip */
+.subj-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  background: var(--surface);
+}
+.sstat {
+  padding: 8px 10px;
+  border-right: 1px solid var(--rule);
+  min-width: 0;
+}
+.sstat:last-child { border-right: none; }
+.sstat small {
+  display: block;
+  font-size: 11px;
+  color: var(--ink2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.sstat strong {
+  display: block;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  margin-top: 1px;
+}
+
+/* Progress Bar inside Subject */
+.subj-prog {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.subj-prog-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 12.5px;
+  color: var(--ink2);
+  font-variant-numeric: tabular-nums;
+  gap: 8px;
+}
+.subj-prog-meta .wb-flag {
+  color: var(--accent);
+  font-weight: 700;
+}
+.prog-track {
+  height: 3px;
+  background: var(--rule);
+  overflow: hidden;
+}
+.prog-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--accent);
+  transition: width 0.25s ease;
+}
+
+/* Action Row & Quick Links */
+.subj-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  font-size: 12.5px;
+  padding-top: 4px;
+}
+.quick-links a {
+  color: var(--ink2);
+  text-decoration: none;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 1px;
+}
+.quick-links a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.quick-links a.pdf-tag {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Expandable Unit Drawer */
+details.unit-drawer {
+  border-top: 1px dotted var(--rule);
+  padding-top: 8px;
+  font-size: 13px;
+}
+details.unit-drawer summary {
+  cursor: pointer;
+  color: var(--ink2);
+  font-weight: 600;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+details.unit-drawer summary::-webkit-details-marker { display: none; }
+details.unit-drawer summary::after {
+  content: "+ 展開直達";
+  font-size: 11.5px;
+  color: var(--accent);
+  font-weight: 700;
+}
+details.unit-drawer[open] summary::after {
+  content: "− 收起列表";
+}
+.unit-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  margin-top: 8px;
+  border-top: 1px solid var(--rule);
+}
+.unit-list a {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 5px 4px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 12.5px;
+}
+.unit-list a:hover {
+  background: var(--surface);
+  color: var(--accent);
+}
+.unit-list .u-pct {
+  color: var(--ink2);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Canvas Lab Overview Block */
+.ed-block {
+  padding: 18px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  margin: 18px 0;
+}
+.ed-block.emphasis {
+  background: var(--surface);
+  padding: 18px 22px;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+}
+.block-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.lab-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px 16px;
+  margin-bottom: 12px;
+}
+.lab-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+canvas.portal-plot {
+  width: 100%;
+  height: 290px;
+  display: block;
+  border: 1px solid var(--rule);
+  background: var(--bg);
+}
+.lab-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 10px;
+  font-size: 12.5px;
+  color: var(--ink2);
+}
+.leg-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.leg-swatch {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 1px solid var(--ink);
+}
+.leg-swatch.ink { background: var(--ink); }
+.leg-swatch.accent { background: var(--accent); border-color: var(--accent); }
+.leg-swatch.paper { background: var(--surface); }
+
+/* Editorial Ledger Tables */
+.tblwrap {
+  overflow-x: auto;
+  margin: 14px 0;
+  max-width: 100%;
+}
+table.tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.8px;
+}
+.tbl th, .tbl td {
+  padding: 10px 10px;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+.tbl th {
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+  background: var(--surface);
+}
+.tbl td.num, .tbl th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.tbl td.nowrap, .tbl td:first-child {
+  white-space: nowrap;
+}
+.tbl td a.cell-link {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid var(--ink3);
+  white-space: nowrap;
+}
+.tbl td a.cell-link:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.tbl .cell-sub {
+  display: block;
+  font-size: 12px;
+  color: var(--ink2);
+  margin-top: 2px;
+}
+.tbl tr.is-muted { opacity: 0.42; }
+
+/* Two-Column Asymmetric Section */
+.asym-split {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 28px;
+  align-items: start;
+  margin: 18px 0;
+}
+.two-col-ed {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin: 18px 0;
+}
+
+/* Unified Wrongbook Ledger */
+.wb-list {
+  border-top: 1px solid var(--ink);
+}
+.wb-row {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  padding: 10px 4px;
+  border-bottom: 1px solid var(--rule);
+}
+.wb-subj {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+}
+.wb-title {
+  font-size: 14px;
+  min-width: 0;
+}
+.wb-meta {
+  display: block;
+  font-size: 12px;
+  color: var(--ink2);
+}
+
+/* Footer */
+.portal-foot {
+  margin-top: 56px;
+  padding-top: 18px;
+  border-top: 2px solid var(--ink);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px 24px;
+  font-size: 13px;
+  color: var(--ink2);
+}
+.portal-foot a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--rule);
+}
+.portal-foot a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+/* Responsive */
+@media (max-width: 920px) {
+  .portal-bar { position: static; }
+  .portal-bar-inner { padding: 10px 16px; }
+  .wrap { padding: 24px 16px 64px; }
+  .masthead-split, .subj-grid, .asym-split, .two-col-ed {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+@media (max-width: 600px) {
+  .subj-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sstat:nth-child(2) { border-right: none; }
+  .sstat:nth-child(1), .sstat:nth-child(2) { border-bottom: 1px solid var(--rule); }
+  .wb-row { grid-template-columns: 1fr; gap: 6px; }
+}
+</style>
+</head>
+<body>
+
+<header class="portal-bar">
+  <div class="portal-bar-inner">
+    <a class="bar-brand" href="#top">
+      <span class="bar-brand-code">GSAT 112–115</span>
+      <span class="bar-brand-title">學測六科複習全書總站</span>
+    </a>
+    <nav class="bar-nav" aria-label="首頁分區導覽">
+      <a href="#sec-subjects">01 六科入口</a>
+      <a href="#sec-matrix">02 考情對照</a>
+      <a href="#sec-mocks">03 全真模擬</a>
+      <a href="#sec-pdfs">04 雙冊 PDF</a>
+      <a href="#sec-progress">05 進度與錯題</a>
+    </nav>
+    <div class="bar-tools">
+      <a class="iconbtn" href="./學測四年命題分析.html" style="text-decoration:none">四年命題分析</a>
+      <button type="button" class="iconbtn" id="themeBtn" aria-label="切換深淺色紙面">切換紙面</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <!-- Masthead -->
+  <section class="masthead-split">
+    <div>
+      <div class="kicker">108 課綱適用 ・ 六科離線互動全書 × 18 回全真模擬 × 12 冊 A4 列印版</div>
+      <h1>學測六科總目錄：<br>從歷屆拆解到全真模擬</h1>
+      <p class="lead">整合國文、英文、數學 A、數學 B、自然、社會六大考科。每科皆以 112–115 年大考真題與官方非選評分原則為基準，收斂為核心觀念單元、互動視覺實驗室、四年逐題詳解、三回計時模擬卷與 A4 雙冊列印 PDF。</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#sec-subjects">選擇科目開始複習 ↓</a>
+        <a class="btn accent" href="#sec-mocks">直接開啟全真模擬考 (18 回)</a>
+        <a class="btn" href="./學測四年命題分析.html">查看 112–115 四年命題分析 →</a>
+      </div>
+    </div>
+
+    <div class="stat-ledger" aria-label="全站題庫與學習狀態統計">
+      <div class="stat-row">
+        <span class="slabel">收錄考科／核心單元與互動實驗室</span>
+        <span class="sval">6 科 ／ 47 單元</span>
+      </div>
+      <div class="stat-row">
+        <span class="slabel">112–115 歷屆真題逐題全解</span>
+        <span class="sval">1,013 題</span>
+      </div>
+      <div class="stat-row">
+        <span class="slabel">三回全真計時模擬總題數</span>
+        <span class="sval">753 題 · 18 回</span>
+      </div>
+      <div class="stat-row">
+        <span class="slabel">跨科總閱讀進度（95 追蹤單元）</span>
+        <span class="sval" id="heroProgVal">0 / 95</span>
+      </div>
+      <div class="stat-row">
+        <span class="slabel">跨科待複習錯題數</span>
+        <span class="sval accent" id="heroWbVal">0</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Track Filter & Target Exam Date Strip -->
+  <div class="control-strip">
+    <div class="track-tabs" role="group" aria-label="依選考組別篩選科目">
+      <span class="track-label">選考組合篩選</span>
+      <button type="button" class="tbtn on" data-track="all">全部六科 (6)</button>
+      <button type="button" class="tbtn" data-track="stem">理工醫農｜國英數A自 (4)</button>
+      <button type="button" class="tbtn" data-track="humanities">人文法商｜國英數B社 (4)</button>
+      <button type="button" class="tbtn" data-track="common">共同基礎｜國英社自 (4)</button>
+    </div>
+    <div class="date-box">
+      <label for="examDateInput">自訂目標考試日：</label>
+      <input type="date" id="examDateInput" class="date-input">
+      <span id="examDaysText" class="days-badge">未設定日期</span>
+    </div>
+  </div>
+
+  <!-- Section 01: Six-Subject Directory -->
+  <section id="sec-subjects">
+    <h2 style="margin-top:12px;">01 / 六科全書總目錄（點選進入或直達單元）</h2>
+    <p class="sec-sub">點擊「進入全書」開啟該科完整互動電子書；亦可透過下方捷徑直達<strong>考前 30 秒急救箱</strong>、<strong>115 最新真題</strong>、<strong>第一回模擬考</strong>、<strong>個人錯題本</strong>或展開全部單元。</p>
+
+    <div class="subj-grid" id="subjGrid">
+      <!-- 01 國文 -->
+      <article class="subj-card" data-subj="chinese" data-tracks="all stem humanities common">
+        <div class="subj-top">
+          <div>
+            <div class="subj-id">01 / CHINESE ・ 90＋90 分鐘</div>
+            <div class="subj-title-row">
+              <h3>學測國文科</h3>
+              <span class="subj-en">國綜 ×0.5 ＋ 國寫 50</span>
+            </div>
+            <p class="subj-spec">滿分 100 分 ・ 115 級距 5.106 ・ 頂標 &gt; 61.27 ・ 15 級 &gt; 71.48</p>
+          </div>
+          <div class="subj-folio">國</div>
+        </div>
+        <p class="subj-desc">涵蓋國寫知性（80 字摘要＋400 字短文）與情意抒情寫作、跨文本混合題組採分紅線、白話知性圖表與文言詩詞對讀。</p>
+        <div class="subj-stats">
+          <div class="sstat"><small>核心單元/實驗室</small><strong>8 / 8 座</strong></div>
+          <div class="sstat"><small>112–115 歷屆</small><strong>153 題</strong></div>
+          <div class="sstat"><small>三回模擬卷</small><strong>114 題</strong></div>
+          <div class="sstat"><small>單元隨堂測驗</small><strong>16 題</strong></div>
+        </div>
+        <div class="subj-prog">
+          <div class="subj-prog-meta">
+            <span>全書完成度：<strong id="prog-chinese">0 / 16</strong></span>
+            <span class="wb-flag">錯題：<span id="wb-chinese">0</span></span>
+          </div>
+          <div class="prog-track"><div class="prog-fill" id="bar-chinese"></div></div>
+        </div>
+        <div class="subj-actions">
+          <a class="btn primary" href="./chinese-study/index.html">進入國文全書 →</a>
+          <a class="btn" href="./chinese-study/index.html#cheat">30 秒急救箱</a>
+          <a class="btn accent" href="./chinese-study/index.html#mock1">模擬第一回</a>
+        </div>
+        <div class="quick-links">
+          <a href="./chinese-study/index.html#exam115">115 真題全解</a>
+          <a href="./chinese-study/index.html#exam114">114</a>
+          <a href="./chinese-study/index.html#exam113">113</a>
+          <a href="./chinese-study/index.html#exam112">112</a>
+          <a href="./chinese-study/index.html#wrongbook">錯題本</a>
+          <a class="pdf-tag" href="./chinese-study/pdf/學測國文_核心講義.pdf" target="_blank">講義 PDF</a>
+          <a class="pdf-tag" href="./chinese-study/pdf/學測國文_全真模擬卷與詳解.pdf" target="_blank">模擬卷 PDF</a>
+        </div>
+        <details class="unit-drawer">
+          <summary>八大核心單元直達索引（U1–U8）</summary>
+          <div class="unit-list">
+            <a href="./chinese-study/index.html#u1"><span>01 國寫｜知性題摘要與論證</span><span class="u-pct">25.0%</span></a>
+            <a href="./chinese-study/index.html#u2"><span>02 國寫｜情意題意象與轉折</span><span class="u-pct">25.0%</span></a>
+            <a href="./chinese-study/index.html#u3"><span>03 混合｜跨文本統整與非選</span><span class="u-pct">11.8%</span></a>
+            <a href="./chinese-study/index.html#u4"><span>04 語文｜字音字形與詞語成語</span><span class="u-pct">6.0%</span></a>
+            <a href="./chinese-study/index.html#u5"><span>05 結構｜語法虛詞與篇章排序</span><span class="u-pct">3.0%</span></a>
+            <a href="./chinese-study/index.html#u6"><span>06 閱讀｜白話知性與圖表判讀</span><span class="u-pct">13.0%</span></a>
+            <a href="./chinese-study/index.html#u7"><span>07 鑑賞｜白話文學散文與新詩</span><span class="u-pct">3.8%</span></a>
+            <a href="./chinese-study/index.html#u8"><span>08 經典｜文言文與古典詩詞曲</span><span class="u-pct">12.5%</span></a>
+          </div>
+        </details>
+      </article>
+
+      <!-- 02 英文 -->
+      <article class="subj-card" data-subj="english" data-tracks="all stem humanities common">
+        <div class="subj-top">
+          <div>
+            <div class="subj-id">02 / ENGLISH ・ 100 分鐘</div>
+            <div class="subj-title-row">
+              <h3>學測英文科</h3>
+              <span class="subj-en">115 新制篇章 5 選 4</span>
+            </div>
+            <p class="subj-spec">滿分 100 分 ・ 115 級距 6.09733 ・ 頂標 &gt; 73.17 ・ 15 級 &gt; 85.36</p>
+          </div>
+          <div class="subj-folio">英</div>
+        </div>
+        <p class="subj-desc">選擇 62＋混合 10＋中翻英作文 28 分完整攻略；精準拆解詞彙詞性固定比例、文意選填詞性鎖、5 選 4 銜接與圖文雙段寫作模板。</p>
+        <div class="subj-stats">
+          <div class="sstat"><small>核心單元/實驗室</small><strong>8 / 8 座</strong></div>
+          <div class="sstat"><small>112–115 歷屆</small><strong>212 題</strong></div>
+          <div class="sstat"><small>三回模擬卷</small><strong>159 題</strong></div>
+          <div class="sstat"><small>單元隨堂測驗</small><strong>16 題</strong></div>
+        </div>
+        <div class="subj-prog">
+          <div class="subj-prog-meta">
+            <span>全書完成度：<strong id="prog-english">0 / 16</strong></span>
+            <span class="wb-flag">錯題：<span id="wb-english">0</span></span>
+          </div>
+          <div class="prog-track"><div class="prog-fill" id="bar-english"></div></div>
+        </div>
+        <div class="subj-actions">
+          <a class="btn primary" href="./english-study/index.html">進入英文全書 →</a>
+          <a class="btn" href="./english-study/index.html#cheat">30 秒急救箱</a>
+          <a class="btn accent" href="./english-study/index.html#mock1">模擬第一回</a>
+        </div>
+        <div class="quick-links">
+          <a href="./english-study/index.html#exam115">115 真題全解</a>
+          <a href="./english-study/index.html#exam114">114</a>
+          <a href="./english-study/index.html#exam113">113</a>
+          <a href="./english-study/index.html#exam112">112</a>
+          <a href="./english-study/index.html#wrongbook">錯題本</a>
+          <a class="pdf-tag" href="./english-study/pdf/學測英文_核心講義.pdf" target="_blank">講義 PDF</a>
+          <a class="pdf-tag" href="./english-study/pdf/學測英文_全真模擬卷與詳解.pdf" target="_blank">模擬卷 PDF</a>
+        </div>
+        <details class="unit-drawer">
+          <summary>八大核心單元直達索引（U1–U8）</summary>
+          <div class="unit-list">
+            <a href="./english-study/index.html#u1"><span>01 閱讀｜三篇長文與圖表推論</span><span class="u-pct">24.0%</span></a>
+            <a href="./english-study/index.html#u2"><span>02 作文｜圖文雙段引導寫作</span><span class="u-pct">20.0%</span></a>
+            <a href="./english-study/index.html#u3"><span>03 詞彙｜語境搭配與詞性辨析</span><span class="u-pct">10.0%</span></a>
+            <a href="./english-study/index.html#u4"><span>04 綜合｜克漏字片語與文法</span><span class="u-pct">10.0%</span></a>
+            <a href="./english-study/index.html#u5"><span>05 選填｜詞性鎖定 10 選 10</span><span class="u-pct">10.0%</span></a>
+            <a href="./english-study/index.html#u6"><span>06 篇章｜115 新制 5 選 4 銜接</span><span class="u-pct">8.0%</span></a>
+            <a href="./english-study/index.html#u7"><span>07 混合｜字形變化與多選公式</span><span class="u-pct">10.0%</span></a>
+            <a href="./english-study/index.html#u8"><span>08 翻譯｜四級詞彙與核心句構</span><span class="u-pct">8.0%</span></a>
+          </div>
+        </details>
+      </article>
+
+      <!-- 03 數學 A -->
+      <article class="subj-card" data-subj="matha" data-tracks="all stem">
+        <div class="subj-top">
+          <div>
+            <div class="subj-id">03 / MATH A ・ 100 分鐘</div>
+            <div class="subj-title-row">
+              <h3>學測數學 A</h3>
+              <span class="subj-en">單30 多30 填25 混15</span>
+            </div>
+            <p class="subj-spec">滿分 100 分 ・ 穩均目標 50–65 ・ 前標參考 65+ ・ 頂標參考 80+</p>
+          </div>
+          <div class="subj-folio">數A</div>
+        </div>
+        <p class="subj-desc">聚焦三次對稱中心、1:1 等比圓線實驗室、三角疊合、空間外積法向量與旋轉矩陣面積比；所有題目皆經程式數值驗算把關。</p>
+        <div class="subj-stats">
+          <div class="sstat"><small>核心單元/實驗室</small><strong>7 / 7 座</strong></div>
+          <div class="sstat"><small>112–115 歷屆</small><strong>80 題</strong></div>
+          <div class="sstat"><small>三回模擬卷</small><strong>60 題</strong></div>
+          <div class="sstat"><small>單元隨堂測驗</small><strong>28 題</strong></div>
+        </div>
+        <div class="subj-prog">
+          <div class="subj-prog-meta">
+            <span>全書完成度：<strong id="prog-matha">0 / 15</strong></span>
+            <span class="wb-flag">錯題：<span id="wb-matha">0</span></span>
+          </div>
+          <div class="prog-track"><div class="prog-fill" id="bar-matha"></div></div>
+        </div>
+        <div class="subj-actions">
+          <a class="btn primary" href="./math-a-study/index.html">進入數 A 全書 →</a>
+          <a class="btn" href="./math-a-study/index.html#cheat">30 秒急救箱</a>
+          <a class="btn accent" href="./math-a-study/index.html#mock1">模擬第一回</a>
+        </div>
+        <div class="quick-links">
+          <a href="./math-a-study/index.html#exam115">115 真題全解</a>
+          <a href="./math-a-study/index.html#exam114">114</a>
+          <a href="./math-a-study/index.html#exam113">113</a>
+          <a href="./math-a-study/index.html#exam112">112</a>
+          <a href="./math-a-study/index.html#wrongbook">錯題本</a>
+          <a class="pdf-tag" href="./math-a-study/pdf/學測數A_核心講義.pdf" target="_blank">講義 PDF</a>
+          <a class="pdf-tag" href="./math-a-study/pdf/學測數A_全真模擬卷與詳解.pdf" target="_blank">模擬卷 PDF</a>
+        </div>
+        <details class="unit-drawer">
+          <summary>七大核心單元直達索引（U1–U7）</summary>
+          <div class="unit-list">
+            <a href="./math-a-study/index.html#u1"><span>01 數與式、數列與多項式</span><span class="u-pct">13.8%</span></a>
+            <a href="./math-a-study/index.html#u2"><span>02 指數與對數</span><span class="u-pct">8.8%</span></a>
+            <a href="./math-a-study/index.html#u3"><span>03 直線、圓與平面向量</span><span class="u-pct">16.5%</span></a>
+            <a href="./math-a-study/index.html#u4"><span>04 三角函數與疊合</span><span class="u-pct">14.8%</span></a>
+            <a href="./math-a-study/index.html#u5"><span>05 空間向量與直線平面</span><span class="u-pct">16.2%</span></a>
+            <a href="./math-a-study/index.html#u6"><span>06 矩陣與線性變換</span><span class="u-pct">11.2%</span></a>
+            <a href="./math-a-study/index.html#u7"><span>07 排列組合、機率與統計</span><span class="u-pct">18.7%</span></a>
+          </div>
+        </details>
+      </article>
+
+      <!-- 04 數學 B -->
+      <article class="subj-card" data-subj="mathb" data-tracks="all humanities">
+        <div class="subj-top">
+          <div>
+            <div class="subj-id">04 / MATH B ・ 100 分鐘</div>
+            <div class="subj-title-row">
+              <h3>學測數學 B</h3>
+              <span class="subj-en">單35 多25 填25 混15</span>
+            </div>
+            <p class="subj-spec">滿分 100 分 ・ 均標參考 48+ ・ 前標參考 65+ ・ 頂標參考 82+</p>
+          </div>
+          <div class="subj-folio">數B</div>
+        </div>
+        <p class="subj-desc">鎖定數 B 專屬命題：地球經緯大圓、單點透視消失點、燈罩圓錐截痕、連續複利自然對數 ln、週期正弦模型與 2×2 列聯機率。</p>
+        <div class="subj-stats">
+          <div class="sstat"><small>核心單元/實驗室</small><strong>7 / 7 座</strong></div>
+          <div class="sstat"><small>112–115 歷屆</small><strong>80 題</strong></div>
+          <div class="sstat"><small>三回模擬卷</small><strong>60 題</strong></div>
+          <div class="sstat"><small>單元隨堂測驗</small><strong>28 題</strong></div>
+        </div>
+        <div class="subj-prog">
+          <div class="subj-prog-meta">
+            <span>全書完成度：<strong id="prog-mathb">0 / 15</strong></span>
+            <span class="wb-flag">錯題：<span id="wb-mathb">0</span></span>
+          </div>
+          <div class="prog-track"><div class="prog-fill" id="bar-mathb"></div></div>
+        </div>
+        <div class="subj-actions">
+          <a class="btn primary" href="./math-b-study/index.html">進入數 B 全書 →</a>
+          <a class="btn" href="./math-b-study/index.html#cheat">30 秒急救箱</a>
+          <a class="btn accent" href="./math-b-study/index.html#mock1">模擬第一回</a>
+        </div>
+        <div class="quick-links">
+          <a href="./math-b-study/index.html#exam115">115 真題全解</a>
+          <a href="./math-b-study/index.html#exam114">114</a>
+          <a href="./math-b-study/index.html#exam113">113</a>
+          <a href="./math-b-study/index.html#exam112">112</a>
+          <a href="./math-b-study/index.html#wrongbook">錯題本</a>
+          <a class="pdf-tag" href="./math-b-study/pdf/學測數B_核心講義.pdf" target="_blank">講義 PDF</a>
+          <a class="pdf-tag" href="./math-b-study/pdf/學測數B_全真模擬卷與詳解.pdf" target="_blank">模擬卷 PDF</a>
+        </div>
+        <details class="unit-drawer">
+          <summary>七大核心單元直達索引（U1–U7）</summary>
+          <div class="unit-list">
+            <a href="./math-b-study/index.html#u1"><span>01 實數、多項式與數列遞迴</span><span class="u-pct">22.5%</span></a>
+            <a href="./math-b-study/index.html#u2"><span>02 指數、自然對數與成長模型</span><span class="u-pct">8.3%</span></a>
+            <a href="./math-b-study/index.html#u3"><span>03 直線、圓與平面向量</span><span class="u-pct">18.8%</span></a>
+            <a href="./math-b-study/index.html#u4"><span>04 三角、弧度與週期模型</span><span class="u-pct">9.3%</span></a>
+            <a href="./math-b-study/index.html#u5"><span>05 空間概念、球面與透視法</span><span class="u-pct">11.3%</span></a>
+            <a href="./math-b-study/index.html#u6"><span>06 圓錐曲線與矩陣表格</span><span class="u-pct">8.8%</span></a>
+            <a href="./math-b-study/index.html#u7"><span>07 排組、列聯機率與統計</span><span class="u-pct">21.3%</span></a>
+          </div>
+        </details>
+      </article>
+
+      <!-- 05 自然 -->
+      <article class="subj-card" data-subj="science" data-tracks="all stem common">
+        <div class="subj-top">
+          <div>
+            <div class="subj-id">05 / NATURAL SCIENCE ・ 110 分鐘</div>
+            <div class="subj-title-row">
+              <h3>學測自然科</h3>
+              <span class="subj-en">物理・化學・生物・地科合科</span>
+            </div>
+            <p class="subj-spec">滿分 128 分 ・ 115 均標 63.2 ・ 前標 87.0 ・ 頂標 94.9 ・ 15 級 110.7</p>
+          </div>
+          <div class="subj-folio">自</div>
+        </div>
+        <p class="subj-desc">第壹部分 72 分＋第貳部分 6 大探究混合題組 56 分；四科均衡配比，涵蓋化學計量相圖、生理遺傳演化、電磁核能與大氣海洋潮汐。</p>
+        <div class="subj-stats">
+          <div class="sstat"><small>核心單元/實驗室</small><strong>8 / 8 座</strong></div>
+          <div class="sstat"><small>112–115 歷屆</small><strong>229 題</strong></div>
+          <div class="sstat"><small>三回模擬卷</small><strong>168 題</strong></div>
+          <div class="sstat"><small>單元隨堂測驗</small><strong>16 題</strong></div>
+        </div>
+        <div class="subj-prog">
+          <div class="subj-prog-meta">
+            <span>全書完成度：<strong id="prog-science">0 / 16</strong></span>
+            <span class="wb-flag">錯題：<span id="wb-science">0</span></span>
+          </div>
+          <div class="prog-track"><div class="prog-fill" id="bar-science"></div></div>
+        </div>
+        <div class="subj-actions">
+          <a class="btn primary" href="./natural-science-study/index.html">進入自然全書 →</a>
+          <a class="btn" href="./natural-science-study/index.html#cheat">30 秒急救箱</a>
+          <a class="btn accent" href="./natural-science-study/index.html#mock1">模擬第一回</a>
+        </div>
+        <div class="quick-links">
+          <a href="./natural-science-study/index.html#exam115">115 真題全解</a>
+          <a href="./natural-science-study/index.html#exam114">114</a>
+          <a href="./natural-science-study/index.html#exam113">113</a>
+          <a href="./natural-science-study/index.html#exam112">112</a>
+          <a href="./natural-science-study/index.html#wrongbook">錯題本</a>
+          <a class="pdf-tag" href="./natural-science-study/pdf/學測自然_核心講義.pdf" target="_blank">講義 PDF</a>
+          <a class="pdf-tag" href="./natural-science-study/pdf/學測自然_全真模擬卷與詳解.pdf" target="_blank">模擬卷 PDF</a>
+        </div>
+        <details class="unit-drawer">
+          <summary>四科八大單元直達索引（U1–U8）</summary>
+          <div class="unit-list">
+            <a href="./natural-science-study/index.html#u1"><span>01 物理｜力學、運動與熱能</span><span class="u-pct">7.8%</span></a>
+            <a href="./natural-science-study/index.html#u2"><span>02 物理｜電磁、波動與原子核</span><span class="u-pct">16.8%</span></a>
+            <a href="./natural-science-study/index.html#u3"><span>03 化學｜計量、物質與週期表</span><span class="u-pct">14.1%</span></a>
+            <a href="./natural-science-study/index.html#u4"><span>04 化學｜酸鹼、電化與有機</span><span class="u-pct">9.7%</span></a>
+            <a href="./natural-science-study/index.html#u5"><span>05 生物｜細胞、生理與生態</span><span class="u-pct">12.1%</span></a>
+            <a href="./natural-science-study/index.html#u6"><span>06 生物｜遺傳、分生與演化</span><span class="u-pct">14.4%</span></a>
+            <a href="./natural-science-study/index.html#u7"><span>07 地科｜天文尺度與地質板塊</span><span class="u-pct">10.6%</span></a>
+            <a href="./natural-science-study/index.html#u8"><span>08 地科｜大氣、海洋與永續</span><span class="u-pct">14.5%</span></a>
+          </div>
+        </details>
+      </article>
+
+      <!-- 06 社會 -->
+      <article class="subj-card" data-subj="social" data-tracks="all humanities common">
+        <div class="subj-top">
+          <div>
+            <div class="subj-id">06 / SOCIAL STUDIES ・ 110 分鐘</div>
+            <div class="subj-title-row">
+              <h3>學測社會科</h3>
+              <span class="subj-en">歷史・地理・公民合科</span>
+            </div>
+            <p class="subj-spec">滿分 144 分 ・ 115 級距 7.80133 ・ 頂標 &gt; 93.61 ・ 15 級 &gt; 109.22</p>
+          </div>
+          <div class="subj-folio">社</div>
+        </div>
+        <p class="subj-desc">將官方 13 單元重整為歷史、地理、公民九大跨科核心模組；主打史料證據判讀、1:1 等高線 GIS、供需貿易福利與混合左欄勾選防線。</p>
+        <div class="subj-stats">
+          <div class="sstat"><small>核心單元/實驗室</small><strong>9 / 9 座</strong></div>
+          <div class="sstat"><small>112–115 歷屆</small><strong>259 題</strong></div>
+          <div class="sstat"><small>三回模擬卷</small><strong>192 題</strong></div>
+          <div class="sstat"><small>單元隨堂測驗</small><strong>18 題</strong></div>
+        </div>
+        <div class="subj-prog">
+          <div class="subj-prog-meta">
+            <span>全書完成度：<strong id="prog-social">0 / 17</strong></span>
+            <span class="wb-flag">錯題：<span id="wb-social">0</span></span>
+          </div>
+          <div class="prog-track"><div class="prog-fill" id="bar-social"></div></div>
+        </div>
+        <div class="subj-actions">
+          <a class="btn primary" href="./social-study/index.html">進入社會全書 →</a>
+          <a class="btn" href="./social-study/index.html#cheat">30 秒急救箱</a>
+          <a class="btn accent" href="./social-study/index.html#mock1">模擬第一回</a>
+        </div>
+        <div class="quick-links">
+          <a href="./social-study/index.html#exam115">115 真題全解</a>
+          <a href="./social-study/index.html#exam114">114</a>
+          <a href="./social-study/index.html#exam113">113</a>
+          <a href="./social-study/index.html#exam112">112</a>
+          <a href="./social-study/index.html#wrongbook">錯題本</a>
+          <a class="pdf-tag" href="./social-study/pdf/學測社會_核心講義.pdf" target="_blank">講義 PDF</a>
+          <a class="pdf-tag" href="./social-study/pdf/學測社會_全真模擬卷與詳解.pdf" target="_blank">模擬卷 PDF</a>
+        </div>
+        <details class="unit-drawer">
+          <summary>跨科九大核心單元直達索引（U1–U9）</summary>
+          <div class="unit-list">
+            <a href="./social-study/index.html#u1"><span>01 歷史｜世界史與現代轉折</span><span class="u-pct">13.7%</span></a>
+            <a href="./social-study/index.html#u2"><span>02 歷史｜臺灣史與族群地權</span><span class="u-pct">13.0%</span></a>
+            <a href="./social-study/index.html#u3"><span>03 歷史｜中國與東亞海域</span><span class="u-pct">13.4%</span></a>
+            <a href="./social-study/index.html#u4"><span>04 地理｜GIS 技能與自然環境</span><span class="u-pct">12.0%</span></a>
+            <a href="./social-study/index.html#u5"><span>05 地理｜人口都市與產業區位</span><span class="u-pct">12.1%</span></a>
+            <a href="./social-study/index.html#u6"><span>06 地理｜區域發展與地緣政治</span><span class="u-pct">6.9%</span></a>
+            <a href="./social-study/index.html#u7"><span>07 公民｜經濟供需與貿易福利</span><span class="u-pct">10.4%</span></a>
+            <a href="./social-study/index.html#u8"><span>08 公民｜政治體制與民主人權</span><span class="u-pct">8.9%</span></a>
+            <a href="./social-study/index.html#u9"><span>09 公民｜法律原則與媒體文化</span><span class="u-pct">9.6%</span></a>
+          </div>
+        </details>
+      </article>
+    </div>
+  </section>
+
+  <!-- Section 02: Exam Matrix & Interactive Coverage Visualization -->
+  <section id="sec-matrix">
+    <h2>02 / 六科考情規格與先攻策略對照表</h2>
+    <p class="sec-sub">依 112–115 年大考中心試卷與非選擇題評分原則統計，各科皆應優先攻佔佔總分 50% 以上的高固定度單元，再用多選止血法與非選採分線守住穩均衝頂門檻。</p>
+
+    <div class="ed-block">
+      <div class="lab-head">
+        <div>
+          <div class="block-label">EDITORIAL VISUAL LEDGER ・ 題庫量體與進度圖表</div>
+          <h3 style="margin:0;">六科收錄規模與實時複習進度視覺對照</h3>
+        </div>
+        <div class="lab-tabs" role="group" aria-label="圖表檢視模式">
+          <button type="button" class="tbtn on" data-chart-mode="questions">歷屆 vs 模擬題數</button>
+          <button type="button" class="tbtn" data-chart-mode="progress">各科閱讀進度 (%)</button>
+        </div>
+      </div>
+      <canvas id="portalChart" class="portal-plot" aria-label="學測六科題庫數量與學習進度橫條圖"></canvas>
+      <div class="lab-legend" id="chartLegend">
+        <span class="leg-item"><span class="leg-swatch ink"></span>112–115 歷屆真題題數（合計 1,013 題）</span>
+        <span class="leg-item"><span class="leg-swatch accent"></span>三回全真模擬題數（合計 753 題）</span>
+      </div>
+    </div>
+
+    <div class="tblwrap">
+      <table class="tbl" id="matrixTable">
+        <thead>
+          <tr>
+            <th>考科</th>
+            <th>考試時間／滿分</th>
+            <th>試卷配分結構</th>
+            <th>先攻 50% 核心重點（四年實測）</th>
+            <th>目標／115 參考線</th>
+            <th>入口</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-tracks="all stem humanities common">
+            <td><strong>國文</strong></td>
+            <td class="num">90+90m / 100</td>
+            <td>國綜 100×0.5 ＋ 國寫 50<span class="cell-sub">單選＋多選＋混合題 22–24 分</span></td>
+            <td>國寫知性與情意（50%）、跨文本混合（11.8%）、白話知性與文言（22.0%）</td>
+            <td>頂標 &gt; 61.27<span class="cell-sub">15 級 &gt; 71.48</span></td>
+            <td><a class="cell-link" href="./chinese-study/index.html#cheat">急救箱</a></td>
+          </tr>
+          <tr data-tracks="all stem humanities common">
+            <td><strong>英文</strong></td>
+            <td class="num">100m / 100</td>
+            <td>選擇 62 ＋ 混合 10 ＋ 非選 28<span class="cell-sub">含 115 新制篇章結構 5 選 4</span></td>
+            <td>閱讀測驗（24%）、作文（20%）、詞彙／克漏字／選填（各 10%）</td>
+            <td>頂標 &gt; 73.17<span class="cell-sub">15 級 &gt; 85.36</span></td>
+            <td><a class="cell-link" href="./english-study/index.html#cheat">急救箱</a></td>
+          </tr>
+          <tr data-tracks="all stem">
+            <td><strong>數學 A</strong></td>
+            <td class="num">100m / 100</td>
+            <td>單30 ＋ 多30 ＋ 填25 ＋ 混15<span class="cell-sub">共 20 題／回・多選 5→3→1→0</span></td>
+            <td>空間向量（16.2%）、三角（14.8%）、直線與圓（11.5%）、矩陣（11.2%）</td>
+            <td class="nowrap">穩均 50–65<span class="cell-sub">頂標參考 80+</span></td>
+            <td><a class="cell-link" href="./math-a-study/index.html#cheat">急救箱</a></td>
+          </tr>
+          <tr data-tracks="all humanities">
+            <td><strong>數學 B</strong></td>
+            <td class="num">100m / 100</td>
+            <td>單35 ＋ 多25 ＋ 填25 ＋ 混15<span class="cell-sub">共 20 題／回・重情境建模</span></td>
+            <td>多項式數列（22.5%）、排組機統（21.3%）、直線與圓（18.8%）、空間透視（11.3%）</td>
+            <td class="nowrap">均標參考 48+<span class="cell-sub">頂標參考 82+</span></td>
+            <td><a class="cell-link" href="./math-b-study/index.html#cheat">急救箱</a></td>
+          </tr>
+          <tr data-tracks="all stem common">
+            <td><strong>自然</strong></td>
+            <td class="num">110m / 128</td>
+            <td>第壹選擇 72 ＋ 第貳混合 56<span class="cell-sub">物・化・生・地科各約四分之一</span></td>
+            <td>反應計量、生理生態、遺傳演化、原子核與力學、天文與大氣海洋永續</td>
+            <td>頂標 94.9<span class="cell-sub">15 級 110.7</span></td>
+            <td><a class="cell-link" href="./natural-science-study/index.html#cheat">急救箱</a></td>
+          </tr>
+          <tr data-tracks="all humanities common">
+            <td><strong>社會</strong></td>
+            <td class="num">110m / 144</td>
+            <td>單選 2 分 ＋ 混合非選 32–36 分<span class="cell-sub">無多選倒扣・左欄勾選前提</span></td>
+            <td>世界史（13.7%）、臺灣史（13.0%）、經濟（10.4%）、政治（8.9%）、中國史（7.1%）</td>
+            <td>頂標 &gt; 93.61<span class="cell-sub">15 級 &gt; 109.22</span></td>
+            <td><a class="cell-link" href="./social-study/index.html#cheat">急救箱</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Section 03: 18-Round Mock Exam Dispatch -->
+  <section id="sec-mocks">
+    <h2>03 / 全真模擬考調度台（6 科 × 3 回 ＝ 18 回實戰計時）</h2>
+    <p class="sec-sub">每回模擬卷皆內建倒數計時器、官方多選扣分公式 <code>max(0, maxPts × (n−2k)/n)</code>、非選自評採分盒，並自動將未滿分題目收錄至各科個人錯題本。</p>
+
+    <div class="tblwrap">
+      <table class="tbl" id="mockTable">
+        <thead>
+          <tr>
+            <th>科目</th>
+            <th>規格／時間</th>
+            <th>第一回・基礎穩均定心</th>
+            <th>第二回・核心跨單元聯動</th>
+            <th>第三回・高階素養衝頂</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-tracks="all stem humanities common">
+            <td><strong>國文</strong></td>
+            <td class="num">38 題 / 90+90m</td>
+            <td><a class="cell-link" href="./chinese-study/index.html#mock1">開啟 M1 基礎穩均卷 →</a><span class="cell-sub">國綜 36 題 ＋ 國寫 2 大題</span></td>
+            <td><a class="cell-link" href="./chinese-study/index.html#mock2">開啟 M2 跨文本核心卷 →</a><span class="cell-sub">古今對讀與混合採分實戰</span></td>
+            <td><a class="cell-link" href="./chinese-study/index.html#mock3">開啟 M3 思辨衝頂卷 →</a><span class="cell-sub">高鑑別文言與雙題寫作演練</span></td>
+          </tr>
+          <tr data-tracks="all stem humanities common">
+            <td><strong>英文</strong></td>
+            <td class="num">53 題 / 100m</td>
+            <td><a class="cell-link" href="./english-study/index.html#mock1">開啟 M1 基礎穩均卷 →</a><span class="cell-sub">高頻 3–4 級詞彙・圖表對比寫作</span></td>
+            <td><a class="cell-link" href="./english-study/index.html#mock2">開啟 M2 跨領域核心卷 →</a><span class="cell-sub">115 新制 5 選 4・論壇多選混合</span></td>
+            <td><a class="cell-link" href="./english-study/index.html#mock3">開啟 M3 高階衝頂卷 →</a><span class="cell-sub">高階科普文化長文・精準詞形改寫</span></td>
+          </tr>
+          <tr data-tracks="all stem">
+            <td><strong>數學 A</strong></td>
+            <td class="num">20 題 / 100m</td>
+            <td><a class="cell-link" href="./math-a-study/index.html#mock1">開啟 M1 基礎穩均卷 →</a><span class="cell-sub">期望值・對數・圓切線・標準化</span></td>
+            <td><a class="cell-link" href="./math-a-study/index.html#mock2">開啟 M2 跨單元聯動卷 →</a><span class="cell-sub">遞迴湊等比・矩陣・三角形平面</span></td>
+            <td><a class="cell-link" href="./math-a-study/index.html#mock3">開啟 M3 衝前素養實戰 →</a><span class="cell-sub">分貝模型・轉移矩陣・空間極值</span></td>
+          </tr>
+          <tr data-tracks="all humanities">
+            <td><strong>數學 B</strong></td>
+            <td class="num">20 題 / 100m</td>
+            <td><a class="cell-link" href="./math-b-study/index.html#mock1">開啟 M1 基礎穩均卷 →</a><span class="cell-sub">連續複利 ln・經緯弧長・圓錐截痕</span></td>
+            <td><a class="cell-link" href="./math-b-study/index.html#mock2">開啟 M2 跨單元聯動卷 →</a><span class="cell-sub">軌道週期・內角・單點透視路燈</span></td>
+            <td><a class="cell-link" href="./math-b-study/index.html#mock3">開啟 M3 素養衝前卷 →</a><span class="cell-sub">稀釋遞迴・轉移・摺紙與潮汐 sin</span></td>
+          </tr>
+          <tr data-tracks="all stem common">
+            <td><strong>自然</strong></td>
+            <td class="num">56 題 / 110m</td>
+            <td><a class="cell-link" href="./natural-science-study/index.html#mock1">開啟 M1 基礎穩均卷 →</a><span class="cell-sub">四科各 32 分・鎖定均前標防線</span></td>
+            <td><a class="cell-link" href="./natural-science-study/index.html#mock2">開啟 M2 四科聯動卷 →</a><span class="cell-sub">氣塊抬升・核分裂功率・互補遺傳</span></td>
+            <td><a class="cell-link" href="./natural-science-study/index.html#mock3">開啟 M3 探究衝前卷 →</a><span class="cell-sub">EUV 光子・光觸媒・表觀遺傳實驗</span></td>
+          </tr>
+          <tr data-tracks="all humanities common">
+            <td><strong>社會</strong></td>
+            <td class="num">64 題 / 110m</td>
+            <td><a class="cell-link" href="./social-study/index.html#mock1">開啟 M1 基礎穩均卷 →</a><span class="cell-sub">史地公各 48 分・10 題非選佔 34 分</span></td>
+            <td><a class="cell-link" href="./social-study/index.html#mock2">開啟 M2 跨科核心卷 →</a><span class="cell-sub">史料×地圖×福利圖表三合一題組</span></td>
+            <td><a class="cell-link" href="./social-study/index.html#mock3">開啟 M3 探究衝頂卷 →</a><span class="cell-sub">等高線實作・貿易圖形・資料矛盾</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Section 04: Dual Printable A4 PDF Library -->
+  <section id="sec-pdfs">
+    <h2>04 / A4 雙冊列印 PDF 書架（全套共 12 份）</h2>
+    <p class="sec-sub">每科皆備有雙冊排版完成之 A4 印刷版 PDF：《核心講義》供系統化複習與考前速讀；《全真模擬卷與詳解》已設定試題與逐題詳解強制換頁，適合雙面列印計時練習。</p>
+
+    <div class="tblwrap">
+      <table class="tbl" id="pdfTable">
+        <thead>
+          <tr>
+            <th>科目</th>
+            <th>冊別一：核心複習講義</th>
+            <th class="num">大小</th>
+            <th>冊別二：三回全真模擬卷與詳解</th>
+            <th class="num">大小</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-tracks="all stem humanities common">
+            <td><strong>國文</strong></td>
+            <td><a class="cell-link" href="./chinese-study/pdf/學測國文_核心講義.pdf" target="_blank">學測國文_核心講義.pdf →</a></td>
+            <td class="num">3.81 MB</td>
+            <td><a class="cell-link" href="./chinese-study/pdf/學測國文_全真模擬卷與詳解.pdf" target="_blank">學測國文_全真模擬卷與詳解.pdf →</a></td>
+            <td class="num">5.85 MB</td>
+          </tr>
+          <tr data-tracks="all stem humanities common">
+            <td><strong>英文</strong></td>
+            <td><a class="cell-link" href="./english-study/pdf/學測英文_核心講義.pdf" target="_blank">學測英文_核心講義.pdf →</a></td>
+            <td class="num">3.41 MB</td>
+            <td><a class="cell-link" href="./english-study/pdf/學測英文_全真模擬卷與詳解.pdf" target="_blank">學測英文_全真模擬卷與詳解.pdf →</a></td>
+            <td class="num">3.66 MB</td>
+          </tr>
+          <tr data-tracks="all stem">
+            <td><strong>數學 A</strong></td>
+            <td><a class="cell-link" href="./math-a-study/pdf/學測數A_核心講義.pdf" target="_blank">學測數A_核心講義.pdf →</a></td>
+            <td class="num">2.35 MB</td>
+            <td><a class="cell-link" href="./math-a-study/pdf/學測數A_全真模擬卷與詳解.pdf" target="_blank">學測數A_全真模擬卷與詳解.pdf →</a></td>
+            <td class="num">1.67 MB</td>
+          </tr>
+          <tr data-tracks="all humanities">
+            <td><strong>數學 B</strong></td>
+            <td><a class="cell-link" href="./math-b-study/pdf/學測數B_核心講義.pdf" target="_blank">學測數B_核心講義.pdf →</a></td>
+            <td class="num">2.42 MB</td>
+            <td><a class="cell-link" href="./math-b-study/pdf/學測數B_全真模擬卷與詳解.pdf" target="_blank">學測數B_全真模擬卷與詳解.pdf →</a></td>
+            <td class="num">1.61 MB</td>
+          </tr>
+          <tr data-tracks="all stem common">
+            <td><strong>自然</strong></td>
+            <td><a class="cell-link" href="./natural-science-study/pdf/學測自然_核心講義.pdf" target="_blank">學測自然_核心講義.pdf →</a></td>
+            <td class="num">3.64 MB</td>
+            <td><a class="cell-link" href="./natural-science-study/pdf/學測自然_全真模擬卷與詳解.pdf" target="_blank">學測自然_全真模擬卷與詳解.pdf →</a></td>
+            <td class="num">4.76 MB</td>
+          </tr>
+          <tr data-tracks="all humanities common">
+            <td><strong>社會</strong></td>
+            <td><a class="cell-link" href="./social-study/pdf/學測社會_核心講義.pdf" target="_blank">學測社會_核心講義.pdf →</a></td>
+            <td class="num">4.49 MB</td>
+            <td><a class="cell-link" href="./social-study/pdf/學測社會_全真模擬卷與詳解.pdf" target="_blank">學測社會_全真模擬卷與詳解.pdf →</a></td>
+            <td class="num">9.07 MB</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Section 05: Live Progress & Cross-Subject Wrongbook -->
+  <section id="sec-progress">
+    <h2>05 / 跨科學習紀錄與錯題總覽</h2>
+    <p class="sec-sub">自動彙整六科瀏覽器本地儲存進度、已作答隨堂測驗、歷屆熟練度標記與個人錯題本（於同源網域或本機伺服器下可即時跨科同步；若直接以本機檔案雙擊開啟，部分瀏覽器會依資料夾隔離各科紀錄）。</p>
+
+    <div class="asym-split">
+      <div class="ed-block emphasis" style="margin-top:0">
+        <div class="block-label">CROSS-SUBJECT SUMMARY ・ 跨科進度總帳</div>
+        <h3 style="margin-bottom:10px;">各科紀錄摘要</h3>
+        <div class="tblwrap" style="margin:6px 0 12px">
+          <table class="tbl">
+            <thead>
+              <tr>
+                <th>科目</th>
+                <th class="num">頁面進度</th>
+                <th class="num">隨堂已作</th>
+                <th class="num">錯題數</th>
+              </tr>
+            </thead>
+            <tbody id="summaryRows">
+              <tr><td>國文</td><td class="num">0 / 16</td><td class="num">0</td><td class="num">0</td></tr>
+              <tr><td>英文</td><td class="num">0 / 16</td><td class="num">0</td><td class="num">0</td></tr>
+              <tr><td>數學 A</td><td class="num">0 / 15</td><td class="num">0</td><td class="num">0</td></tr>
+              <tr><td>數學 B</td><td class="num">0 / 15</td><td class="num">0</td><td class="num">0</td></tr>
+              <tr><td>自然</td><td class="num">0 / 16</td><td class="num">0</td><td class="num">0</td></tr>
+              <tr><td>社會</td><td class="num">0 / 17</td><td class="num">0</td><td class="num">0</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <button type="button" class="btn sm" id="refreshStatsBtn">重新讀取六科進度</button>
+      </div>
+
+      <div>
+        <div class="lab-head" style="margin-bottom:8px;">
+          <div>
+            <div class="block-label">UNIFIED WRONGBOOK ・ 最近待複習錯題</div>
+            <h3 style="margin:0;">跨科錯題彙整清單</h3>
+          </div>
+          <span id="wbSummaryLabel" style="font-size:13px;color:var(--ink2);font-variant-numeric:tabular-nums;">共 0 題</span>
+        </div>
+        <div class="wb-list" id="unifiedWbList">
+          <div class="ed-block">
+            <p style="margin:0;color:var(--ink2);font-size:14px;">目前尚無跨科錯題紀錄。進入任一考科完成隨堂測驗、標記「小失誤／需重練」或批改模擬考後，未滿分題目將自動彙整至此。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="portal-foot">
+    <div>
+      <strong>學測六科編輯式複習全書總站</strong> ・ 資料基準：大考中心 112–115 學年度試題、選擇題答案與非選擇題參考答案暨評分原則
+    </div>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;">
+      <a href="./學測四年命題分析.html">四年命題分析</a>
+      <a href="./學測六科考試範圍.html">考試範圍整理</a>
+      <a href="./學測官方連結清單.html">官方連結清單</a>
+    </div>
+  </footer>
+</main>
+
+<script>
+(() => {
+  'use strict';
+
+  const PORTAL_KEY = 'gsat_portal_v1';
+  const SUBJECTS = [
+    {
+      id: 'chinese',
+      name: '國文',
+      short: '國',
+      href: './chinese-study/index.html',
+      keys: ['gsat_chinese_v1'],
+      totalViews: 16,
+      pastQ: 153,
+      mockQ: 114
+    },
+    {
+      id: 'english',
+      name: '英文',
+      short: '英',
+      href: './english-study/index.html',
+      keys: ['gsat_english_v1'],
+      totalViews: 16,
+      pastQ: 212,
+      mockQ: 159
+    },
+    {
+      id: 'matha',
+      name: '數學 A',
+      short: '數A',
+      href: './math-a-study/index.html',
+      keys: ['gsat_matha_v2', 'gsat_matha_v1'],
+      totalViews: 15,
+      pastQ: 80,
+      mockQ: 60
+    },
+    {
+      id: 'mathb',
+      name: '數學 B',
+      short: '數B',
+      href: './math-b-study/index.html',
+      keys: ['gsat_mathb_v1'],
+      totalViews: 15,
+      pastQ: 80,
+      mockQ: 60
+    },
+    {
+      id: 'science',
+      name: '自然',
+      short: '自',
+      href: './natural-science-study/index.html',
+      keys: ['gsat_science_v1'],
+      totalViews: 16,
+      pastQ: 229,
+      mockQ: 168
+    },
+    {
+      id: 'social',
+      name: '社會',
+      short: '社',
+      href: './social-study/index.html',
+      keys: ['gsat_social_v1'],
+      totalViews: 17,
+      pastQ: 259,
+      mockQ: 192
+    }
+  ];
+
+  function loadPortalState() {
+    try {
+      const raw = localStorage.getItem(PORTAL_KEY);
+      if (raw) return JSON.parse(raw);
+    } catch (_) {}
+    return { theme: 'light', track: 'all', examDate: '' };
+  }
+
+  let portalState = loadPortalState();
+  function savePortalState() {
+    try {
+      localStorage.setItem(PORTAL_KEY, JSON.stringify(portalState));
+    } catch (_) {}
+  }
+
+  function loadSubjectState(subj) {
+    for (const key of subj.keys) {
+      try {
+        const raw = localStorage.getItem(key);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') return parsed;
+        }
+      } catch (_) {}
+    }
+    return null;
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, (c) => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    })[c]);
+  }
+
+  // =========================================================================
+  // Theme Management
+  // =========================================================================
+  function applyTheme(theme) {
+    portalState.theme = theme === 'dark' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', portalState.theme);
+    const btn = document.getElementById('themeBtn');
+    if (btn) {
+      btn.textContent = portalState.theme === 'dark' ? '淺色紙面' : '深色紙面';
+    }
+    savePortalState();
+    requestAnimationFrame(drawPortalChart);
+  }
+
+  // =========================================================================
+  // Track Filter (all / stem / humanities / common)
+  // =========================================================================
+  function applyTrack(track) {
+    portalState.track = track || 'all';
+    savePortalState();
+
+    document.querySelectorAll('[data-track]').forEach((btn) => {
+      btn.classList.toggle('on', btn.getAttribute('data-track') === portalState.track);
+    });
+
+    document.querySelectorAll('#subjGrid .subj-card').forEach((card) => {
+      const list = (card.getAttribute('data-tracks') || '').split(/\s+/);
+      const match = portalState.track === 'all' || list.includes(portalState.track);
+      card.classList.toggle('is-hidden', !match);
+    });
+
+    document.querySelectorAll('#matrixTable tbody tr, #mockTable tbody tr, #pdfTable tbody tr').forEach((tr) => {
+      const list = (tr.getAttribute('data-tracks') || '').split(/\s+/);
+      const match = portalState.track === 'all' || list.includes(portalState.track);
+      tr.classList.toggle('is-muted', !match);
+    });
+  }
+
+  // =========================================================================
+  // Optional Target Exam Date Countdown (user-supplied, no guessed date)
+  // =========================================================================
+  function updateExamCountdown() {
+    const input = document.getElementById('examDateInput');
+    const out = document.getElementById('examDaysText');
+    if (!input || !out) return;
+
+    const val = input.value;
+    portalState.examDate = val;
+    savePortalState();
+
+    if (!val) {
+      out.textContent = '未設定日期';
+      return;
+    }
+
+    const parts = val.split('-').map(Number);
+    if (parts.length !== 3 || parts.some(Number.isNaN)) {
+      out.textContent = '日期格式無效';
+      return;
+    }
+
+    const target = new Date(parts[0], parts[1] - 1, parts[2]);
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    const diffDays = Math.round((target.getTime() - today.getTime()) / 86400000);
+
+    if (diffDays > 0) {
+      out.textContent = `倒數 ${diffDays} 天`;
+    } else if (diffDays === 0) {
+      out.textContent = '今日應考';
+    } else {
+      out.textContent = `已過 ${Math.abs(diffDays)} 天`;
+    }
+  }
+
+  // =========================================================================
+  // Cross-Subject Progress & Wrongbook Aggregation
+  // =========================================================================
+  let cachedSubjectMetrics = [];
+
+  function collectSubjectMetrics() {
+    let totalDone = 0;
+    let totalViews = 0;
+    let totalWb = 0;
+    const allWrongItems = [];
+
+    cachedSubjectMetrics = SUBJECTS.map((subj) => {
+      const st = loadSubjectState(subj);
+      const doneCount = st && st.done ? Object.values(st.done).filter(Boolean).length : 0;
+      const clampedDone = Math.min(doneCount, subj.totalViews);
+      const quizCount = st && st.quizzes ? Object.keys(st.quizzes).length : 0;
+      const wbEntries = st && st.wrongbook ? Object.values(st.wrongbook) : [];
+      const wbCount = wbEntries.length;
+
+      totalDone += clampedDone;
+      totalViews += subj.totalViews;
+      totalWb += wbCount;
+
+      wbEntries.forEach((item) => {
+        if (item && item.title) {
+          allWrongItems.push({
+            subjId: subj.id,
+            subjName: subj.name,
+            subjHref: subj.href,
+            title: item.title,
+            unit: item.unit || '綜合',
+            source: item.source || '錯題',
+            ts: Number(item.ts) || 0
+          });
+        }
+      });
+
+      const progEl = document.getElementById(`prog-${subj.id}`);
+      if (progEl) progEl.textContent = `${clampedDone} / ${subj.totalViews}`;
+      const wbEl = document.getElementById(`wb-${subj.id}`);
+      if (wbEl) wbEl.textContent = String(wbCount);
+      const barEl = document.getElementById(`bar-${subj.id}`);
+      if (barEl) {
+        const pct = Math.round((clampedDone / subj.totalViews) * 100);
+        barEl.style.width = `${pct}%`;
+      }
+
+      return {
+        id: subj.id,
+        name: subj.name,
+        short: subj.short,
+        href: subj.href,
+        done: clampedDone,
+        totalViews: subj.totalViews,
+        pct: Math.round((clampedDone / subj.totalViews) * 100),
+        quizzes: quizCount,
+        wbCount,
+        pastQ: subj.pastQ,
+        mockQ: subj.mockQ
+      };
+    });
+
+    const heroProg = document.getElementById('heroProgVal');
+    if (heroProg) heroProg.textContent = `${totalDone} / ${totalViews}`;
+    const heroWb = document.getElementById('heroWbVal');
+    if (heroWb) heroWb.textContent = String(totalWb);
+
+    const summaryBody = document.getElementById('summaryRows');
+    if (summaryBody) {
+      summaryBody.innerHTML = cachedSubjectMetrics.map((m) => `
+        <tr>
+          <td><a class="cell-link" href="${m.href}">${escapeHtml(m.name)}</a></td>
+          <td class="num">${m.done} / ${m.totalViews} (${m.pct}%)</td>
+          <td class="num">${m.quizzes}</td>
+          <td class="num" style="color:${m.wbCount > 0 ? 'var(--accent)' : 'inherit'};font-weight:${m.wbCount > 0 ? '700' : '400'}">${m.wbCount}</td>
+        </tr>
+      `).join('');
+    }
+
+    const wbLabel = document.getElementById('wbSummaryLabel');
+    if (wbLabel) wbLabel.textContent = `共 ${allWrongItems.length} 題`;
+
+    const wbList = document.getElementById('unifiedWbList');
+    if (wbList) {
+      if (!allWrongItems.length) {
+        wbList.innerHTML = `
+          <div class="ed-block">
+            <p style="margin:0;color:var(--ink2);font-size:14px;">目前尚無跨科錯題紀錄。進入任一考科完成隨堂測驗、標記「小失誤／需重練」或批改模擬考後，未滿分題目將自動彙整至此。</p>
+          </div>
+        `;
+      } else {
+        allWrongItems.sort((a, b) => b.ts - a.ts);
+        wbList.innerHTML = allWrongItems.slice(0, 18).map((it) => `
+          <div class="wb-row">
+            <div class="wb-subj">${escapeHtml(it.subjName)}</div>
+            <div class="wb-title">
+              <strong>${escapeHtml(it.title)}</strong>
+              <span class="wb-meta">${escapeHtml(it.unit)} ・ ${escapeHtml(it.source)}</span>
+            </div>
+            <div><a class="btn sm" href="${it.subjHref}#wrongbook">前往錯題本 →</a></div>
+          </div>
+        `).join('');
+      }
+    }
+
+    requestAnimationFrame(drawPortalChart);
+  }
+
+  // =========================================================================
+  // Editorial Canvas Chart (reads CSS tokens, DPI crisp)
+  // =========================================================================
+  let chartMode = 'questions';
+
+  function drawPortalChart() {
+    const canvas = document.getElementById('portalChart');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    const rect = canvas.getBoundingClientRect();
+    const w = Math.max(320, Math.round(rect.width));
+    const h = 290;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+    canvas.width = w * dpr;
+    canvas.height = h * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    const cs = getComputedStyle(document.documentElement);
+    const bg = cs.getPropertyValue('--bg').trim() || '#f7f5f0';
+    const surface = cs.getPropertyValue('--surface').trim() || '#eeebe4';
+    const ink = cs.getPropertyValue('--ink').trim() || '#141413';
+    const ink2 = cs.getPropertyValue('--ink2').trim() || '#5c5850';
+    const rule = cs.getPropertyValue('--rule').trim() || '#d5d0c5';
+    const accent = cs.getPropertyValue('--accent').trim() || '#b5382a';
+
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, w, h);
+
+    const data = cachedSubjectMetrics.length ? cachedSubjectMetrics : SUBJECTS.map((s) => ({
+      name: s.name, pastQ: s.pastQ, mockQ: s.mockQ, done: 0, totalViews: s.totalViews, pct: 0
+    }));
+
+    const padLeft = w < 520 ? 58 : 76;
+    const padRight = w < 520 ? 84 : 114;
+    const padTop = 24;
+    const padBottom = 28;
+    const plotW = Math.max(120, w - padLeft - padRight);
+    const plotH = h - padTop - padBottom;
+    const rowH = plotH / data.length;
+
+    ctx.font = '600 12.5px "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif';
+
+    if (chartMode === 'questions') {
+      const maxTotal = 500;
+      const ticks = [0, 100, 200, 300, 400, 500];
+
+      // Vertical grid lines
+      ticks.forEach((t) => {
+        const x = padLeft + (t / maxTotal) * plotW;
+        ctx.strokeStyle = rule;
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(x, padTop - 6);
+        ctx.lineTo(x, padTop + plotH);
+        ctx.stroke();
+
+        ctx.fillStyle = ink2;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'top';
+        ctx.fillText(String(t), x, padTop + plotH + 6);
+      });
+
+      data.forEach((d, idx) => {
+        const cy = padTop + idx * rowH + rowH / 2;
+        const barH = Math.min(20, rowH * 0.56);
+        const y0 = cy - barH / 2;
+
+        // Subject label
+        ctx.fillStyle = ink;
+        ctx.textAlign = 'right';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(d.name, padLeft - 12, cy);
+
+        // Stacked bars: pastQ (ink) + mockQ (accent)
+        const wPast = (d.pastQ / maxTotal) * plotW;
+        const wMock = (d.mockQ / maxTotal) * plotW;
+
+        ctx.fillStyle = ink;
+        ctx.fillRect(padLeft, y0, wPast, barH);
+
+        ctx.fillStyle = accent;
+        ctx.fillRect(padLeft + wPast, y0, wMock, barH);
+
+        // Total numeric annotation
+        ctx.fillStyle = ink2;
+        ctx.textAlign = 'left';
+        ctx.fillText(`${d.pastQ + d.mockQ} (${d.pastQ}+${d.mockQ})`, padLeft + wPast + wMock + 8, cy);
+      });
+    } else {
+      const ticks = [0, 25, 50, 75, 100];
+      ticks.forEach((t) => {
+        const x = padLeft + (t / 100) * plotW;
+        ctx.strokeStyle = rule;
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(x, padTop - 6);
+        ctx.lineTo(x, padTop + plotH);
+        ctx.stroke();
+
+        ctx.fillStyle = ink2;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'top';
+        ctx.fillText(`${t}%`, x, padTop + plotH + 6);
+      });
+
+      data.forEach((d, idx) => {
+        const cy = padTop + idx * rowH + rowH / 2;
+        const barH = Math.min(20, rowH * 0.56);
+        const y0 = cy - barH / 2;
+
+        ctx.fillStyle = ink;
+        ctx.textAlign = 'right';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(d.name, padLeft - 12, cy);
+
+        // Track background
+        ctx.fillStyle = surface;
+        ctx.fillRect(padLeft, y0, plotW, barH);
+        ctx.strokeStyle = rule;
+        ctx.lineWidth = 1;
+        ctx.strokeRect(padLeft, y0, plotW, barH);
+
+        // Filled progress
+        const fillW = (d.pct / 100) * plotW;
+        if (fillW > 0) {
+          ctx.fillStyle = accent;
+          ctx.fillRect(padLeft, y0, fillW, barH);
+        }
+
+        ctx.fillStyle = ink2;
+        ctx.textAlign = 'left';
+        ctx.fillText(`${d.done}/${d.totalViews}`, padLeft + plotW + 8, cy);
+      });
+    }
+  }
+
+  function setChartMode(mode) {
+    chartMode = mode === 'progress' ? 'progress' : 'questions';
+    document.querySelectorAll('[data-chart-mode]').forEach((btn) => {
+      btn.classList.toggle('on', btn.getAttribute('data-chart-mode') === chartMode);
+    });
+    const legend = document.getElementById('chartLegend');
+    if (legend) {
+      if (chartMode === 'questions') {
+        legend.innerHTML = `
+          <span class="leg-item"><span class="leg-swatch ink"></span>112–115 歷屆真題題數（合計 1,013 題）</span>
+          <span class="leg-item"><span class="leg-swatch accent"></span>三回全真模擬題數（合計 753 題）</span>
+        `;
+      } else {
+        legend.innerHTML = `
+          <span class="leg-item"><span class="leg-swatch accent"></span>已完成追蹤頁面比例</span>
+          <span class="leg-item"><span class="leg-swatch paper"></span>待閱讀總頁面基準（合計 95 頁）</span>
+        `;
+      }
+    }
+    requestAnimationFrame(drawPortalChart);
+  }
+
+  // =========================================================================
+  // Boot
+  // =========================================================================
+  document.addEventListener('DOMContentLoaded', () => {
+    applyTheme(portalState.theme || 'light');
+    applyTrack(portalState.track || 'all');
+
+    const dateInput = document.getElementById('examDateInput');
+    if (dateInput) {
+      if (portalState.examDate) dateInput.value = portalState.examDate;
+      updateExamCountdown();
+      dateInput.addEventListener('change', updateExamCountdown);
+    }
+
+    document.getElementById('themeBtn')?.addEventListener('click', () => {
+      applyTheme(portalState.theme === 'dark' ? 'light' : 'dark');
+    });
+
+    document.querySelectorAll('[data-track]').forEach((btn) => {
+      btn.addEventListener('click', () => applyTrack(btn.getAttribute('data-track')));
+    });
+
+    document.querySelectorAll('[data-chart-mode]').forEach((btn) => {
+      btn.addEventListener('click', () => setChartMode(btn.getAttribute('data-chart-mode')));
+    });
+
+    document.getElementById('refreshStatsBtn')?.addEventListener('click', collectSubjectMetrics);
+
+    window.addEventListener('storage', collectSubjectMetrics);
+    window.addEventListener('focus', collectSubjectMetrics);
+    window.addEventListener('resize', () => requestAnimationFrame(drawPortalChart));
+
+    collectSubjectMetrics();
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<section class="view" id="v-u5">
+  <!-- Type B：通欄大標＋旁註雙欄 -->
+  <div class="ed-header">
+    <div class="kicker">UNIT 05 ・ 生物・細胞、生理代謝與生態（108 課綱必修 ・ 四年合計 12.1% ・ 生理與生態 8.2% + 細胞分裂 3.9%）</div>
+    <h1>細胞學說、分裂週期與生理生態</h1>
+    <p class="lead">本單元依「核心觀念 → 迷思與打底 → 真題與測驗」三階段編排：「生理與生態」高居全自然科配分第二名，只要分清原核與真核構造、有絲與減數分裂倍數曲線、光合呼吸流向與實驗變因句型，生物基本分即可穩稳入手。</p>
+  </div>
+
+  <h2 id="u5-sec-1" data-stage="concepts" data-toc="細胞學說、構造與細胞分裂">一、細胞學說、構造比較與細胞分裂週期</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">CELL 5.1</span>細胞學說與顯微觀察實作</div>
+      <div class="concept-desc">
+        虎克觀察軟木塞<strong>細胞壁</strong>；布朗發現細胞核；許來登與許旺歸納動植物皆由細胞組成；<strong>魏修</strong>補充「所有細胞皆由既存細胞分裂產生」。
+        <div class="note-line"><strong>實驗必考觀察</strong>：洋蔥表皮細胞位於地下鱗葉、<strong>沒有葉綠體</strong>（僅葉肉與氣孔保衛細胞具葉綠體）；以折撕法取植物下表皮，在高張糖液下水分子滲出導致<strong>質壁分離</strong>（中央大型液胞縮小、原生質縮離細胞壁）。複式顯微鏡呈上下左右顛倒的放大虛像。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">PROKARYOTE 5.2</span>原核與真核細胞、能量分子 ATP</div>
+      <div class="concept-desc">
+        細菌等原核生物無核膜包圍的細胞核，亦無雙層膜胞器（無粒線體、無葉綠體），與真核生物（如酵母菌、動植物）共同擁有的構造為細胞膜、細胞質、DNA 與<strong>核糖體</strong>。
+        <div class="note-line"><strong>ATP（腺苷三磷酸）</strong>由核糖、腺嘌呤（非鳥糞嘌呤）與三個磷酸基組成，可在細胞質與粒線體合成，水解釋放能量驅動細胞各項生理反應。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">DIVISION 5.3</span>有絲與減數分裂染色體及 DNA</div>
+      <div class="concept-desc">
+        設 \(G_1\) 期二倍體母細胞有 \(2n\) 條染色體、\(2a\) DNA；經間期 S 期複製後變為 \(2n\) 條、\(4a\) DNA：
+        <div class="eq-line">\[\text{有絲分裂：}(2n, 2a) \xrightarrow{\text{S期}} (2n, 4a) \xrightarrow{\text{姊妹分離}} 2\text{ 個 } (2n, 2a)\text{ 體細胞}\]\[\text{減數分裂：}(2n, 2a) \xrightarrow{\text{S期}} (2n, 4a) \xrightarrow{\text{MI 同源分離}} (n, 2a) \xrightarrow{\text{MII 姊妹分離}} 4\text{ 個 } (n, 1a)\text{ 配子}\]</div>
+        <div class="note-line">關鍵差異：減數分裂 I 發生同源染色體聯會（四分體）並分離，使<strong>染色體套數在 MI 即由 \(2n\) 減半為 \(n\)</strong>；減數分裂 II 才分離姊妹染色分體，使 DNA 由 \(2a\) 減為 \(1a\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lab" id="lab-mitosis">
+    <div class="lab-head">
+      <h4>互動實驗室：細胞分裂各階段 DNA 相對量（\(a\)）與染色體套數（\(n\)）</h4>
+      <div class="preset-row">
+        <button type="button" data-preset="meiosis">減數分裂（\(2n \to n\)）</button>
+        <button type="button" data-preset="mitosis">有絲分裂（\(2n \to 2n\)）</button>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>分裂進程</span><span data-v="stage">G1 間期</span></label><input type="range" min="0" max="5" step="1" value="0" data-k="stage"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u5-sec-2" data-stage="concepts" data-toc="光合呼吸、生態與科學探究">二、光合與呼吸代謝、生態流向及探究設計</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">METABOLISM 5.4</span>光合作用與細胞呼吸比較</div>
+      <div class="concept-desc">
+        葉綠體光反應於類囊體膜上利用光能<strong>裂解 \(\text{H}_2\text{O}\) 釋出 \(\text{O}_2\)</strong>，並合成能量載體供應固碳反應（卡爾文循環）在葉綠體基質將 \(\text{CO}_2\) 合成醣類（白天光反應與固碳反應同步進行；移入黑暗後兩者均停止）。
+        <div class="note-line"><strong>細胞呼吸</strong>：有氧呼吸於細胞質與粒線體分解葡萄糖並產大量 ATP；無氧時酒精發酵（如酵母菌）產乙醇與 \(\text{CO}_2\)，乳酸發酵（如劇烈運動肌肉）只產乳酸不生 \(\text{CO}_2\)。植物日夜皆持續進行呼吸作用！</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">ECOLOGY 5.5</span>能量流向、物質循環與花的構造</div>
+      <div class="concept-desc">
+        生態系中<strong>能量單向流動</strong>（太陽能 \(\to\) 生產者 \(\to\) 消費者 \(\to\) 分解者，每階傳遞率約 \(10\%\) 並以熱能散失，<strong>無法循環</strong>）；碳、氮元素則可經由食物鏈與分解者循環利用。
+        <div class="note-line">被子植物花朵包含花萼、花冠、雄蕊（花藥產花粉）、雌蕊（子房含胚珠）；授粉後行雙重受精生成胚（\(2n\)）與胚乳（\(3n\)）。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">INQUIRY 5.6</span>探究實驗變因與非選滿分句型</div>
+      <div class="concept-desc">
+        <strong>操縱變因</strong>＝實驗者刻意改變的條件；<strong>控制變因</strong>＝各組須保持完全相同的背景條件；<strong>應變變因</strong>＝實驗最終測量的數據結果。
+        <div class="note-line">非選擇題說明支持理由時，光寫「促進」或「抑制」常被扣半數分——必須<strong>同時寫出對照組與實驗組代號及圖表具體數據比較</strong>（如 115 #41 須點出 <code>-/+</code> 與剩餘量較多）。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u5-sec-3" data-stage="practice" data-toc="易錯迷思辨析">三、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>判斷</th>
+          <th>常見錯誤寫法／直覺迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>用複式顯微鏡觀察洋蔥表皮細胞時，可以清楚看見細胞質內綠色的葉綠體。</td>
+          <td><strong>[修正]</strong> 洋蔥表皮屬於地下貯藏構造的保護組織，<strong>沒有葉綠體</strong>；須觀察水蘊草葉片或植物氣孔保衛細胞才看得到葉綠體。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>植物白天只行光合作用不呼吸，晚上沒有陽光才改行呼吸作用；且光反應釋放的 \(\text{O}_2\) 來自 \(\text{CO}_2\)。</td>
+          <td><strong>[修正]</strong> 植物日夜皆進行呼吸作用；光合作用釋出的 \(\text{O}_2\) 全數來自 <strong>\(\text{H}_2\text{O}\) 光解</strong>，\(\text{CO}_2\) 的氧進入醣類與生成水。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>減數分裂是到第二次分裂（MII）結束後，染色體的套數才從 \(2n\) 減半成 \(n\)。</td>
+          <td><strong>[修正]</strong> 在<strong>減數分裂 I（MI）</strong>同源染色體分開時，染色體套數即已減半為 \(n\)（只是每條仍含 2 條姊妹染色分體，DNA 尚為 \(2a\)）。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>生態系統中的碳與能量一樣，都可以透過分解者分解遺體後重複循環回生產者再利用。</td>
+          <td><strong>[修正]</strong> 物質（碳、氮）可循環，但<strong>能量只能單向流動</strong>，逐階透過呼吸作用轉成熱能散失至環境，無法重複回收。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u5-sec-4" data-stage="practice" data-toc="基礎打底例題">四、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u5-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 5.1</div>
+      <span>細胞與分裂</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>減數分裂三階段倍數推算與植物顯微觀察判斷</h4>
+      <div class="prob">
+        <div class="subq">(1) 某二倍體生物體細胞含有 \(2n = 12\) 條染色體、DNA 相對量為 \(2a\)。寫出精母細胞於「① 間期 S 期複製後」、「② 減數分裂 I 完成後」與「③ 減數分裂 II 完成後」單一細胞內的染色體條數及 DNA 量。</div>
+        <div class="subq">(2) 在植物葉片下表皮玻片中，哪一種細胞具備葉綠體可自行行光合作用？若改滴入高張濃蔗糖液，紫背萬年青細胞會發生何種構造變化？</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 追蹤染色體與 DNA</div>① S 期複製後：染色體仍為 <strong>\(12\) 條（\(2n\)）</strong>，DNA 倍增為 <strong>\(4a\)</strong>。② 減數分裂 I 後：同源染色體分離，變為 <strong>\(6\) 條（\(n\)）</strong>、DNA <strong>\(2a\)</strong>。③ 減數分裂 II 後：姊妹染色分體分離，變為 <strong>\(6\) 條（\(n\)）</strong>、DNA <strong>\(1a\)</strong>。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 表皮細胞與滲透壓</div>下表皮僅氣孔兩側的<strong>保衛細胞</strong>具有葉綠體（一般表皮細胞無）。高張蔗糖液會使細胞滲透失水，發生<strong>質壁分離</strong>（細胞膜縮離細胞壁，中央紫紅色大液胞明顯縮小）。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u5-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 5.2</div>
+      <span>生態與探究</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>食物鏈能量傳遞十分之一法則與探究變因設定</h4>
+      <div class="prob">
+        <div class="subq">(1) 某草原食物鏈為「草 \(\to\) 蝗蟲 \(\to\) 青蛙 \(\to\) 蛇」。假設各營養階層間的能量傳遞效率皆為 \(10\%\)，若要讓頂層的蛇獲得 \(5\;\text{kJ}\) 的能量，草至少須固定多少 \(\text{kJ}\) 的太陽能？</div>
+        <div class="subq">(2) 同學欲驗證「藍光是否比紅光更能促進綠豆幼苗向光彎曲」，列舉本實驗的操縱變因、應變變因，以及兩項必須一致的控制變因。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 逐階反推十分之一</div>蛇（四級）獲 \(5\;\text{kJ}\) \(\leftarrow\) 青蛙須含 \(50\;\text{kJ}\) \(\leftarrow\) 蝗蟲須含 \(500\;\text{kJ}\) \(\leftarrow\) 草（生產者）須固定 \(5 / 0.1^3 = \mathbf{5000\;\text{kJ}}\)。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 三類變因對位</div><strong>操縱變因</strong>：單側照射光的波長（色光種類：藍光 vs 紅光）；<strong>應變變因</strong>：幼苗胚軸向光彎曲的角度；<strong>控制變因</strong>：相同光強度、相同照射時間、幼苗初始品種與高度、溫度濕度等。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u5-sec-5" data-stage="exams" data-toc="歷屆真題拆解">五、精選歷屆真題步進拆解</h2>
+
+  <div class="ledger-item" id="ex-u5-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 5.1</div>
+      <span>115 學測 #28</span>
+      <span class="ledger-tag accent">分裂圖判</span>
+    </div>
+    <div class="ledger-body">
+      <h4>洋蔥根尖有絲分裂五階段：何時最早形成 2 倍量 DNA？</h4>
+      <div class="prob">題目給出五個根尖切片細胞樣態 (A)～(E)：(A) 具完整核膜與核仁的細胞；(B) 染色體濃縮出現；(C) 排列赤道板；(D) 姊妹染色分體向兩極拉開；(E) 形成兩個新細胞核。問何者最早形成 \(2\) 倍量的 DNA？</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>先依分裂順序排好：(A) 進入前（間期／早前期界線，尚見核膜與染色質絲）→ (B) 前期 → (C) 中期 → (D) 後期 → (E) 末期。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (A)</div>DNA 複製發生在<strong>間期的 S 期</strong>（完成於進入有絲分裂之前），故五階段中最早具 \(2\) 倍量 DNA 者為 <strong>(A)</strong>！</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u5-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 5.2</div>
+      <span>115 學測 #40–41</span>
+      <span class="ledger-tag accent">生態實驗</span>
+    </div>
+    <div class="ledger-body">
+      <h4>菸草花蜜中苄丙酮與尼古丁對蜂鳥吸食之影響（圖表推論 4 分）</h4>
+      <div class="prob">圖 16 比較四型菸草（<code>+/+</code> 野生型、<code>+/-</code> 只含苄丙酮、<code>-/+</code> 只含尼古丁、<code>-/-</code> 皆無）。顯示 <code>+/-</code>（無尼古丁）組每天受訪較少、但<strong>每朵停留時間最長（約 1.85 s）、花蜜剩餘最少（約 0.7 μL）</strong>；野生型 <code>+/+</code> <strong>果實成熟率最高（34%）</strong>。判斷兩物質對吸食的影響與理由。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · #40 單選正解 (E)</div>所有三型基改菸草果實成熟率皆遠低於野生型 <code>+/+</code>，故「已達成提升果實成熟率目的」完全錯誤，選 <strong>(E)</strong>。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · #41 非選採分句型（4 分）</div>勾選：苄丙酮 <strong>☑ 吸引蜂鳥吸食花蜜</strong>（1 分）；尼古丁 <strong>☑ 抑制蜂鳥吸食花蜜</strong>（1 分）。說明理由：<strong>只有尼古丁者（<code>-/+</code>），花蜜剩餘較多</strong>（須明確寫出基改菸草類型與花蜜剩餘量的比較才拿滿 2 分！）。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u5-3">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 5.3</div>
+      <span>113 學測 #43</span>
+      <span class="ledger-tag">探究設計</span>
+    </div>
+    <div class="ledger-body">
+      <h4>捕蠅草觸發電位實驗設計：變因判別四格滿分法</h4>
+      <div class="prob">甲同學想驗證兩件事：(1) 單次觸發後儲存電量會隨時間散去；(2) 兩次觸發時間間隔超過 20 秒時累積電量無法達 \(14\;\mu\text{C}\)。填入「操縱變因」、「應變變因」與「預期觀察現象」。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 區分操縱與應變變因</div>口訣：「我刻意改變的條件＝操縱變因；實驗最後測量的數值＝應變變因」。</div>
+        <div class="step ans"><div class="step-kicker">官方滿分答案（4 格各 1 分）</div>實驗一應變變因：<strong>葉子中肋和葉片之間的儲存電量</strong>；預期現象：<strong>充電後的儲存電量隨時間降低</strong>。實驗二操縱變因：<strong>時間間隔</strong>；預期現象：<strong>連續兩次觸發的時間間隔超過 20 秒，累積的儲存電量會小於 14 μC</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u5-sec-6" data-stage="exams" data-toc="隨堂自我檢測">六、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u5-1" data-unit="細胞與細胞分裂" data-subj="生物">
+    <div class="quiz-tag">QUIZ 5.1 ・ 減數分裂染色體與 DNA 倍數</div>
+    <p class="q">某二倍體植物體細胞染色體數為 \(2n = 16\)、DNA 總量為 \(2a\)。在其花粉母細胞進行減數分裂、剛完成<strong>減數分裂 I（第一階段）</strong>後的每個子細胞內，含有幾條染色體與多少 DNA？</p>
+    <ol class="opts">
+      <li>\(16\) 條染色體，\(4a\) DNA</li>
+      <li>\(16\) 條染色體，\(2a\) DNA</li>
+      <li data-ok>\(8\) 條染色體，\(2a\) DNA</li>
+      <li>\(8\) 條染色體，\(a\) DNA</li>
+    </ol>
+    <div class="why">間期 S 期複製後變 \(2n=16\) 條雙套染色體（\(4a\) DNA）；減數分裂 I 將同源染色體分離，子細胞染色體數減半為 \(n=8\) 條（每條仍含 2 條姊妹染色分體），故 DNA 含量為 \(4a \div 2 = 2a\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u5-2" data-unit="生理與生態" data-subj="生物">
+    <div class="quiz-tag">QUIZ 5.2 ・ 封閉生態系物質循環（仿 114 #2）</div>
+    <p class="q">在植物與動物構成的封閉生態系統中，植物葉綠體利用太陽能進行光合作用，產生葡萄糖 \((\text{CH}_2\text{O})_6\) 與氧氣 \(\text{O}_2\)。下列關於此反應的敘述，何者正確？</p>
+    <ol class="opts">
+      <li>釋放出的氧氣 \(\text{O}_2\) 中的氧原子主要來自二氧化碳 \(\text{CO}_2\)</li>
+      <li data-ok>此反應將光能轉為化學能，釋放的氧氣來自水分子 \(\text{H}_2\text{O}\) 的光解</li>
+      <li>碳反應（卡爾文循環）須在完全黑暗中才能進行，照光會受抑制</li>
+      <li>呼吸作用只發生在夜晚，白天植物只行光合作用不消耗氧氣</li>
+    </ol>
+    <div class="why">光合作用光反應裂解 \(\text{H}_2\text{O}\) 釋出 \(\text{O}_2\)（\(\text{CO}_2\) 的氧進入醣類與生成水）；植物日夜皆持續進行呼吸作用。</div>
+  </div>
+</section>

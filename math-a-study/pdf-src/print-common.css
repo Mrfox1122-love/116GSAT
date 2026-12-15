@@ -1,0 +1,557 @@
+@page {
+  size: A4 portrait;
+  margin: 18mm 16mm 18mm 16mm;
+}
+
+* {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+:root {
+  --ink: #141413;
+  --ink2: #5c5850;
+  --ink3: #8b857a;
+  --paper: #f7f5f0;
+  --paper2: #eeebe4;
+  --rule: #d5d0c5;
+  --accent: #b5382a;
+  --accent-bg: #f8efec;
+  --serif: "Noto Serif TC", "PMingLiU", Georgia, serif;
+  --sans: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  color: var(--ink);
+  background: #ffffff;
+  font-family: var(--sans);
+  font-size: 9.8pt;
+  line-height: 1.72;
+  font-variant-numeric: tabular-nums;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* Editorial 封面設計：開放式版面、留白、高對比字階與細分隔線 */
+.cover {
+  min-height: 258mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 12mm 4mm 8mm;
+  background: #ffffff;
+  color: var(--ink);
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  page-break-after: always;
+  break-after: page;
+}
+
+.cover-kicker {
+  font-size: 8.5pt;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+  display: flex;
+  justify-content: space-between;
+}
+
+.cover-main {
+  margin: 18mm 0 auto;
+}
+
+.cover-edition {
+  font-family: var(--serif);
+  font-size: 11pt;
+  color: var(--ink2);
+  margin-bottom: 8px;
+  letter-spacing: 0.08em;
+}
+
+.cover h1 {
+  font-family: var(--serif);
+  font-size: 34pt;
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+  margin: 0 0 14px;
+  color: var(--ink);
+}
+
+.cover .sub {
+  font-size: 10.6pt;
+  color: var(--ink2);
+  max-width: 38em;
+  line-height: 1.72;
+  margin: 0;
+}
+
+.cover-index {
+  margin-top: 18mm;
+  border-top: 1.5px solid var(--ink);
+  padding-top: 14px;
+  display: grid;
+  grid-template-columns: 4fr 8fr;
+  gap: 16px;
+}
+
+.cover-index-label {
+  font-size: 8.5pt;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--ink2);
+}
+
+.cover-index-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.cover-index-row {
+  display: grid;
+  grid-template-columns: 48px 140px 1fr;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--rule);
+  align-items: baseline;
+}
+
+.cover-index-row:last-child {
+  border-bottom: none;
+}
+
+.cover-index-no {
+  font-family: var(--serif);
+  font-size: 11pt;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.cover-index-title {
+  font-weight: 700;
+  color: var(--ink);
+  font-size: 9.8pt;
+}
+
+.cover-index-desc {
+  font-size: 9pt;
+  color: var(--ink2);
+}
+
+.cover-foot {
+  border-top: 1px solid var(--rule);
+  padding-top: 10px;
+  font-size: 8.6pt;
+  color: var(--ink2);
+  display: flex;
+  justify-content: space-between;
+}
+
+/* 強制換頁 */
+.unit-page, .break-before {
+  page-break-before: always;
+  break-before: page;
+}
+
+/* 章節版頭：型一 Folio 編號非對稱標題 */
+.folio-head {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 14px;
+  padding: 6px 0 12px;
+  margin-bottom: 12px;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  break-inside: avoid;
+  break-after: avoid;
+  align-items: end;
+}
+
+.folio-num {
+  font-family: var(--serif);
+  font-size: 32pt;
+  font-weight: 700;
+  line-height: 0.95;
+  color: var(--accent);
+}
+
+.folio-body .uk {
+  font-size: 8.2pt;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--ink2);
+  margin-bottom: 3px;
+}
+
+.folio-body h2 {
+  font-family: var(--serif);
+  font-size: 16.5pt;
+  font-weight: 700;
+  margin: 0 0 4px;
+  padding: 0;
+  border: none;
+  color: var(--ink);
+}
+
+.folio-body p {
+  margin: 0;
+  font-size: 9.3pt;
+  color: var(--ink2);
+}
+
+/* 章節版頭：型二 報刊通欄標題 */
+.ed-head {
+  padding: 6px 0 12px;
+  margin-bottom: 12px;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+  break-inside: avoid;
+  break-after: avoid;
+}
+
+.ed-head .uk {
+  font-size: 8.2pt;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  margin-bottom: 3px;
+}
+
+.ed-head h2 {
+  font-family: var(--serif);
+  font-size: 16.5pt;
+  font-weight: 700;
+  margin: 0 0 4px;
+  padding: 0;
+  border: none;
+  color: var(--ink);
+}
+
+.ed-head p {
+  margin: 0;
+  font-size: 9.3pt;
+  color: var(--ink2);
+}
+
+/* 標題與內文 */
+h2 {
+  font-family: var(--serif);
+  font-size: 13pt;
+  font-weight: 700;
+  margin: 14px 0 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--ink);
+  break-after: avoid;
+  page-break-after: avoid;
+  color: var(--ink);
+}
+
+h3 {
+  font-family: var(--serif);
+  font-size: 10.6pt;
+  font-weight: 700;
+  margin: 8px 0 4px;
+  color: var(--ink);
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+p { margin: 5px 0; }
+ul, ol { margin: 6px 0; padding-left: 18px; }
+li { margin: 5px 0; line-height: 1.7; }
+
+/* 嚴格防切頁容器 */
+.ed-block, .ledger-ex, .ledger-q, .ledger-sol, table, figure, .split-lead, tr {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+table.flow-tbl {
+  break-inside: auto;
+  page-break-inside: auto;
+}
+table.flow-tbl thead {
+  display: table-header-group;
+}
+table.flow-tbl td:first-child {
+  white-space: nowrap;
+}
+
+/* 非對稱雙欄區塊（邊欄提要 + 正文） */
+.split-lead {
+  display: grid;
+  grid-template-columns: 3.6fr 8.4fr;
+  gap: 14px;
+  padding: 9px 0;
+  margin: 8px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+.split-aside {
+  font-size: 8.6pt;
+  color: var(--ink2);
+  border-right: 1px solid var(--rule);
+  padding-right: 12px;
+}
+
+.split-aside strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 10pt;
+  color: var(--accent);
+  margin-bottom: 3px;
+}
+
+/* 開放式水平細線區塊（無左側粗條、無圓角、無陰影） */
+.ed-block {
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+  padding: 12px 0;
+  margin: 13px 0;
+  background: transparent;
+}
+
+.ed-block.paper {
+  background: var(--paper);
+  padding: 12px 15px;
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+}
+
+.ed-block.emphasis {
+  background: var(--accent-bg);
+  padding: 12px 15px;
+  border-top: 1.5px solid var(--accent);
+  border-bottom: 1px solid var(--rule);
+}
+
+.block-label {
+  font-size: 8.4pt;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.pdf-subq { margin: 4px 0; }
+.pdf-subq + .pdf-subq {
+  margin-top: 6px;
+  padding-top: 5px;
+  border-top: 1px dashed var(--rule);
+}
+
+.block-label.ink {
+  color: var(--ink);
+}
+
+/* 歷屆精選與試題 Ledger 條目 */
+.ledger-ex, .ledger-q {
+  display: grid;
+  grid-template-columns: 78px 1fr;
+  gap: 14px;
+  padding: 13px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  margin-top: -1px;
+}
+
+.ledger-meta {
+  border-right: 1px solid var(--rule);
+  padding-right: 10px;
+}
+
+.ledger-no {
+  font-family: var(--serif);
+  font-size: 13pt;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.1;
+  margin-bottom: 3px;
+}
+
+.ledger-tag {
+  display: block;
+  font-size: 7.8pt;
+  color: var(--ink2);
+  margin-top: 2px;
+}
+
+.ledger-tag.accent {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.ledger-title {
+  font-weight: 700;
+  font-size: 9.8pt;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+
+.ledger-body {
+  font-size: 9.6pt;
+}
+
+.ledger-sol {
+  margin-top: 8px;
+  padding-top: 7px;
+  border-top: 1px dashed var(--rule);
+  font-size: 9.2pt;
+  color: var(--ink2);
+}
+
+.ledger-sol p {
+  margin: 4.5px 0;
+}
+
+.ledger-sol strong {
+  color: var(--ink);
+}
+
+.ledger-ans {
+  margin-top: 4px;
+  padding: 4px 8px;
+  background: var(--paper);
+  border-top: 1px solid var(--ink);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* 圖表單欄控制（max-width 460px） */
+figure {
+  margin: 14px auto;
+  text-align: center;
+  max-width: 455px;
+  padding: 10px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+figure svg {
+  width: 100%;
+  max-width: 445px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+figcaption {
+  font-size: 8.2pt;
+  color: var(--ink2);
+  margin-top: 4px;
+}
+
+/* 表格 */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 9pt;
+}
+
+th, td {
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  border-left: none;
+  border-right: none;
+  padding: 7px 9px;
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  border-top: 1.5px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  background: var(--paper);
+  font-weight: 700;
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+td.num, th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* 模擬卷作答區專用 */
+.exam-masthead {
+  border-top: 2px solid var(--ink);
+  border-bottom: 1.5px solid var(--ink);
+  padding: 8px 0 10px;
+  margin-bottom: 10px;
+  break-inside: avoid;
+}
+
+.exam-masthead-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 8.2pt;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.exam-masthead h2 {
+  font-family: var(--serif);
+  font-size: 16pt;
+  border: none;
+  margin: 0 0 4px;
+  padding: 0;
+}
+
+.exam-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 8.6pt;
+  color: var(--ink2);
+  border-top: 1px solid var(--rule);
+  padding-top: 5px;
+  margin-top: 5px;
+}
+
+.opt-list {
+  list-style: none;
+  padding: 0;
+  margin: 5px 0 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px 12px;
+  font-size: 9.3pt;
+}
+
+.opt-list.onecol {
+  grid-template-columns: 1fr;
+}
+
+.work-space {
+  height: 21mm;
+  border-top: 1px dashed var(--rule);
+  margin-top: 6px;
+  font-size: 7.8pt;
+  color: var(--ink3);
+  padding-top: 2px;
+}
+
+.sol-row {
+  padding: 3.2px 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: 8.8pt;
+  line-height: 1.48;
+  break-inside: avoid;
+}
+
+.sol-row strong.qtag {
+  font-family: var(--serif);
+  color: var(--accent);
+  margin-right: 6px;
+}
+
+.katex-display {
+  margin: 0.4em 0;
+}

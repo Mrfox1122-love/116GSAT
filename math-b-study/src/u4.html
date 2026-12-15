@@ -1,0 +1,253 @@
+<section class="view" id="v-u4">
+  <!-- Type A：章號開篇 -->
+  <div class="folio-head">
+    <div class="folio-num">04</div>
+    <div>
+      <div class="kicker">UNIT 04 ・ 週期與三角測量（高一共同＋高二數 B ・ 四年平均占比 9.3%）</div>
+      <h1>三角函數、弧度與週期性模型</h1>
+      <p class="lead">數 B 的三角考題專注於「正餘弦定理測量」、「弧度量 \(s=r\theta\)」以及「實際生活中的週期現象」（日照 UVI、看板輪播、LED 燈循環與軌道來回碰撞）。依三階段循序掌握公式、迷思與實戰。</p>
+    </div>
+  </div>
+
+  <h2 id="u4-sec-1" data-stage="concepts" data-toc="廣義角、極坐標與弧度">一、廣義角三角比、極坐標與弧度量</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">ANGLE 4.1</span>廣義角與極坐標轉換</div>
+      <div class="concept-desc">
+        置頂點於原點、始邊於 \(+x\) 軸，終邊上一點 \((x,y)\)（\(r=\sqrt{x^2+y^2}\)）：
+        <div class="eq-line">\[\sin\theta = \frac{y}{r} \qquad \cos\theta = \frac{x}{r} \qquad \tan\theta = \frac{y}{x}\;(x\neq 0)\]</div>
+        <div class="note-line">象限符號（All–Sin–Tan–Cos）：第一全正、第二 \(\sin\) 正、第三 \(\tan\) 正、第四 \(\cos\) 正。極坐標 \(P[r,\theta]\) 化直角坐標為 \((r\cos\theta,\; r\sin\theta)\)；補角 \(\sin(180^\circ-\theta)=\sin\theta,\; \cos(180^\circ-\theta)=-\cos\theta\)。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">RADIAN 4.2</span>弧度制、弧長與扇形面積</div>
+      <div class="concept-desc">
+        \(\pi\;\text{弧度} = 180^\circ\)（\(1\;\text{rad}\approx 57.3^\circ\)）。下列兩式之圓心角 \(\theta\) <strong>必用弧度</strong>：
+        <div class="eq-line">\[\text{弧長 } s = r\theta \qquad\qquad \text{扇形面積 } A = \frac{1}{2}r^2\theta = \frac{1}{2}rs\]</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u4-sec-2" data-stage="concepts" data-toc="正弦波與週期模型">二、正弦週期波模型、誘導等價與循環週期</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">WAVE 4.3</span>\(y=a\sin(bx+c)+k\) 四參數</div>
+      <div class="concept-desc">
+        基本 \(\sin x, \cos x\) 週期為 \(2\pi\)、值域 \([-1,1]\)。伸縮平移後：
+        <div class="eq-line">\[\text{振幅} = |a| \qquad \text{最小正週期 } T = \frac{2\pi}{|b|} \qquad \text{中心線 } y=k\]\[\text{極值範圍：}[k-|a|,\; k+|a|]\]</div>
+        <div class="note-line">日出到日落的單一正波峰寬度恰為 <strong>半週期 \(\frac{\pi}{|b|}\)</strong>（而非全週期！）。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">PHASE 4.4</span>相位等價與離散循環週期</div>
+      <div class="concept-desc">
+        正弦函數反向與平移等價公式：
+        <div class="eq-line">\[\sin(\theta \pm \pi) = -\sin\theta \qquad \sin(\theta + 2\pi) = \sin\theta \qquad \cos\theta = \sin\!\left(\theta+\frac{\pi}{2}\right)\]</div>
+        <div class="note-line"><strong>離散循環與來回運動</strong>：多組燈號或廣告切換，先求各週期最小公倍數 \(\mathrm{lcm}\)，再檢驗同餘交集區間；直線軌道長 \(L\) 速率 \(v\) 來回一趟週期為 \(\frac{2L}{v}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lab" id="lab-trig">
+    <div class="lab-head">
+      <h4>互動實驗室：週期模型 \(y = a\sin\left(\frac{2\pi}{T}x + \phi\right) + k\)</h4>
+      <div class="preset-row">
+        <button type="button" data-preset="8,24,0,0">114 UVI 模型 (T=24)</button>
+        <button type="button" data-preset="3,10,1,3">115 #8 反相波 (T=10)</button>
+        <button type="button" data-preset="4,12,0,4">海港潮汐模型 (T=12)</button>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>振幅 \(a\)</span><span data-v="a">8.0</span></label><input type="range" min="1" max="9" step="0.5" value="8" data-k="a"></div>
+        <div class="ctrl-row"><label><span>週期 \(T\)</span><span data-v="t">24.0</span></label><input type="range" min="4" max="24" step="1" value="24" data-k="t"></div>
+        <div class="ctrl-row"><label><span>相移 \(\phi\)</span><span data-v="p">0.00π</span></label><input type="range" min="-1" max="1" step="0.25" value="0" data-k="p"></div>
+        <div class="ctrl-row"><label><span>基準線 \(k\)</span><span data-v="k">0.0</span></label><input type="range" min="-2" max="5" step="0.5" value="0" data-k="k"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u4-sec-3" data-stage="concepts" data-toc="正餘弦定理與測量">三、正弦定理、餘弦定理與俯角測量</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>工具名稱</th>
+          <th>公式與結構</th>
+          <th>適用情境</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>正弦定理</strong></td>
+          <td>\(\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}=2R\)</td>
+          <td>知「兩角一邊」或求外接圓半徑 \(R\)；邊長比 \(a:b:c=\sin A:\sin B:\sin C\)。</td>
+        </tr>
+        <tr>
+          <td><strong>餘弦定理</strong></td>
+          <td>\(c^2=a^2+b^2-2ab\cos C\)<br>\(\cos C=\frac{a^2+b^2-c^2}{2ab}\)</td>
+          <td>知「兩邊一夾角」求對邊，或知「三邊長」求內角餘弦。</td>
+        </tr>
+        <tr>
+          <td><strong>面積與俯仰角</strong></td>
+          <td>\(\Delta=\frac{1}{2}ab\sin C = \sqrt{s(s-a)(s-b)(s-c)}\)<br>水平距 \(= L\cos\theta\)、垂直高差 \(= L\sin\theta\)</td>
+          <td>仰角／俯角永遠與「水平線」夾角！已知水平距 \(d\) 與俯角 \(\theta\)，斜邊繩長 \(=\frac{d}{\cos\theta}\)。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u4-sec-4" data-stage="practice" data-toc="易錯迷思辨析">四、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>判斷</th>
+          <th>常見錯誤寫法／直覺迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>扇形半徑 \(6\)、圓心角 \(60^\circ\)，直接把面積算成 \(\frac{1}{2}\times 6^2\times 60 = 1080\)。</td>
+          <td><strong>[修正]</strong> 公式 \(s=r\theta,\; A=\frac{1}{2}r^2\theta\) 中的 \(\theta\) 必為<strong>弧度</strong>！\(60^\circ=\frac{\pi}{3}\)，面積為 \(\frac{1}{2}(36)\frac{\pi}{3}=6\pi\)。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>日照 12 小時滿足 \(f(0)=f(12)=0\) 且 \((0,12)\) 為正，把週期當成 \(12\)（令 \(12b=2\pi\)）。</td>
+          <td><strong>[修正]</strong> 從 \(0\) 上升到最高點再降回 \(0\) 只是半個波！半週期為 \(12\)（\(12b=\pi\implies b=\frac{\pi}{12}\)，全週期為 \(24\)）。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>看到 \(y=3\sin(\frac{\pi}{5}x+\pi)+3\) 直接當成 \(y=3\sin(\frac{\pi}{5}x)+3\)。</td>
+          <td><strong>[修正]</strong> 加上 \(\pi\) 相當於反相！\(\sin(\theta\pm\pi)=-\sin\theta\)，故等價於 <strong>\(y=-3\sin(\frac{\pi}{5}x)+3\)</strong>。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>球在長 \(90\text{ cm}\) 直線軌道以 \(3\text{ cm/s}\) 來回反彈，把週期當成 \(\frac{90}{3}=30\) 秒。</td>
+          <td><strong>[修正]</strong> 單程只走到對端，來回回到原起點且方向相同才算一週期！應為 \(\frac{2\times 90}{3}=60\) 秒。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u4-sec-5" data-stage="practice" data-toc="基礎打底例題">五、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u4-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 4.1</div>
+      <span>弧度與極坐標</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>扇形弧長面積與正弦餘弦基本互換</h4>
+      <div class="prob">
+        <div class="subq">(1) 已知一扇形半徑為 \(6\)、圓心角為 \(60^\circ\)，求弧長 \(s\) 與扇形面積 \(A\)。</div>
+        <div class="subq">(2) 已知 \(\theta\) 為第二象限角且 \(\sin\theta=\frac{5}{13}\)，求 \(\cos\theta\) 與直角坐標點 \(P[26,\theta]\)。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 角度轉弧度</div>\(60^\circ = \frac{\pi}{3}\;\text{rad}\)。弧長 \(s = 6\cdot\frac{\pi}{3} = \mathbf{2\pi}\)；面積 \(A = \frac{1}{2}\cdot 6^2\cdot\frac{\pi}{3} = \mathbf{6\pi}\)。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 象限符號</div>第二象限 \(\cos\theta&lt;0\)，故 \(\cos\theta = -\sqrt{1-(\frac{5}{13})^2} = \mathbf{-\frac{12}{13}}\)。坐標為 \((26\cos\theta, 26\sin\theta) = \mathbf{(-24, 10)}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u4-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 4.2</div>
+      <span>週期與餘弦測量</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>週期正弦模型與餘弦定理測量</h4>
+      <div class="prob">
+        <div class="subq">(1) 某海港水深模型為 \(h(t)=3\sin\left(\frac{\pi}{6}t\right)+5\)，求最小正週期 \(T\) 與水深最小值。</div>
+        <div class="subq">(2) \(\triangle ABC\) 中 \(\overline{AB}=5,\; \overline{AC}=8,\; \angle A=60^\circ\)，求 \(\overline{BC}\) 及外接圓半徑 \(R\)。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 週期與水深</div>週期 \(T = \frac{2\pi}{\pi/6} = \mathbf{12}\) 小時；\(\sin\) 最小為 \(-1\)，故水深最小值為 \(5 - 3 = \mathbf{2}\)。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 正餘弦聯用</div>由餘弦定理 \(\overline{BC}^2 = 5^2+8^2-2(5)(8)\cos 60^\circ = 25+64-40=49\implies \overline{BC}=\mathbf{7}\)。再由正弦定理 \(2R=\frac{7}{\sin 60^\circ}=\frac{14}{\sqrt{3}}\implies R = \mathbf{\frac{7\sqrt{3}}{3}}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u4-sec-6" data-stage="exams" data-toc="歷屆真題拆解">六、精選數 B 歷屆真題步進拆解</h2>
+
+  <div class="ledger-item" id="ex-u4-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 4.1</div>
+      <span>114 學測 #19–20</span>
+      <span class="ledger-tag accent">12 分壓軸</span>
+    </div>
+    <div class="ledger-body">
+      <h4>日照 UVI 正弦模型與日光浴時段不等式</h4>
+      <div class="prob">某地日照 12 小時（\(0\le x\le 12\)），UVI 值為 \(f(x)=a\sin(bx)\)（\(a,b&gt;0\)），日照時為正且 \(f(0)=f(12)=0\)，日出後 2 小時 UVI 為 4。求：(19) \(a,b\)；(20) UVI 介於 \(4\sqrt{2}\) 與 \(4\sqrt{3}\) 間的時間 \(t\) 範圍。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>(19) 在 \((0,12)\) 內皆正且端點為 0，故半週期 \(12b = \pi \implies \mathbf{b = \frac{\pi}{12}}\)。再代 \(x=2\)：\(a\sin\left(\frac{\pi}{6}\right) = 4 \implies \mathbf{a = 8}\)。</div>
+        <div class="step"><div class="step-kicker">Step 02</div>(20) 列不等式 \(4\sqrt{2} \le 8\sin\left(\frac{\pi t}{12}\right) \le 4\sqrt{3} \implies \frac{\sqrt{2}}{2} \le \sin\left(\frac{\pi t}{12}\right) \le \frac{\sqrt{3}}{2}\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>\(0\le\frac{\pi t}{12}\le\pi\) 中滿足 \(\left[\frac{\pi}{4},\frac{\pi}{3}\right]\) 或 \(\left[\frac{2\pi}{3},\frac{3\pi}{4}\right]\)，解得 <strong>\(3\le t\le 4\)</strong> 及 <strong>\(8\le t\le 9\)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u4-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 4.2</div>
+      <span>115 學測 #8</span>
+      <span class="ledger-tag">相位等價</span>
+    </div>
+    <div class="ledger-body">
+      <h4>正弦函數相位平移與負號等價（多選）</h4>
+      <div class="prob">選出與函數 \(y = 3\sin\left(\frac{\pi}{5}x + \pi\right) + 3\) 在每個實數 \(x\) 所得函數值皆相同的選項。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>利用 \(\sin(\theta+\pi) = -\sin\theta\)，原式化簡為 \(y = -3\sin\left(\frac{\pi}{5}x\right) + 3\)（對應選項 (5)）。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>又 \(\sin(\theta - \pi) = -\sin\theta\)，故 \(3\sin\left(\frac{\pi}{5}x - \pi\right) + 3\) 亦完全相同（選項 (3)）。選 <strong>(3, 5)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u4-3">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 4.3</div>
+      <span>114 學測 #17</span>
+      <span class="ledger-tag accent">週期同餘</span>
+    </div>
+    <div class="ledger-body">
+      <h4>紅綠藍 LED 三燈循環同時全暗防呆</h4>
+      <div class="prob">紅燈「亮 3 秒、暗 1 秒、亮 2 秒」（週期 6）；綠燈「亮 6 秒、暗 2 秒」（週期 8）；藍燈「亮 \(k\) 秒、暗 \(15-k\) 秒」（週期 15）。同時開始循環，若面板一直有燈亮著，求最小正整數 \(k\)。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>紅與綠週期 \(\mathrm{lcm}(6,8)=24\)。在 24 秒內，紅暗於 \([3,4),[9,10),[15,16),[21,22)\)；綠暗於 \([6,8),[14,16),[22,24)\)。交集同時暗區為 <strong>\([15, 16) \pmod{24}\)</strong>！</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>\(15+24m \pmod{15}\) 等於 \(9m \pmod{15}\)，依序涵蓋餘數 \(0, 3, 6, 9, 12\)，最晚的一秒為 \([12, 13)\)。藍燈從 0 秒亮到 \(k\) 秒須蓋住 \([12, 13)\)，故最小 \(k = \mathbf{13}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u4-sec-7" data-stage="exams" data-toc="隨堂自我檢測">七、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u4-1" data-unit="三角與週期">
+    <div class="quiz-tag">QUIZ 4.1 ・ 週期公式</div>
+    <p class="q">試問函數 \(y = 5\sin\left(\frac{\pi}{3}x - \frac{\pi}{6}\right) + 2\) 的最小正週期為何？</p>
+    <ol class="opts">
+      <li>\(3\)</li>
+      <li data-ok>\(6\)</li>
+      <li>\(2\pi\)</li>
+      <li>\(6\pi\)</li>
+    </ol>
+    <div class="why">週期 \(T = \frac{2\pi}{\pi/3} = 6\)（僅由 \(x\) 的係數決定，不受振幅與平移影響）。</div>
+  </div>
+
+  <div class="quiz" id="q-u4-2" data-unit="三角與週期">
+    <div class="quiz-tag">QUIZ 4.2 ・ 區間求解</div>
+    <p class="q">已知 \(f(x) = 6\sin\left(\frac{\pi}{4}x\right)\)（\(0\le x\le 4\)），試問在區間內共有幾個 \(x\) 滿足 \(f(x) = 3\sqrt{2}\)？</p>
+    <ol class="opts">
+      <li>\(0\) 個</li>
+      <li>\(1\) 個</li>
+      <li data-ok>\(2\) 個</li>
+      <li>\(4\) 個</li>
+    </ol>
+    <div class="why">\(\sin\left(\frac{\pi}{4}x\right) = \frac{\sqrt{2}}{2}\)。當 \(x\in[0,4]\)，角度 \(\frac{\pi}{4}x\in[0,\pi]\)，故 \(\frac{\pi}{4}x = \frac{\pi}{4}\) 或 \(\frac{3\pi}{4}\)，即 \(x=1\) 與 \(x=3\) 共 \(2\) 個解。</div>
+  </div>
+</section>

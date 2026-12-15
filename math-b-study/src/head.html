@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>學測數學 B — 編輯式複習全書</title>
+<style>/*KATEX_CSS*/</style>
+<style>/*APP_CSS*/</style>
+</head>
+<body>
+<div class="topbar">
+  <button type="button" class="iconbtn" id="menuBtn" aria-label="開啟目錄">目錄</button>
+  <span class="brand-mini">學測數學 B 全書</span>
+  <button type="button" class="iconbtn" id="themeBtnTop" aria-label="切換深淺色">明暗</button>
+</div>
+<div class="backdrop" id="backdrop"></div>
+
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="全書目錄">
+    <div class="side-head">
+      <div class="side-edition">GSAT MATH B ・ 112–115</div>
+      <h1>學測數學 B<br><small>跨科模型・穩均衝前複習全書</small></h1>
+      <div class="side-prog">
+        <div class="side-prog-row"><span>全書進度</span><strong id="progText">0 / 15</strong></div>
+        <div class="prog-track"><div class="prog-fill" id="progFill"></div></div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <div class="nav-grp">導讀與急救</div>
+      <button type="button" class="nav-btn on" data-go="home"><span class="nav-idx">00</span>總覽與知識脈絡</button>
+      <button type="button" class="nav-btn" data-go="cheat"><span class="nav-idx">※</span>考前 30 秒急救箱</button>
+
+      <div class="nav-grp">七大核心單元</div>
+      <button type="button" class="nav-btn" data-go="u1"><span class="nav-idx">01</span>實數、多項式與數列遞迴</button>
+      <button type="button" class="nav-btn" data-go="u2"><span class="nav-idx">02</span>指數、自然對數與成長模型</button>
+      <button type="button" class="nav-btn" data-go="u3"><span class="nav-idx">03</span>直線、圓與平面向量</button>
+      <button type="button" class="nav-btn" data-go="u4"><span class="nav-idx">04</span>三角、弧度與週期模型</button>
+      <button type="button" class="nav-btn" data-go="u5"><span class="nav-idx">05</span>空間概念、球面與透視法</button>
+      <button type="button" class="nav-btn" data-go="u6"><span class="nav-idx">06</span>圓錐曲線與矩陣表格</button>
+      <button type="button" class="nav-btn" data-go="u7"><span class="nav-idx">07</span>排組、列聯機率與統計</button>
+
+      <div class="nav-grp">歷屆真題（80 題）</div>
+      <button type="button" class="nav-btn" data-go="exam115"><span class="nav-idx">115</span>115 學測數B 全解</button>
+      <button type="button" class="nav-btn" data-go="exam114"><span class="nav-idx">114</span>114 學測數B 全解</button>
+      <button type="button" class="nav-btn" data-go="exam113"><span class="nav-idx">113</span>113 學測數B 全解</button>
+      <button type="button" class="nav-btn" data-go="exam112"><span class="nav-idx">112</span>112 學測數B 全解</button>
+
+      <div class="nav-grp">全真模擬測驗（三回 60 題）</div>
+      <button type="button" class="nav-btn" data-go="mock1"><span class="nav-idx">M1</span>第一回・基礎穩均定心卷</button>
+      <button type="button" class="nav-btn" data-go="mock2"><span class="nav-idx">M2</span>第二回・跨單元聯動卷</button>
+      <button type="button" class="nav-btn" data-go="mock3"><span class="nav-idx">M3</span>第三回・素養實戰衝前卷</button>
+      <button type="button" class="nav-btn" data-go="wrongbook"><span class="nav-idx">WB</span>個人錯題本 <span class="badge-cnt" id="wbCount">0</span></button>
+    </nav>
+
+    <div class="side-foot">
+      <button type="button" class="theme-toggle" id="themeBtn">切換深色 / 淺色紙面</button>
+      <a class="pdf-link" href="./pdf/學測數B_核心講義.pdf" target="_blank">PDF — 核心講義列印版</a>
+      <a class="pdf-link" href="./pdf/學測數B_全真模擬卷與詳解.pdf" target="_blank">PDF — 三回模擬卷與詳解</a>
+    </div>
+  </aside>
+
+  <main class="main" id="main">

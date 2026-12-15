@@ -1,0 +1,15 @@
+{
+  "name": "gsat-social-study",
+  "version": "1.0.0",
+  "description": "學測社會科（歷史／地理／公民與社會）Editorial 編輯式複習與三回模擬試題全書",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "check": "node tools/check-answers.js",
+    "pdf": "node build-pdf.js",
+    "all": "node build.js && node build-pdf.js && node tools/check-answers.js"
+  },
+  "devDependencies": {
+    "katex": "^0.16.11"
+  }
+}

@@ -1,0 +1,186 @@
+<section class="view" id="v-u2">
+  <!-- Type B：通欄大標＋旁註雙欄 -->
+  <div class="ed-header">
+    <div class="kicker">UNIT 02 ・ 國寫情意題（占國文總分 25.0% ・ 固定度 4/4）</div>
+    <h1>國寫情意題：意象轉化、生活細節與換位書寫</h1>
+    <p class="lead">情意題占滿分 25 分（國文總分 25%），文長不限，須書寫於答案卷背面。本單元依「核心觀念 → 迷思與打底 → 真題與測驗」三階段展開，掌握四幕敘事結構、具體物象媒介與視角翻轉法則，穩定跨進 18–23 分 A 級區間。</p>
+  </div>
+
+  <h2 id="u2-sec-1" data-stage="concepts" data-toc="情意寫作四幕體系">一、108 課綱情意寫作：意象媒介、四幕張力與審題要件</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">SPEC 2.1</span>題型規格與題幹任務檢核</div>
+      <div class="concept-desc">
+        情意題占 25 分（不限字數，建議寫 650–850 字、約 32–42 行），多提供一段文學引文、生活情境或圖像，並常內嵌 2–4 個隱含子任務：
+        <div class="eq-line"><strong>切題完整度</strong> ＝ 審出所有提問動詞（原因／感受／換位／回應） ＋ 具象生活敘事</div>
+        <div class="note-line">例如 115〈隔在我們之間的種種〉明列四項任務：「隔閡原因 ＋ 如何看待 ＋ 換位揣摩 ＋ 個人回應」，漏寫任何一項便難進 A 級。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">IMAGE 2.2</span>具體物象媒介（「以物見情」）</div>
+      <div class="concept-desc">
+        情意寫作最忌直白喊口號（「我好難過」「親情好偉大」）。高分文章會將抽象情緒附著於<strong>觸摸得到、聞得到、聽得見的微小物象</strong>：
+        <div class="note-line">氣味（112 艾草與樟腦）、空間留白（113 倒木縫隙）、聲音頻率（114 52 赫茲）、物件姿態（115 倒置的餐桌／沒擦乾的雨傘）。同一核心物象應於首尾出現並產生意義轉化。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">STRUCTURE 2.3</span>四幕敘事曲線與慢鏡頭配置</div>
+      <div class="concept-desc">
+        避免前重後輕或結尾倉促喊口號，採用四幕推進節奏：
+        <div class="eq-line">I. 物象定格 (15%) \(\longrightarrow\) II. 褶皺與裂痕 (30%) \(\longrightarrow\) III. 慢鏡頭視角翻轉 (35%) \(\longrightarrow\) IV. 物象回扣餘韻 (20%)</div>
+        <div class="note-line">第 III 幕「慢鏡頭與視角翻轉」是全篇核心引擎：透過一個安靜細節（如瞥見對方摺疊整齊的收據、門縫停住的腳步聲），完成「從我執到理解他人」的視角切換。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">CRAFT 2.4</span>描寫精細度與克制收尾</div>
+      <div class="concept-desc">
+        善用感官交叉（視覺＋聽覺＋觸覺）與動作特寫，取代形容詞堆砌；結尾不強求戲劇化抱頭痛哭與完美和解，改留「雖仍有距離，卻已懂得彼此溫度」的真實餘韻。
+      </div>
+    </div>
+  </div>
+
+  <div class="lab" id="lab-emo">
+    <div class="lab-head">
+      <h4>互動實驗室：112–115 情意母題四幕節奏與 A+ 級分預估曲線</h4>
+      <div class="preset-row">
+        <button type="button" data-preset="15,30,35,20,1">A+ 四幕黃金配比</button>
+        <button type="button" data-preset="40,40,5,15,0">失衡：前重後輕缺換位</button>
+        <button type="button" data-preset="10,20,45,25,1">115 幾米翻轉強化視角</button>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>I. 感官物象開場</span><span data-v="s1">15%</span></label><input type="range" min="5" max="45" step="5" value="15" data-k="s1"></div>
+        <div class="ctrl-row"><label><span>II. 事件裂痕展開</span><span data-v="s2">30%</span></label><input type="range" min="10" max="55" step="5" value="30" data-k="s2"></div>
+        <div class="ctrl-row"><label><span>III. 視角翻轉轉折</span><span data-v="s3">35%</span></label><input type="range" min="5" max="55" step="5" value="35" data-k="s3"></div>
+        <div class="ctrl-row"><label><span>IV. 物象回扣餘韻</span><span data-v="s4">20%</span></label><input type="range" min="5" max="45" step="5" value="20" data-k="s4"></div>
+        <div class="ctrl-row"><label><span>具核心物象貫穿</span><span data-v="obj">是</span></label><input type="range" min="0" max="1" step="1" value="1" data-k="obj"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u2-sec-2" data-stage="concepts" data-toc="近四年題意轉換表">二、近四年情意真題「題意轉換表」與高階意旨</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead><tr><th>學年度</th><th>題目與材料</th><th>平庸寫法（約 12–15 分 B/B+）</th><th>A+ 高階寫法（22–25 分關鍵突破）</th></tr></thead>
+      <tbody>
+        <tr><td><strong>112</strong></td><td>〈花草樹木的氣味記憶〉（蔣勳龍眼樹）</td><td>寫桂花或樟樹很香，想起小學操場很快樂。</td><td>寫出氣味帶來的<strong>「雙重時間感」</strong>：如外婆院子裡混著泥土與苦澀艾草的氣味，從童年逃避責罵的躲藏，轉為離家後聞到艾草才懂的無聲牽掛。</td></tr>
+        <tr><td><strong>113</strong></td><td>〈縫隙的聯想〉（森林砍樹與希望空間）</td><td>高三讀書好累，需要「休息的縫隙」才能考好。</td><td>扣緊材料「<strong>缺乏轉化為希望</strong>」：寫段考失利或賽場退場的被迫停頓——那些看似被剝奪的時間縫隙，反而讓陽光透進過度緊繃的生活。</td></tr>
+        <tr><td><strong>114</strong></td><td>〈關於 52 赫茲，我想說的是……〉</td><td>我很孤單沒人懂我，希望有天找到同類。</td><td>對「52 赫茲」賦予雙向視角：先寫不被同儕理解的「錯頻」，再轉向發現「獨特頻率並非為了被聽見，而是忠於自我發聲」，或曾聽見身邊默默發聲的另一隻鯨魚。</td></tr>
+        <tr><td><strong>115</strong></td><td>〈隔在我們之間的種種〉（幾米甲乙倒影圖）</td><td>我跟媽媽吵架很後悔，希望以後不再對她冷嘲熱諷。</td><td>完全回應題幹四步驟：① 寫出隔閡起於什麼；② 看見自己為何築牆；③ <strong>翻轉圖片視角</strong>，揣摩對方責備背後的笨拙擔憂；④ 提出留一句柔軟訊號的回應。</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u2-sec-3" data-stage="practice" data-toc="易錯迷思辨析">三、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th style="width:76px;white-space:nowrap">判斷</th>
+          <th>常見錯誤寫法／考場迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>開頭套用背好的名言佳句（如「時光如流水，歲月不饒人」），整篇在空談大道理、讚美親情偉大。</td>
+          <td><strong>[修正]</strong> 「純抒情空轉」與「樣板說教」會被壓在 B 級！必須立刻把鏡頭拉進具體的物理場景（時間、光線、動作、對話），用細節代替評價詞。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>寫成對題幹材料的賞析評論（如花一半篇幅介紹幾米繪本藝術或鯨魚生態知識），忽略個人故事與情感轉折。</td>
+          <td><strong>[修正]</strong> 題幹材料只是觸發聯想的「引子」，不是閱讀測驗！必須迅速收束材料意象，轉入「我」的真實生活經驗與心境變化。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u2-sec-4" data-stage="practice" data-toc="基礎打底例題">四、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u2-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 2.1</div>
+      <span>Show Don't Tell</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>抽象情緒「具象化轉譯」：把「很焦慮／很生氣」改寫成感官畫面</h4>
+      <div class="prob">
+        <div class="subq">(1) 原句：「模考放榜那天我非常緊張焦慮，覺得自己很沒用，也不想跟爸爸說話。」試運用「視覺＋動作特寫」重寫，不出現「緊張」「焦慮」「不想說話」六字。</div>
+        <div class="subq">(2) 若需為此場景設定一個能貫穿前後的「核心物象」，哪一種物件最能承載第 III 幕的視角翻轉？</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 感官與動作改寫</div>「成績單邊角被手汗捏出三道皺褶，我把號碼牌塞進書包最底層。客廳餐桌上的電風扇發出單調嗡鳴，父親剛要開口，我已抓起耳機罩住耳朵，把門扣壓到最底。」（透過手汗、紙角皺褶、耳機與門鎖展現逃避張力）</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 核心物象設定</div>可選定「<strong>玄關未擰乾的雨傘</strong>」或「<strong>門縫邊緣那盞沒關的走廊燈／蓋著杯墊的熱湯</strong>」：前段象徵彼此互不打擾的冷硬界線，後段第 III 幕透過發現「熱湯底下壓著一張提醒加衣的便條」，完成意象意義的翻轉。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u2-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 2.2</div>
+      <span>四問任務拆解</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>題幹子任務核對表：確保每一段精準扣合閱卷檢核點</h4>
+      <div class="prob">
+        <div class="subq">(1) 當情意題出現「請由自身經驗出發，說明何以產生距離，並試著從對方角度理解，寫出你的體悟」時，第 II、III 幕分別對應哪兩項任務？</div>
+        <div class="subq">(2) 若第 IV 幕寫成「從此我們天天無話不談，所有心結一夜消失」，在閱卷上可能產生什麼問題？</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 對應任務</div>第 II 幕對應「<strong>自身經驗與何以產生距離（褶皺裂痕）</strong>」；第 III 幕對應「<strong>從對方角度換位理解（視角翻轉）</strong>」，篇幅應占全文最大比重（約 35%）。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 收尾分寸</div>過度廉價的大團圓顯得虛假說教；更成熟的 A+ 收尾是承認人際差異仍在，但已學會在距離中預留理解與溝通的入口（克制留白）。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u2-sec-5" data-stage="exams" data-toc="歷屆真題拆解">五、精選歷屆情意真題審查拆解</h2>
+
+  <div class="ledger-item" id="ex-u2-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 2.1</div>
+      <span>115 國寫情意</span>
+      <span class="ledger-tag accent">圖文雙向翻轉</span>
+    </div>
+    <div class="ledger-body">
+      <h4>115 情意題《隔在我們之間的種種》高分審查清單</h4>
+      <div class="prob">題目要求：「內容須描述是什麼原因造成彼此的隔閡？你怎樣看待彼此的阻隔或心結？試著換位思考，揣摩對方的想法，並提出自己的回應。」</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 檢核任務四要素</div>閱卷表（115 官方評分原則）清楚拆出四個必檢動詞：<strong>「陳述原因」＋「看待隔閡」＋「換位思考」＋「傳達回應」</strong>。缺任何一項就落入 B 級（10–13 分）。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 物象扣圖示範</div>可將「倒置的圖像」比喻為餐桌上那道總被說成「多餘、冷掉」的熱湯或關上的房門：口中說出「你都當耳邊風」（乙圖），其實內心正反轉為「最想和你頭碰頭說話」（甲圖）。將「話語的倒影」作為貫穿全篇的核心意象，極易獲得 A+ 青睞。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u2-sec-6" data-stage="exams" data-toc="隨堂自我檢測">六、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u2-1" data-unit="國寫情意題" data-subj="國寫實作">
+    <div class="quiz-tag">QUIZ 2.1 ・ 115 情意題官方 A+ 評分準則</div>
+    <p class="q">依據 115 學測國寫第二大題「隔在我們之間的種種」官方閱卷評分原則，下列哪一項寫作表現最能明確區隔「A+ 級（22–25 分）」與「B 級（10–13 分）」？</p>
+    <ol class="opts">
+      <li>使用大量的四字成語與排比句型，將字數衝破 1200 字以上</li>
+      <li data-ok>具體陳述與對象產生隔閡的原因，能真正「換位思考」嘗試溝通並傳達回應，且結構嚴謹、文辭暢達</li>
+      <li>全文詳細分析幾米繪本《超級沒用的大人》的藝術構圖與出版背景</li>
+      <li>開頭直接摘抄題幹的甲、乙圖對話並大力讚美親情偉大，結尾呼籲大家孝順父母</li>
+    </ol>
+    <div class="why">115 官方評分原則明文規定：A+ 須「具體陳述與對象產生隔閡的原因；能換位思考，嘗試溝通，並傳達自己的回應。結構嚴謹，文辭暢達。」僅簡略泛論則落入 B 級（10–13 分）。</div>
+  </div>
+
+  <div class="quiz" id="q-u2-2" data-unit="國寫情意題" data-subj="國寫實作">
+    <div class="quiz-tag">QUIZ 2.2 ・ 意象轉化精準度（113 縫隙的聯想）</div>
+    <p class="q">113 國寫第二大題引《樹木教我的人生課》指出「樹木的縫隙，既是結束和開始共存的空間，也是由缺乏轉化為希望的空間」。下列哪一組寫作構思最能緊扣此一深層意旨？</p>
+    <ol class="opts">
+      <li>抱怨住家房間牆壁裂了一道縫隙漏水，呼籲建商重視施工品質</li>
+      <li>純粹描寫森林裡陽光穿透樹葉很美麗，沒有連結任何人生事件或生活體驗</li>
+      <li data-ok>以高三落榜或賽事退場等「被迫中斷的空白」比喻倒木留下的縫隙，書寫在失落與鬆綁後，反而讓原本被緊密日程遮蔽的自我與親情重新照進陽光</li>
+      <li>反駁作者看法，論證森林不該砍樹，人類才是最破壞生態的兇手</li>
+    </ol>
+    <div class="why">「縫隙」在材料中象徵「打破過度擁擠的競爭、讓缺乏轉化為新生希望」，緊扣生活經驗中的退步、留白與轉機，方屬切題且具思辨深度的情意抒寫。</div>
+  </div>
+</section>

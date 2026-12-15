@@ -1,0 +1,267 @@
+<section class="view" id="v-u7">
+  <!-- Type C：視覺實驗室先行版式 -->
+  <div class="ed-header">
+    <div class="kicker">UNIT 07 ・ 機統基本盤（高一共同＋高二條件機率 ・ 四年平均占比 21.3%）</div>
+    <h1>排列組合、條件機率與數據統計</h1>
+    <p class="lead">這單元在數 B 占有極穩定的 20 分上下！重點包括「排列組合與等分點計數」、「\(2\times 2\) 列聯表與文氏圖比例」、「百分位數與平均標準差縮放」，以及「迴歸直線」。先在下方散佈圖觀察離群值對相關係數 \(r\) 的影響！</p>
+  </div>
+
+  <div class="lab" id="lab-stats" style="margin-top:0">
+    <div class="lab-head">
+      <h4>視覺先行實驗室：散佈圖與迴歸直線（點擊畫布可新增資料點）</h4>
+      <div class="preset-row">
+        <button type="button" data-preset="pos">強正相關</button>
+        <button type="button" data-preset="neg">強負相關</button>
+        <button type="button" data-preset="outlier">加入離群值</button>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u7-sec-1" data-stage="concepts" data-toc="排列組合與二項式">一、計數原理、排列組合、分堆與二項式定理</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>模型類別</th>
+          <th>公式與結構</th>
+          <th>適用情境與高頻陷阱</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>排容原理</strong></td>
+          <td>\(|A\cup B|=|A|+|B|-|A\cap B|\)</td>
+          <td>「至少滿足其一」或反面扣掉「全不滿足」優先使用。</td>
+        </tr>
+        <tr>
+          <td><strong>相異物排列</strong></td>
+          <td>\(P^n_k=\frac{n!}{(n-k)!}\)，全排列 \(n!\)</td>
+          <td><strong>相鄰綁一起</strong>（乘內部排列）；<strong>不相鄰插空位</strong>；定序（甲在乙前）視同相同物。</td>
+        </tr>
+        <tr>
+          <td><strong>重複排列 \(n^k\)</strong></td>
+          <td>\(k\) 個不同物投 \(n\) 個不同箱</td>
+          <td>選擇方為指數、被選擇方為底數（如字元長度 \(5\) 由 \(0,1,2\) 構成共 \(3^5\) 個）。</td>
+        </tr>
+        <tr>
+          <td><strong>組合與分堆</strong></td>
+          <td>\(C^n_k=\frac{n!}{k!(n-k)!}\)<br>巴斯卡：\(C^n_k+C^n_{k-1}=C^{n+1}_k\)</td>
+          <td>均分 \(m\) 堆不分對象必除 \(m!\)（\(6\) 人平分 \(3\) 堆為 \(\frac{C^6_2 C^4_2 C^2_2}{3!}\)）；分給特定甲乙丙班則不除！</td>
+        </tr>
+        <tr>
+          <td><strong>不盡相異與捷徑</strong></td>
+          <td>含 \(p,q\) 同物排列 \(\frac{n!}{p!q!}\)</td>
+          <td>棋盤向右 \(p\) 步向上 \(q\) 步捷徑共 \(C^{p+q}_p\) 條。</td>
+        </tr>
+        <tr>
+          <td><strong>二項式定理</strong></td>
+          <td>\((a+b)^n = \sum_{k=0}^n C^n_k a^{n-k}b^k\)</td>
+          <td>直接寫出第 \(k+1\) 通項找指定次方係數；係數總和 \(2^n\)。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u7-sec-2" data-stage="concepts" data-toc="列聯表、貝氏與獨立">二、條件機率、\(2\times 2\) 列聯表、貝氏定理與獨立事件</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">TABLE 7.1</span>列聯表與文氏圖條件比</div>
+      <div class="concept-desc">
+        遇「在 \(A\) 的條件下，\(B\) 占少數／多數」時，直接設未知數 \(p\) 填滿 \(2\times 2\) 表格四格，並確認分母是「該列」還是「該行」：
+        <div class="eq-line">\[P(A\mid B)=\frac{P(A\cap B)}{P(B)} \qquad\qquad \frac{P(A\mid B)}{P(B\mid A)} = \frac{P(A)}{P(B)}\]</div>
+        <div class="note-line"><strong>貝氏定理</strong>：實戰設總樣本數（如 \(100\) 或 \(1000\)）列樹狀圖或表格，比硬套 \(P(B_1\mid A)=\frac{P(B_1)P(A\mid B_1)}{\sum P(B_i)P(A\mid B_i)}\) 更不容易出錯。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">INDEP 7.2</span>互斥事件 vs 獨立事件</div>
+      <div class="concept-desc">
+        <strong>互斥</strong>（\(A\cap B=\emptyset\)，不可能同時發生）與 <strong>獨立</strong>（\(P(A\cap B)=P(A)P(B)\)，互不影響）截然不同：
+        <div class="note-line">正機率兩事件若互斥，則 \(P(A\cap B)=0\neq P(A)P(B)\)，故<strong>互斥必不獨立</strong>！遇「至少有一人中獎」優先算 \(1-P(\text{全未中})\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u7-sec-3" data-stage="concepts" data-toc="百分位、標準差與迴歸">三、百分位數、數據線性變換與迴歸直線</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">PCT 7.3</span>百分位數 \(P_k\) 與中位數</div>
+      <div class="concept-desc">
+        將 \(n\) 筆資料由小到大排列，計算指標 \(m = n\cdot\frac{k}{100}\)：
+        <div class="note-line">① 若 \(m\) 為整數，取第 \(m\) 筆與第 \(m+1\) 筆平均；② 若非整數，無條件進位取下一順位！注意「只給平均數與倍數縮放」不能推知中位數。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">STATS 7.4</span>標準差線性調整與標準化</div>
+      <div class="concept-desc">
+        變異數 \(\sigma^2 = \frac{1}{n}\sum x_i^2 - \mu^2\)；數據經 \(y'=ay+b\) 調整後平移 \(b\) 不影響離散度：
+        <div class="eq-line">\[\mu_{y'} = a\mu_y + b \qquad \sigma_{y'} = |a|\sigma_y \qquad \sigma_{y'}^2 = a^2\sigma_y^2\]</div>
+        <div class="note-line">標準化 \(z_i=\frac{x_i-\mu}{\sigma}\) 使新平均 \(0\)、新標準差 \(1\)。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">REGRESS 7.5</span>相關係數 \(r\) 與迴歸直線</div>
+      <div class="concept-desc">
+        \(-1\le r\le 1\)；線性調整 \(x'=ax+b,\; y'=cy+d\) 時，新相關係數只看 \(ac\) 正負（同號不變、異號變負）。最小平方迴歸直線必通過重心 \((\mu_X,\mu_Y)\)：
+        <div class="eq-line">\[y - \mu_Y = r\frac{\sigma_Y}{\sigma_X}(x - \mu_X) \qquad\text{（斜率 } m = r\frac{\sigma_Y}{\sigma_X}\text{）}\]</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u7-sec-4" data-stage="practice" data-toc="易錯迷思辨析">四、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>判斷</th>
+          <th>常見錯誤寫法／直覺迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>「在有近視的學生中，有蛀牙者占少數」，列成 \(\text{有近視有蛀牙} &lt; \text{無近視有蛀牙}\)。</td>
+          <td><strong>[修正]</strong> 分母是「有近視」！應該同一行內比較：<strong>\(\text{有近視有蛀牙} &lt; \text{有近視無蛀牙}\)</strong>。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>知道 \(A\) 的平均是 \(50\)、且 \(B=0.5A\)，所以若 \(A\) 中位數未給也能算出 \(B\) 與 \(A\) 相關係數之外的中位數。</td>
+          <td><strong>[修正]</strong> 平均數與標準差無法反推中位數！若題目沒給 \(A\) 的中位數，就完全無法求得 \(B\) 的中位數（115 #10）。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>\(6\) 人平分成 \(3\) 組打掃（不指定區域），寫成 \(C^6_2 C^4_2 C^2_2 = 90\)。</td>
+          <td><strong>[修正]</strong> 三組人數相同且無順序對象，必須除以 \(3!\) 消除重複：\(\frac{90}{6} = \mathbf{15}\) 種。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>\(y' = -2y + 10\)，原標準差為 \(6\)，新標準差算成 \(-2(6)+10 = -2\) 或 \(-12\)。</td>
+          <td><strong>[修正]</strong> 標準差恆非負且不受平移 \(+10\) 影響，只乘倍率絕對值 \(|-2|\times 6 = \mathbf{12}\)。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u7-sec-5" data-stage="practice" data-toc="基礎打底例題">五、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u7-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 7.1</div>
+      <span>分堆與列聯機率</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>均分分堆、二項式係數與獨立事件條件機率</h4>
+      <div class="prob">
+        <div class="subq">(1) 將 \(6\) 位同學平分成 \(3\) 隊（無隊名），共有幾種分法？若分派至甲、乙、丙三個不同區域呢？</div>
+        <div class="subq">(2) 兩獨立事件發生機率 \(P(A)=0.6,\; P(B)=0.5\)，求至少發生一件的機率；並求 \((x+2)^6\) 中 \(x^2\) 項係數。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 分堆與分配</div>無隊名均分除 \(3!\)：\(\frac{C^6_2 C^4_2 C^2_2}{3!} = \frac{15\times 6\times 1}{6} = \mathbf{15}\) 種；有特定甲乙丙區域則不除：<strong>\(90\) 種</strong>。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 獨立與二項式</div>至少發生一件 \(= 1 - (1-0.6)(1-0.5) = 1 - 0.2 = \mathbf{0.8}\)。\((x+2)^6\) 中 \(x^2\) 項為 \(C^6_4 x^2 \cdot 2^4\)，係數為 \(15\times 16 = \mathbf{240}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u7-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 7.2</div>
+      <span>百分位與迴歸</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>百分位數判讀、標準差速算與迴歸線預測</h4>
+      <div class="prob">
+        <div class="subq">(1) 某班 \(20\) 位同學成績由低到高排好，求 \(P_{25}\) 與 \(P_{72}\) 分別取第幾名？</div>
+        <div class="subq">(2) 已知 \(X\) 平均 \(60\)、標準差 \(10\)；\(Y\) 平均 \(70\)、標準差 \(15\)，相關係數 \(r=0.8\)。求 \(Y\) 對 \(X\) 迴歸直線，並預測 \(X=75\) 時之 \(Y\) 值。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 百分位數位置</div>\(P_{25}\)：\(20\times 0.25 = 5\)（整數），取<strong>第 \(5\) 名與第 \(6\) 名平均</strong>；\(P_{72}\)：\(20\times 0.72 = 14.4\)（非整數），進位取<strong>第 \(15\) 名</strong>。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 迴歸直線預測</div>斜率 \(m = 0.8\times\frac{15}{10} = 1.2\)，過 \((60,70)\) 得 \(y = 70 + 1.2(x-60) = \mathbf{1.2x - 2}\)。代入 \(x=75\) 得 \(70 + 1.2(15) = \mathbf{88}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u7-sec-6" data-stage="exams" data-toc="歷屆真題拆解">六、精選數 B 歷屆真題步進拆解</h2>
+
+  <div class="ledger-item" id="ex-u7-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 7.1</div>
+      <span>115 學測 #15</span>
+      <span class="ledger-tag accent">列聯表範圍</span>
+    </div>
+    <div class="ledger-body">
+      <h4>健康檢查近視與蛀牙 \(2\times 2\) 列聯表不等式</h4>
+      <div class="prob">全體學生近視占 \(\frac{1}{2}\)、蛀牙占 \(\frac{1}{3}\)，無近視無蛀牙占 \(p\)。已知「有近視中有蛀牙占少數；有蛀牙中有近視占多數」，求 \(p\) 範圍。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>由邊界總和填滿四格：無近視有蛀牙 \(= \frac{1}{2}-p\)；有近視無蛀牙 \(= \frac{2}{3}-p\)；有近視有蛀牙 \(= p - \frac{1}{6}\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>列兩條不等式：(a) \(p - \frac{1}{6} &lt; \frac{2}{3}-p \implies p &lt; \frac{5}{12}\)；(b) \(p - \frac{1}{6} &gt; \frac{1}{2}-p \implies p &gt; \frac{1}{3}\)。故 <strong>\(\frac{1}{3} &lt; p &lt; \frac{5}{12}\)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u7-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 7.2</div>
+      <span>115 學測 #10</span>
+      <span class="ledger-tag">統計觀念防呆</span>
+    </div>
+    <div class="ledger-body">
+      <h4>昆蟲身長與養分濃度線性縮放及中位數陷阱（多選）</h4>
+      <div class="prob">身長 \(X\)（\(\mu_X=65, \sigma_X^2=100\)）與 \(A\) 濃度（\(\mu_A=50, \sigma_A^2=225\)）之相關係數為 \(0.75\)；\(B\) 濃度恆為 \(A\) 的 \(0.5\) 倍。判別：標準差、中位數與迴歸斜率。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>(1) \(\sigma_A = \sqrt{225}=15 \implies \sigma_B = 0.5\times 15 = \frac{15}{2}\)（對）。(2) 題目只給平均數，未給 \(A\) 的中位數，無法推出 \(B\) 中位數（錯）。(3) \(B=0.5A\) 完全正相關 \(r_{A,B}=1\)（錯）。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>(4) 迴歸直線必過 \((\mu_X, \mu_A) = (65, 50)\)（對）；(5) \(B\) 對 \(X\) 斜率 \(= 0.75 \times \frac{7.5}{10} = \frac{9}{16} \neq \frac{1}{2}\)（錯）。選 <strong>(1, 4)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u7-3">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 7.3</div>
+      <span>113 學測 #17</span>
+      <span class="ledger-tag accent">等分點計數</span>
+    </div>
+    <div class="ledger-body">
+      <h4>圓周 12 等分點成等差內角之三角形個數</h4>
+      <div class="prob">圓周上取 12 個等分點，任取 3 點為頂點，求三個內角由小到大成等差數列的三角形個數。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>三內角成等差 \(\iff\) 中間內角恰為 \(60^\circ\) \(\iff\) 所對圓心角為 \(120^\circ\)（即兩點在圓周上相隔 \(4\) 格！）。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>12 條相隔 4 格的底邊中，每條配長弧上的 \(7\) 個頂點有 \(12\times 7 = 84\) 個；其中 <strong>\(4\) 個正三角形</strong>各有三條這種底邊，被多算 \(2\) 次，故共 \(84 - 4\times 2 = \mathbf{76}\) 個。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u7-sec-7" data-stage="exams" data-toc="隨堂自我檢測">七、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u7-1" data-unit="機率">
+    <div class="quiz-tag">QUIZ 7.1 ・ 文氏圖條件比例</div>
+    <p class="q">某校抽查 \(100\) 名學生參加甲、乙兩項活動的情況：參加甲者 \(40\) 人、同時參加甲乙兩項者 \(15\) 人、兩項皆不參加者 \(20\) 人。試問在「所有參加乙活動的學生」中，僅參加乙活動者所占比例為何？</p>
+    <ol class="opts">
+      <li>\(\frac{5}{11}\)</li>
+      <li data-ok>\(\frac{8}{11}\)</li>
+      <li>\(\frac{4}{7}\)</li>
+      <li>\(\frac{2}{5}\)</li>
+    </ol>
+    <div class="why">全體 \(100\) 人扣掉「參加甲 \(40\) 人」與「皆不參加 \(20\) 人」，得「僅參加乙」有 \(40\) 人。所有參加乙共 \(40 + 15 = 55\) 人，比例為 \(\frac{40}{55} = \frac{8}{11}\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u7-2" data-unit="統計">
+    <div class="quiz-tag">QUIZ 7.2 ・ 標準差線性調整</div>
+    <p class="q">已知一組數據的標準差為 \(6\)，若將每個數值先乘以 \(-2\) 再加上 \(10\)，新數據的標準差為何？</p>
+    <ol class="opts">
+      <li>\(-12\)</li>
+      <li>\(6\)</li>
+      <li data-ok>\(12\)</li>
+      <li>\(22\)</li>
+    </ol>
+    <div class="why">標準差恆非負且不受平移 \(+10\) 影響，只乘以倍數的絕對值 \(|-2| = 2\)，故為 \(2\times 6 = 12\)。</div>
+  </div>
+</section>

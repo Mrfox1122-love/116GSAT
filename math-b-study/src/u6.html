@@ -1,0 +1,231 @@
+<section class="view" id="v-u6">
+  <!-- Type A：章號開篇 -->
+  <div class="folio-head">
+    <div class="folio-num">06</div>
+    <div>
+      <div class="kicker">UNIT 06 ・ 數 B 獨家圓錐截痕 ＋ 矩陣資料表格（四年平均占比 8.8%）</div>
+      <h1>圓錐曲線截痕與矩陣資料表格</h1>
+      <p class="lead">數 B 的圓錐曲線不考標準式與焦準計算，而是每年透過燈罩、手電筒或旋轉直線考「<strong>直圓錐截痕的圖形判別</strong>」；矩陣則聚焦資料表格乘法、反矩陣基底與馬可夫轉移穩態。</p>
+    </div>
+  </div>
+
+  <h2 id="u6-sec-1" data-stage="concepts" data-toc="圓錐曲線截痕判別">一、平面截直圓錐面的角度判別法則</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">CONIC 6.1</span>半頂角 \(\alpha\) 與平面軸角 \(\beta\)</div>
+      <div class="concept-desc">
+        設圓錐母線與軸線夾角（半頂角）為 \(\alpha\)，截平面（<strong>不過頂點</strong>）與軸線夾角為 \(\beta\)（\(0^\circ\le\beta\le 90^\circ\)）：
+        <div class="eq-line">\(\beta = 90^\circ \implies \text{正圓}\) \qquad \(\alpha &lt; \beta &lt; 90^\circ \implies \text{橢圓（長短軸不相等）}\)<br>\(\beta = \alpha \implies \text{拋物線（平行單側母線）}\) \qquad \(0^\circ \le \beta &lt; \alpha \implies \text{雙曲線}\)</div>
+        <div class="note-line"><strong>退化情況（平面過頂點）</strong>：\(\beta&gt;\alpha\) 得一點、\(\beta=\alpha\) 得一直線、\(\beta&lt;\alpha\) 得兩相交直線。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">SCENE 6.2</span>手電筒全發散角與牆地互餘</div>
+      <div class="concept-desc">
+        <ul>
+          <li><strong>全發散角除以 2</strong>：題目給圓錐張角 \(60^\circ\)，代表半頂角 \(\alpha = 30^\circ\)。</li>
+          <li><strong>同軸大小燈罩比較</strong>：照射範圍較大的燈罩半頂角較大（\(\alpha_{\text{大}}&gt;\alpha_{\text{小}}\)）。</li>
+          <li><strong>垂直牆壁與地板</strong>：若軸線垂直牆地交界線，則 \(\beta_{\text{牆}} + \beta_{\text{地}} = 90^\circ\)，知其一即推另一！</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="lab" id="lab-conic">
+    <div class="lab-head">
+      <h4>互動實驗室：直圓錐面截痕模擬器（等比例剖面＋真實平面曲線）</h4>
+      <div class="preset-row">
+        <button type="button" data-preset="30,90">正圓 (β=90°)</button>
+        <button type="button" data-preset="30,60">112 #7 橢圓 (β=60°)</button>
+        <button type="button" data-preset="30,30">拋物線 (β=α)</button>
+        <button type="button" data-preset="24,0">114 #5 雙曲線 (平行軸)</button>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>半頂角 \(\alpha\)</span><span data-v="alpha">30°</span></label><input type="range" min="15" max="50" step="1" value="30" data-k="alpha"></div>
+        <div class="ctrl-row"><label><span>截平面與軸角 \(\beta\)</span><span data-v="beta">60°</span></label><input type="range" min="0" max="90" step="1" value="60" data-k="beta"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u6-sec-2" data-stage="concepts" data-toc="矩陣運算與轉移矩陣">二、矩陣運算、資料表格、反方陣與轉移矩陣</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">MATRIX 6.3</span>資料表格乘法與代數陷阱</div>
+      <div class="concept-desc">
+        矩陣相乘 \((m\times n)(n\times p)=(m\times p)\)，左列配右行相乘相加。切記與實數不同的規則：
+        <div class="note-line">① 無交換律（一般 \(AB\neq BA\)）；② 有零因子（\(AB=O\) 不能推得 \(A=O\) 或 \(B=O\)）；③ 無消去律（除非 \(\det A\neq 0\) 可逆）；④ 滿足結合律、分配律與 \((AB)^T=B^T A^T\)。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">INVERSE 6.4</span>二階反方陣與基底拼圖</div>
+      <div class="concept-desc">
+        \(A=\begin{bmatrix}a&amp;b\\c&amp;d\end{bmatrix}\) 可逆充要條件為 \(\det(A)=ad-bc\neq 0\)：
+        <div class="eq-line">\[A^{-1} = \frac{1}{ad-bc}\begin{bmatrix}d&amp;-b\\-c&amp;a\end{bmatrix} \qquad (AB)^{-1}=B^{-1}A^{-1}\]</div>
+        <div class="note-line"><strong>基底秒殺技</strong>：已知 \(A\vec{u}_1=\vec{e}_1,\; A\vec{u}_2=\vec{e}_2\)，則 \(A^{-1}\vec{e}_1=\vec{u}_1,\; A^{-1}\vec{e}_2=\vec{u}_2\)，直接把 \(\vec{u}_1,\vec{u}_2\) 排成 \(A^{-1}\) 的兩直行！求 \(A\vec{v}\) 時將 \(\vec{v}\) 拆成 \(c_1\vec{u}_1+c_2\vec{u}_2\) 即可。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">MARKOV 6.5</span>轉移矩陣與長期穩態</div>
+      <div class="concept-desc">
+        所有元素 \(\ge 0\) 且<strong>每一「直行」和皆為 \(1\)</strong> 的方陣稱為轉移矩陣。次期狀態 \(\vec{v}_{n+1}=P\vec{v}_n\)，長期穩態 \(\vec{\pi}=\begin{bmatrix}x\\y\end{bmatrix}\) 滿足：
+        <div class="eq-line">\[P\vec{\pi} = \vec{\pi} \quad\text{且}\quad x+y=1\]</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u6-sec-3" data-stage="practice" data-toc="易錯迷思辨析">三、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>判斷</th>
+          <th>常見錯誤寫法／直覺迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>手電筒發散全夾角 \(60^\circ\)，直接把半頂角 \(\alpha\) 代入 \(60^\circ\) 比較 \(\beta\)。</td>
+          <td><strong>[修正]</strong> 圓錐全頂角是兩側母線夾角！<strong>半頂角 \(\alpha\) 必須先除以 \(2\)</strong>（\(60^\circ/2=30^\circ\)）再比 \(\beta\)。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>截平面平行直圓錐面的「軸線」（\(\beta=0^\circ\)），因為只截一面所以誤認是拋物線。</td>
+          <td><strong>[修正]</strong> 雙圓錐上下對頂！平行軸線時 \(\beta=0^\circ &lt; \alpha\)，同時截過上下兩側錐面形成<strong>雙曲線</strong>；平行「母線」（\(\beta=\alpha\)）才是拋物線。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>矩陣滿足 \((A+B)^2 = A^2+2AB+B^2\) 或 \(AB=O \implies A=O\) 或 \(B=O\)。</td>
+          <td><strong>[修正]</strong> 矩陣無交換律且有零因子！\((A+B)^2 = A^2+AB+BA+B^2\)，兩非零矩陣相乘仍可能得零矩陣。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>把轉移矩陣寫成「每橫列元素和為 \(1\)」，或求穩態忘記列 \(x+y=1\)。</td>
+          <td><strong>[修正]</strong> 狀態為直行向量 \(\vec{v}_{n+1}=P\vec{v}_n\)，故轉移矩陣 \(P\) 必是<strong>每一直行和為 \(1\)</strong>，穩態必搭總和 \(1\) 求解。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u6-sec-4" data-stage="practice" data-toc="基礎打底例題">四、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u6-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 6.1</div>
+      <span>圓錐曲線截痕</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>手電筒全夾角換算與過頂點退化判別</h4>
+      <div class="prob">
+        <div class="subq">(1) 一直圓錐面全張角 \(70^\circ\)，不過頂點之平面與軸線交角 \(\beta=40^\circ\)，試問截痕為何？若改為平行單側母線呢？</div>
+        <div class="subq">(2) 若上述平面「通過頂點」且平行軸線，截痕為何？</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 半頂角判別</div>半頂角 \(\alpha = \frac{70^\circ}{2} = 35^\circ\)。因 \(\alpha=35^\circ &lt; \beta=40^\circ &lt; 90^\circ\)，截痕為 <strong>橢圓（長短軸不相等）</strong>；平行單側母線即 \(\beta=\alpha\)，為 <strong>拋物線</strong>。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 退化判定</div>平面通過頂點且平行軸線（\(\beta=0^\circ&lt;\alpha\)），雙曲線退化為 <strong>兩相交直線</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u6-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 6.2</div>
+      <span>矩陣與轉移穩態</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>斜基底反矩陣還原與二階轉移矩陣穩態</h4>
+      <div class="prob">
+        <div class="subq">(1) 已知二階方陣 \(A\) 滿足 \(A\begin{bmatrix}2\\1\end{bmatrix}=\begin{bmatrix}1\\0\end{bmatrix}\) 與 \(A\begin{bmatrix}1\\1\end{bmatrix}=\begin{bmatrix}0\\1\end{bmatrix}\)，求 \(A^{-1}\) 與 \(A\)。</div>
+        <div class="subq">(2) 轉移矩陣 \(P=\begin{bmatrix}0.7&amp;0.4\\0.3&amp;0.6\end{bmatrix}\)，若初始 \(\vec{v}_0=\begin{bmatrix}1\\0\end{bmatrix}\)，求 \(\vec{v}_2\) 及長期穩態 \(\vec{\pi}\)。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 基底還原</div>\(A^{-1}\begin{bmatrix}1\\0\end{bmatrix}=\begin{bmatrix}2\\1\end{bmatrix},\; A^{-1}\begin{bmatrix}0\\1\end{bmatrix}=\begin{bmatrix}1\\1\end{bmatrix}\)，故 <strong>\(A^{-1}=\begin{bmatrix}2&amp;1\\1&amp;1\end{bmatrix}\)</strong>；反推 \(A=(A^{-1})^{-1}=\mathbf{\begin{bmatrix}1&amp;-1\\-1&amp;2\end{bmatrix}}\)。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 轉移與穩態</div>\(\vec{v}_1=\begin{bmatrix}0.7\\0.3\end{bmatrix},\; \vec{v}_2=P\vec{v}_1=\mathbf{\begin{bmatrix}0.61\\0.39\end{bmatrix}}\)。穩態由 \(0.7x+0.4y=x \Rightarrow 0.3x=0.4y\) 搭 \(x+y=1\)，得 <strong>\(\vec{\pi}=\begin{bmatrix}4/7\\3/7\end{bmatrix}\)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u6-sec-5" data-stage="exams" data-toc="歷屆真題拆解">五、精選數 B 歷屆真題步進拆解</h2>
+
+  <div class="ledger-item" id="ex-u6-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 6.1</div>
+      <span>115 學測 #11</span>
+      <span class="ledger-tag accent">角度推論</span>
+    </div>
+    <div class="ledger-body">
+      <h4>大小燈罩照射地面光線邊緣截痕比較（多選）</h4>
+      <div class="prob">大、小燈罩為同軸線、同頂點直圓錐面，大燈罩照射地面範圍大於小燈罩，邊緣分別為 \(\Gamma, \gamma\)。判別：(1) \(\Gamma\) 橢圓 \(\Rightarrow \gamma\) 拋物線；(2) \(\Gamma\) 拋物線 \(\Rightarrow \gamma\) 橢圓；(5) \(\gamma\) 雙曲線 \(\Rightarrow \Gamma\) 雙曲線。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>範圍較大代表大燈罩半頂角 \(\alpha_\Gamma &gt; \alpha_\gamma\)。設地面與軸線交角皆為同一 \(\theta\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>若 \(\Gamma\) 為拋物線則 \(\theta = \alpha_\Gamma &gt; \alpha_\gamma \implies \gamma\) 必為橢圓（(2) 對）；若 \(\gamma\) 為雙曲線則 \(\theta &lt; \alpha_\gamma &lt; \alpha_\Gamma \implies \Gamma\) 必為雙曲線（(5) 對）。選 <strong>(2, 5)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u6-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 6.2</div>
+      <span>112 學測 #7</span>
+      <span class="ledger-tag">牆壁與地板</span>
+    </div>
+    <div class="ledger-body">
+      <h4>手電筒照射垂直牆壁與地板之雙截痕判定</h4>
+      <div class="prob">手電筒光線為直圓錐，全發散夾角 \(60^\circ\)，軸線垂直牆地交界線 \(L\)。若牆壁上截痕為拋物線，則地板上的光線邊緣為何種圖形？</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>全發散角 \(60^\circ \implies\) <strong>半頂角 \(\alpha = 30^\circ\)</strong>。牆壁為拋物線 \(\implies\) 軸線與牆壁夾角 \(\beta_{\text{牆}} = 30^\circ\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>因牆壁與地板互相垂直且軸線垂直 \(L\)，軸線與地板夾角 \(\beta_{\text{地}} = 90^\circ - 30^\circ = 60^\circ\)。因 \(30^\circ &lt; 60^\circ &lt; 90^\circ\)，地板邊緣為 <strong>長短軸不相等的橢圓</strong>，選 <strong>(4)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u6-3">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 6.3</div>
+      <span>115 學測 #3</span>
+      <span class="ledger-tag accent">基底秒殺</span>
+    </div>
+    <div class="ledger-body">
+      <h4>由已知像反拼二階反方陣</h4>
+      <div class="prob">已知 \(A\begin{bmatrix}1\\1\end{bmatrix}=\begin{bmatrix}0\\1\end{bmatrix}\) 與 \(A\begin{bmatrix}1\\-1\end{bmatrix}=\begin{bmatrix}1\\0\end{bmatrix}\)，試求 \(A\) 的反方陣 \(A^{-1}\)。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>左右同乘 \(A^{-1}\) 直接反轉箭頭：\(A^{-1}\begin{bmatrix}1\\0\end{bmatrix}=\begin{bmatrix}1\\-1\end{bmatrix}\)、\(A^{-1}\begin{bmatrix}0\\1\end{bmatrix}=\begin{bmatrix}1\\1\end{bmatrix}\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>標準基底的像直接並排成兩行，故 \(A^{-1} = \mathbf{\begin{bmatrix}1&amp;1\\-1&amp;1\end{bmatrix}}\)，選 <strong>(2)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u6-sec-6" data-stage="exams" data-toc="隨堂自我檢測">六、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u6-1" data-unit="圓錐曲線">
+    <div class="quiz-tag">QUIZ 6.1 ・ 圓錐截痕判別</div>
+    <p class="q">空間中一直圓錐面的半頂角為 \(35^\circ\)。今有一不過頂點且<strong>平行於圓錐軸線</strong>的平面截此直圓錐面，所得截痕為何種圖形？</p>
+    <ol class="opts">
+      <li>圓</li>
+      <li>橢圓</li>
+      <li>拋物線</li>
+      <li data-ok>雙曲線</li>
+    </ol>
+    <div class="why">平面平行軸線時，與軸線夾角 \(\beta = 0^\circ &lt; \alpha = 35^\circ\)，必同時截過上下兩側錐面而形成雙曲線。</div>
+  </div>
+
+  <div class="quiz" id="q-u6-2" data-unit="矩陣">
+    <div class="quiz-tag">QUIZ 6.2 ・ 矩陣線性運算與行列式</div>
+    <p class="q">已知二階方陣 \(A\) 滿足 \(A\begin{bmatrix}1\\1\end{bmatrix}=\begin{bmatrix}3\\1\end{bmatrix}\) 與 \(A\begin{bmatrix}1\\-1\end{bmatrix}=\begin{bmatrix}1\\3\end{bmatrix}\)，試問 \(A\) 的行列式值 \(\det(A)\) 為何？</p>
+    <ol class="opts">
+      <li>\(-8\)</li>
+      <li data-ok>\(-4\)</li>
+      <li>\(4\)</li>
+      <li>\(8\)</li>
+    </ol>
+    <div class="why">兩式相加除以 2 得第一行 \(A\begin{bmatrix}1\\0\end{bmatrix}=\begin{bmatrix}2\\2\end{bmatrix}\)；相減除以 2 得第二行 \(A\begin{bmatrix}0\\1\end{bmatrix}=\begin{bmatrix}1\\-1\end{bmatrix}\)。故 \(A=\begin{bmatrix}2&amp;1\\2&amp;-1\end{bmatrix}\)，\(\det(A)=2(-1)-1(2)=-4\)。</div>
+  </div>
+</section>

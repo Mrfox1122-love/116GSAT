@@ -1,0 +1,290 @@
+<section class="view" id="v-exam114">
+  <div class="ed-header">
+    <div class="kicker">114 學年度學科能力測驗 ・ 數學B 考科（完整 20 題詳解）</div>
+    <h1>114 學測數學 B 歷屆考場</h1>
+    <p class="lead">本屆特色：單選第 1–6 題基本盤清楚，第 7 題考單點透視六根柱子實際高度、第 16 題考牆角三角形擋板、第 17 題考三色 LED 亮暗循環，壓軸 18–20 題結合指數型成長與正弦 UVI 模型。</p>
+  </div>
+
+  <div class="exambar">
+    <div class="timer-box">
+      <span>100 分鐘計時：</span>
+      <span class="clock" data-timer="6000">100:00</span>
+      <button type="button" class="btn primary" data-tctl>開始計時</button>
+      <button type="button" class="btn" data-trst>重設</button>
+    </div>
+    <div class="rate-stat" style="font-size:13px;font-weight:700;color:var(--ink2)">已掌握 0 題 ／ 待加強 0 題</div>
+  </div>
+
+  <div class="filter-bar">
+    <button type="button" class="fbtn on" data-filter="all">全部 20 題</button>
+    <button type="button" class="fbtn" data-filter="tier:must">只看必拿基礎</button>
+    <button type="button" class="fbtn" data-filter="tier:mid">只看穩均核心</button>
+    <button type="button" class="fbtn" data-filter="tier:hard">只看挑戰壓軸</button>
+    <button type="button" class="fbtn" data-filter="unit:三角與週期">三角與週期</button>
+    <button type="button" class="fbtn" data-filter="unit:空間概念">空間概念</button>
+  </div>
+
+  <div class="pcard ledger-item" id="e114-1" data-tier="must" data-unit="實數與絕對值">
+    <div class="ledger-meta"><div class="ledger-no">01</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">實數與絕對值</span></div>
+    <div class="ledger-body">
+      <h4>第 1 題（單選 5 分）數線兩定點距離和解個數</h4>
+      <div class="prob">數線上有一點 \(P\) 滿足 \(P\) 到 \(1\) 的距離加上 \(P\) 到 \(4\) 的距離等於 \(4\)。試問這樣的 \(P\) 有幾個？(1) 0 個　(2) 1 個　(3) 2 個　(4) 3 個　(5) 無限多個</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">官方答案 (3)</div>兩點距離為 \(|4-1|=3\)。目標和 \(4 &gt; 3\)，故在 \(1\) 左側（\(x=0.5\)）與 \(4\) 右側（\(x=4.5\)）各有 1 個點，共 <strong>2 個</strong>，選 <strong>(3)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-114-1"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e114-2" data-tier="must" data-unit="矩陣">
+    <div class="ledger-meta"><div class="ledger-no">02</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">矩陣</span></div>
+    <div class="ledger-body">
+      <h4>第 2 題（單選 5 分）\(3\times 2\) 矩陣線性組合</h4>
+      <div class="prob">設 \(A\) 為 \(3\times 2\) 階矩陣，且 \(A\begin{bmatrix}1&amp;0\\-1&amp;1\end{bmatrix}=\begin{bmatrix}4&amp;-6\\-2&amp;1\\3&amp;5\end{bmatrix}\)。若 \(A\begin{bmatrix}1\\0\end{bmatrix}=\begin{bmatrix}a\\b\\c\end{bmatrix}\)，試問 \(a+b+c\) 之值為何？(1) 0　(2) 2　(3) 4　(4) 5　(5) 8</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">官方答案 (4)</div>注意 \(\begin{bmatrix}1\\0\end{bmatrix} = \begin{bmatrix}1\\-1\end{bmatrix} + \begin{bmatrix}0\\1\end{bmatrix}\)，即為右側兩行直接相加：\(\begin{bmatrix}4-6\\-2+1\\3+5\end{bmatrix} = \begin{bmatrix}-2\\-1\\8\end{bmatrix}\)，故 \(a+b+c = -2-1+8 = \mathbf{5}\)，選 <strong>(4)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-114-2"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e114-3" data-tier="must" data-unit="指對數與成長">
+    <div class="ledger-meta"><div class="ledger-no">03</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">指對數與成長</span></div>
+    <div class="ledger-body">
+      <h4>第 3 題（單選 5 分）對數大小比較</h4>
+      <div class="prob">已知實數 \(a,b\) 滿足 \(\frac{1}{2}&lt;a&lt;1\) 及 \(1&lt;b&lt;2\)。試問下列哪個選項的值最小？(1) \(0\)　(2) \(\log a\)　(3) \(\log(a^2)\)　(4) \(\log b\)　(5) \(\frac{1}{\log b}\)</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">官方答案 (3)</div>因 \(0&lt;a&lt;1\)，故 \(\log a &lt; 0\) 且 \(\log(a^2) = 2\log a &lt; \log a &lt; 0\)；而 \(\log b &gt; 0\)。最小者為 <strong>\(\log(a^2)\)</strong>，選 <strong>(3)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-114-3"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e114-4" data-tier="mid" data-unit="機率">
+    <div class="ledger-meta"><div class="ledger-no">04</div><span class="ledger-tag">穩均</span><span class="ledger-tag">機率</span></div>
+    <div class="ledger-body">
+      <h4>第 4 題（單選 5 分）抽四次恰得三種款式機率</h4>
+      <div class="prob">抽獎活動提供四種不同款式水果公仔，每次隨機抽 1 個，抽 4 次恰抽到 3 種不同款式之機率為何？(1) \(\frac{5}{16}\)　(2) \(\frac{3}{8}\)　(3) \(\frac{1}{2}\)　(4) \(\frac{9}{16}\)　(5) \(\frac{5}{8}\)</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 選款式並排次序</div>總樣本 \(4^4 = 256\)。選 3 種款式 \(C^4_3 = 4\)，其中 1 款抽兩次（3 種選法），再排 4 次抽獎順序 \(\frac{4!}{2!1!1!} = 12\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (4)</div>機率 \(= \frac{4\times 3\times 12}{256} = \frac{144}{256} = \mathbf{\frac{9}{16}}\)，選 <strong>(4)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-114-4"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e114-5" data-tier="must" data-unit="圓錐曲線">
+    <div class="ledger-meta"><div class="ledger-no">05</div><span class="ledger-tag accent">數B必考</span><span class="ledger-tag">圓錐曲線</span></div>
+    <div class="ledger-body">
+      <h4>第 5 題（單選 5 分）平行軸線之平面截直圓錐面</h4>
+      <div class="prob">兩相交直線 \(L, M\) 夾角 \(24^\circ\)，\(M\) 繞 \(L\) 轉一圈得直圓錐面。今平面 \(E\) 與直線 \(L\) 平行，則平面 \(E\) 與此直圓錐面的截痕為何？(1) 雙曲線　(2) 拋物線　(3) 橢圓　(4) 圓　(5) 兩相交直線</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">官方答案 (1)</div>平面平行軸線 \(L\)（且題意中軸線不在平面上形成截痕雙曲線；平面與軸線交角 \(0^\circ &lt; 24^\circ\)），截上下兩側錐面得 <strong>雙曲線</strong>，選 <strong>(1)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-114-5"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e114-6" data-tier="must" data-unit="多項式與函數">
+    <div class="ledger-meta"><div class="ledger-no">06</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">多項式與函數</span></div>
+    <div class="ledger-body">
+      <h4>第 6 題（單選 5 分）代點消元比較多項式係數</h4>
+      <div class="prob">\(a(x-1)(x-3)+b(x-1)(x-4)+c(x-3)(x-4)=x^2\)，試比較 \(a,b,c\) 大小關係。(1) \(a&gt;b&gt;c\)　(2) \(a&gt;c&gt;b\)　(3) \(b&gt;c&gt;a\)　(4) \(c&gt;a&gt;b\)　(5) \(c&gt;b&gt;a\)</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">官方答案 (2)</div>代 \(x=1 \Rightarrow 6c=1\ (c=\frac{1}{6})\)；代 \(x=3 \Rightarrow -2b=9\ (b=-\frac{9}{2})\)；代 \(x=4 \Rightarrow 3a=16\ (a=\frac{16}{3})\)。故 <strong>\(a&gt;c&gt;b\)</strong>，選 <strong>(2)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-114-6"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e114-7" data-tier="mid" data-unit="空間概念">
+    <div class="ledger-meta"><div class="ledger-no">07</div><span class="ledger-tag accent">數B必考</span><span class="ledger-tag">空間概念</span></div>
+    <div class="ledger-body">
+      <h4>第 7 題（單選 5 分）單點透視柱子實際高度比較</h4>
+      <div class="prob">以地平線上一點 \(V(4,9)\) 為消失點畫六根鉛直柱子：\(A\) 底 \((0,6)\) 頂 \((0,8)\)、\(B\) 底 \((2,0)\) 頂 \((2,3)\)、\(C\) 底 \((4,3)\) 頂 \((4,6)\)、\(D\) 底 \((6,5)\) 頂 \((6,8)\)、\(E\) 底 \((8,1)\) 頂 \((8,5)\)、\(F\) 底 \((10,6)\) 頂 \((10,8)\)。已知 \(A, F\) 等高，選出實際高度最大的柱子。(1) A　(2) B　(3) C　(4) D　(5) E</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 透視高與地平線距之比</div>地平線為 \(y=9\)。實際高度正比於 \(\frac{\text{圖上柱長}}{9 - y_{\text{底}}}\)：\(A\) 為 \(\frac{2}{3}\)、\(B\) 為 \(\frac{3}{9}=\frac{1}{3}\)、\(C\) 為 \(\frac{3}{6}=\frac{1}{2}\)、\(D\) 為 \(\frac{3}{4}\)、\(E\) 為 \(\frac{4}{8}=\frac{1}{2}\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (4)</div>\(\frac{3}{4}\) 最大，故為柱子 <strong>D</strong>，選 <strong>(4)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-114-7"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e114-8" data-tier="must" data-unit="多項式與函數">
+    <div class="ledger-meta"><div class="ledger-no">08</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">多項式與函數</span></div>
+    <div class="ledger-body">
+      <h4>第 8 題（多選 5 分）三次函數對稱與平移（\(y=x^3-x\)）</h4>
+      <div class="prob">設 \(\Gamma: y = x^3 - x\)。(1) 對稱中心為原點　(2) \(x=0\) 附近近似 \(y=x\)　(3) 平移後可與 \(y=x^3+x+3\) 重合　(4) 與 \(y=x^3+x\) 對稱於 \(x\) 軸　(5) 與 \(y=-x^3+x\) 對稱於 \(y\) 軸</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 檢驗對稱與近似</div>(1) 無二次項與常數項，對稱中心為 \((0,0)\)（對）；(2) 一次近似為 \(y=-x\)（錯）；(3) 平移不可改變一次項係數 \(-1\)（錯）；(4) 對稱 \(x\) 軸得 \(y=-x^3+x\)（錯）。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (1, 5)</div>(5) 以 \(-x\) 代入得 \((-x)^3-(-x)=-x^3+x\)，確實對稱 \(y\) 軸！選 <strong>(1, 5)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-114-8"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e114-9" data-tier="mid" data-unit="平面向量">
+    <div class="ledger-meta"><div class="ledger-no">09</div><span class="ledger-tag">穩均</span><span class="ledger-tag">平面向量</span></div>
+    <div class="ledger-body">
+      <h4>第 9 題（多選 5 分）向量平行四邊形範圍判別</h4>
+      <div class="prob">原點 \(O(0,0), P(2,2)\)，且 \(\vec{OP}=\alpha\vec{OA}+\beta\vec{OB}\) 滿足 \(0\le\alpha,\beta\le 1\)。選出可能的 \(A,B\) 坐標。(1) \(A(2,-3),B(-4,3)\)　(2) \(A(3,2),B(3,4)\)　(3) \(A(3,4),B(4,-1)\)　(4) \(A(1,2),B(2,1)\)　(5) \(A(1,-1),B(1,1)\)</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 逐一求解 \((\alpha,\beta)\)</div>
+          <ul>
+            <li>(1) \(2\alpha-4\beta=2, -3\alpha+3\beta=2 \Rightarrow \alpha&lt;0\) 不合。</li>
+            <li>(2) \(\alpha=\frac{1}{3},\; \beta=\frac{1}{3}\)（合）；(3) \(\alpha=\frac{10}{19},\; \beta=\frac{2}{19}\)（合）；(4) \(\alpha=\frac{2}{3},\; \beta=\frac{2}{3}\)（合）。</li>
+            <li>(5) \(\alpha+\beta=2, -\alpha+\beta=2 \Rightarrow \alpha=0, \beta=2 &gt; 1\) 不合。</li>
+          </ul>
+        </div>
+        <div class="step ans"><div class="step-kicker">官方答案 (2, 3, 4)</div>選 <strong>(2, 3, 4)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-114-9"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e114-10" data-tier="must" data-unit="統計">
+    <div class="ledger-meta"><div class="ledger-no">10</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">統計</span></div>
+    <div class="ledger-body">
+      <h4>第 10 題（多選 5 分）平均、總和、全距與標準差推論</h4>
+      <div class="prob">甲（25次, 平均1.2秒, 標準差0.5）、乙（14次, 1.5秒, 0.3）、丙（20次, 1.7秒, 0.2）、丁（30次, 1.2秒, 0.4）。選出正確選項：(1) 丙平均最多　(2) 丁總用時最多　(3) 甲每次用時與丁相同　(4) 甲全距大於丁全距　(5) 乙不可能都在 1.4 到 1.6 秒之間</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 檢驗各統計量</div>(1) 1.7 最大（對）；(2) 總時：甲 30、乙 21、丙 34、丁 \(30\times 1.2 = 36\) 最多（對）；(3)(4) 標準差無法推單筆數值或全距大小（錯）。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (1, 2, 5)</div>(5) 若乙全在 \([1.4, 1.6]\)，則每個點離均差 \(\le 0.1\)，標準差 \(\le 0.1 &lt; 0.3\) 矛盾（對）。選 <strong>(1, 2, 5)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-114-10"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e114-11" data-tier="mid" data-unit="空間概念">
+    <div class="ledger-meta"><div class="ledger-no">11</div><span class="ledger-tag accent">數B必考</span><span class="ledger-tag">空間概念</span></div>
+    <div class="ledger-body">
+      <h4>第 11 題（多選 5 分）球面經緯度大圓最短路徑</h4>
+      <div class="prob">北緯 \(60^\circ\) 有 \(A(0^\circ), B(180^\circ)\)；北緯 \(30^\circ\) 有 \(C(0^\circ), D(180^\circ)\)；赤道有 \(E(0^\circ)\)。判別：(1) 北極到 \(A\) 等於北極到 \(B\)　(2) \(A\) 到 \(B\) 最短等於 \(C\) 到 \(D\) 最短　(3) \(A\) 到 \(E\) 最短必經 \(C\)　(4) \(C\) 到 \(D\) 最短必經北極點　(5) \(E\) 到北極與 \(C\) 到 \(D\) 最短路徑比為 \(2:3\)</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 大圓圓心角計算</div>(1) 兩者皆緯差 \(30^\circ\)（對）；(2) \(A\) 到 \(B\) 經北極為 \(60^\circ\) 弧，\(C\) 到 \(D\) 經北極為 \(120^\circ\) 弧（錯）；(3) 同經線經 \(C\)（對）；(4) 經北極 \(120^\circ &lt;\) 經南極 \(240^\circ\)（對）。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (1, 3, 4)</div>(5) 弧角比為 \(90^\circ : 120^\circ = 3:4 \neq 2:3\)（錯）。選 <strong>(1, 3, 4)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-114-11"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e114-12" data-tier="hard" data-unit="數列級數與遞迴">
+    <div class="ledger-meta"><div class="ledger-no">12</div><span class="ledger-tag">陷阱警訊</span><span class="ledger-tag">數列級數與遞迴</span></div>
+    <div class="ledger-body">
+      <h4>第 12 題（多選 5 分）固定首末項含 9 的等差數列（注意 91！）</h4>
+      <div class="prob">等差數列首項 \(1\)、末項 \(81\)，且 \(9\) 在此數列中，項數 \(n \le 100\)。(1) \(n\) 為奇數　(2) \(41\) 必在數列　(3) 公差都是整數　(4) 共 10 個數列　(5) 若 \(n\) 為 7 的倍數，則 \(n=21\)</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 求合法項數 \(n\)</div>設 \(9\) 為第 \(k+1\) 項，則 \(kd = 8\) 且 \((n-1)d = 80 \implies n-1 = 10k \implies n = 10k+1\)。由 \(n \le 100 \implies k \in \{1,2,\dots,9\}\)（共 9 個，(4) 錯；\(n=31\) 時 \(d=\frac{8}{3}\)，(3) 錯）。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (1, 2)</div>(1) \(10k+1\) 必為奇數（對）；(2) 正中間項為 \(\frac{1+81}{2} = 41\)（對）；(5) 檢查 \(n=10k+1\) 為 7 的倍數時，除了 \(n=21\)，還有 <strong>\(n=91 = 7\times 13\)</strong>！（錯！）選 <strong>(1, 2)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-114-12"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e114-13" data-tier="must" data-unit="機率">
+    <div class="ledger-meta"><div class="ledger-no">13</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">機率</span></div>
+    <div class="ledger-body">
+      <h4>第 13 題（選填 5 分）至少一個停車場有空位機率</h4>
+      <div class="prob">兩停車場互不影響，各自沒有空位的機率皆為 \(0.7\)。求至少有一個停車場有空位的機率為 \(0.\underline{\quad}\)。</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">官方答案 0.51</div>\(1 - P(\text{兩場皆無空位}) = 1 - 0.7 \times 0.7 = 1 - 0.49 = \mathbf{0.51}\)。</div>
+      </div>
+      <div class="rate" data-rate="r-114-13"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e114-14" data-tier="must" data-unit="直線與圓">
+    <div class="ledger-meta"><div class="ledger-no">14</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">直線與圓</span></div>
+    <div class="ledger-body">
+      <h4>第 14 題（選填 5 分）過原點直線平分三角形面積</h4>
+      <div class="prob">\(A(0,2), B(-1,0), C(4,0)\)。直線 \(y=mx\) 將 \(\triangle ABC\) 分成面積相等的兩部分，求 \(m\)。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 算總面積與交點高</div>\(\triangle ABC\) 底 \(\overline{BC}=5\)、高 \(2\)，總面積 \(5\)。因 \(\overline{OC}=4\)，直線交 \(\overline{AC}\) 於 \(P(t, y_P)\)，使右側 \(\triangle OPC\) 面積 \(= \frac{1}{2}\cdot 4\cdot y_P = \frac{5}{2} \implies y_P = \frac{5}{4}\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 5/6</div>\(\overline{AC}\) 方程式 \(\frac{x}{4}+\frac{y}{2}=1\)，代 \(y=\frac{5}{4}\) 得 \(x = 4(1-\frac{5}{8}) = \frac{3}{2}\)。故斜率 \(m = \frac{5/4}{3/2} = \mathbf{\frac{5}{6}}\)。</div>
+      </div>
+      <div class="rate" data-rate="r-114-14"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e114-15" data-tier="must" data-unit="排列組合">
+    <div class="ledger-meta"><div class="ledger-no">15</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">排列組合</span></div>
+    <div class="ledger-body">
+      <h4>第 15 題（選填 5 分）新進員工分派方法數</h4>
+      <div class="prob">8 名新進員工含 2 翻譯、3 工程師、3 助理，分派至研發、測試兩部門各 4 人，每部各含 1 翻譯與至少 1 工程師，共有幾種分法？</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 分類計算</div>2 翻譯分兩部：\(2! = 2\) 種。每部剩 3 個名額分給 3 工程師＋3 助理，各部至少 1 工程師只能「2 工 1 助」對「1 工 2 助」或對調：\(2\times (C^3_2\cdot C^3_1) = 18\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 36</div>總計 \(2 \times 18 = \mathbf{36}\) 種。</div>
+      </div>
+      <div class="rate" data-rate="r-114-15"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e114-16" data-tier="mid" data-unit="空間概念">
+    <div class="ledger-meta"><div class="ledger-no">16</div><span class="ledger-tag">穩均</span><span class="ledger-tag">空間概念</span></div>
+    <div class="ledger-body">
+      <h4>第 16 題（選填 5 分）牆角三角形擋板正切值</h4>
+      <div class="prob">牆角 \(O\) 三面兩兩垂直，頂點 \(A,B,C\) 落在三軸上距 \(O\) 分別為 \(20, 20, 10\) 公分，求 \(\tan\angle CAB\)。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 設空間座標並取底邊中點</div>設 \(A(20,0,0), B(0,20,0), C(0,0,10)\)。因 \(\overline{AC}=\overline{BC}\)，取 \(\overline{AB}\) 中點 \(M(10,10,0)\)，則 \(\overline{CM}\perp\overline{AB}\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 √6/2</div>\(\overline{AM}=10\sqrt{2}\)，\(\overline{CM}=\sqrt{10^2+10^2+10^2}=10\sqrt{3}\)，故 \(\tan\angle CAB = \frac{10\sqrt{3}}{10\sqrt{2}} = \mathbf{\frac{\sqrt{6}}{2}}\)。</div>
+      </div>
+      <div class="rate" data-rate="r-114-16"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e114-17" data-tier="hard" data-unit="三角與週期">
+    <div class="ledger-meta"><div class="ledger-no">17</div><span class="ledger-tag">週期同餘</span><span class="ledger-tag">三角與週期</span></div>
+    <div class="ledger-body">
+      <h4>第 17 題（選填 5 分）三色 LED 同時循環面板恆亮</h4>
+      <div class="prob">紅燈「亮3暗1亮2」（週期6）；綠燈「亮6暗2」（週期8）；藍燈「亮 \(k\) 暗 \(15-k\)」（週期15）。同時開始循環且面板一直有燈亮著，求正整數 \(k\) 最小值。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 找紅綠同時暗的週期</div>在週期 \(\mathrm{lcm}(6,8)=24\) 秒內，紅暗於 \([3,4),[9,10),[15,16),[21,22)\)，綠暗於 \([6,8),[14,16),[22,24)\)，兩者同時暗僅在 \([15, 16) \pmod{24}\)！</div>
+        <div class="step ans"><div class="step-kicker">官方答案 13</div>把 \(15+24m\) 換算除以 \(15\) 的餘數，得 \(9m \pmod{15}\)，涵蓋 \([0,1), [3,4), [6,7), [9,10), [12,13)\)。藍燈從 \(0\) 亮到 \(k\) 秒須全部蓋住，故 \(k \ge \mathbf{13}\)。</div>
+      </div>
+      <div class="rate" data-rate="r-114-17"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="ed-block emphasis" style="margin-top:24px">
+    <div class="block-label">MIXED SET ・ 第貳部分混合題 18–20（共 15 分，UVI 紫外線模型）</div>
+    一單位 UVI 相當於每平方公尺 \(100\) 焦耳的能量。
+  </div>
+
+  <div class="pcard ledger-item" id="e114-18" data-tier="must" data-unit="指對數與成長">
+    <div class="ledger-meta"><div class="ledger-no">18</div><span class="ledger-tag accent">必拿 3 分</span><span class="ledger-tag">指對數與成長</span></div>
+    <div class="ledger-body">
+      <h4>第 18 題（單選 3 分）海拔指數型成長 UVI</h4>
+      <div class="prob">高度每上升 300 公尺 UVI 增加 \(4\%\)。地平面接收每平方公尺 400 焦耳，問離地 4500 公尺高山上 UVI 為何？(1) \(4(1+0.04\times 15)\)　(2) \(4(1+0.04^{15})\)　(3) \(4(1+0.04)^{15}\)　(4) \(4\times 100(1+0.04)^{15}\)　(5) \(4\times 100(1+0.04^{45})\)</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">官方答案 (3)</div>地平面 UVI \(= 400\div 100 = 4\)；上升 \(4500\div 300 = 15\) 個單位高度，故為 <strong>\(4(1+0.04)^{15}\)</strong>，選 <strong>(3)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-114-18"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e114-19" data-tier="mid" data-unit="三角與週期">
+    <div class="ledger-meta"><div class="ledger-no">19</div><span class="ledger-tag">非選 6 分</span><span class="ledger-tag">三角與週期</span></div>
+    <div class="ledger-body">
+      <h4>第 19 題（非選 6 分）求正弦 UVI 模型參數 \(a, b\)</h4>
+      <div class="prob">日照 12 小時，日出後 \(x\) 小時（\(0\le x\le 12\)）UVI 為 \(f(x)=a\sin(bx)\)（\(a,b&gt;0\)），日照時為正、\(f(0)=f(12)=0\)，且日出後 2 小時 UVI 為 4。求 \(a,b\)。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">評分要點 1 (3 分) · 列條件求 b</div>因 \(0&lt;x&lt;12\) 時恆正且 \(f(12)=0\)，得 \(12b = \pi \implies \mathbf{b = \frac{\pi}{12}}\)。</div>
+        <div class="step ans"><div class="step-kicker">評分要點 2 (3 分) · 代 x=2 求 a</div>\(f(2) = a\sin\left(\frac{2\pi}{12}\right) = a\sin\left(\frac{\pi}{6}\right) = 4 \implies \mathbf{a = 8}\)。</div>
+      </div>
+      <div class="rate" data-rate="r-114-19"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e114-20" data-tier="mid" data-unit="三角與週期">
+    <div class="ledger-meta"><div class="ledger-no">20</div><span class="ledger-tag">非選 6 分</span><span class="ledger-tag">三角與週期</span></div>
+    <div class="ledger-body">
+      <h4>第 20 題（非選 6 分）UVI 日光浴可行時間範圍</h4>
+      <div class="prob">承 19 題，某人要在 UVI 介於 \(4\sqrt{2}\) 與 \(4\sqrt{3}\) 之間（含）時做日光浴，求時間 \(t\) 的最大可能範圍。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">評分要點 1 (3 分) · 化簡三角不等式</div>\(4\sqrt{2} \le 8\sin\left(\frac{\pi t}{12}\right) \le 4\sqrt{3} \implies \frac{\sqrt{2}}{2} \le \sin\left(\frac{\pi t}{12}\right) \le \frac{\sqrt{3}}{2}\)。</div>
+        <div class="step ans"><div class="step-kicker">評分要點 2 (3 分) · 解兩區間</div>\(\frac{\pi}{4} \le \frac{\pi t}{12} \le \frac{\pi}{3}\) 或 \(\frac{2\pi}{3} \le \frac{\pi t}{12} \le \frac{3\pi}{4}\)，得 <strong>\(3\le t\le 4\) 及 \(8\le t\le 9\)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-114-20"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+</section>

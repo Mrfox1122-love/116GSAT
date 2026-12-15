@@ -1,0 +1,282 @@
+<section class="view" id="v-exam113">
+  <div class="ed-header">
+    <div class="kicker">113 學年度學科能力測驗 ・ 數學B 考科（完整 20 題詳解）</div>
+    <h1>113 學測數學 B 歷屆考場</h1>
+    <p class="lead">本屆特色：第 1、2、4 題非常親民，第 6 題考樓層燈飾相似比、第 11 題考碳排年均成長率（幾何平均）、第 16 題考空間球面大圓劣弧，壓軸 18–20 題則是「截角長方體與直角四面體」。</p>
+  </div>
+
+  <div class="exambar">
+    <div class="timer-box">
+      <span>100 分鐘計時：</span>
+      <span class="clock" data-timer="6000">100:00</span>
+      <button type="button" class="btn primary" data-tctl>開始計時</button>
+      <button type="button" class="btn" data-trst>重設</button>
+    </div>
+    <div class="rate-stat" style="font-size:13px;font-weight:700;color:var(--ink2)">已掌握 0 題 ／ 待加強 0 題</div>
+  </div>
+
+  <div class="filter-bar">
+    <button type="button" class="fbtn on" data-filter="all">全部 20 題</button>
+    <button type="button" class="fbtn" data-filter="tier:must">只看必拿基礎</button>
+    <button type="button" class="fbtn" data-filter="tier:mid">只看穩均核心</button>
+    <button type="button" class="fbtn" data-filter="tier:hard">只看挑戰壓軸</button>
+    <button type="button" class="fbtn" data-filter="unit:空間概念">空間概念</button>
+    <button type="button" class="fbtn" data-filter="unit:平面向量">平面向量</button>
+  </div>
+
+  <div class="pcard ledger-item" id="e113-1" data-tier="must" data-unit="統計">
+    <div class="ledger-meta"><div class="ledger-no">01</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">統計</span></div>
+    <div class="ledger-body">
+      <h4>第 1 題（單選 5 分）遊戲寶石第 90 百分位數</h4>
+      <div class="prob">210 位玩家持有寶石，持 1 顆有 1 位、2 顆有 2 位……依此類推至 20 顆有 20 位。求第 90 百分位數。(1) 16　(2) 17　(3) 18　(4) 19　(5) 20</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">官方答案 (4)</div>\(210\times 0.9 = 189\)（整數），取第 189 與 190 筆平均。累計至 18 顆共 \(\frac{18\times 19}{2}=171\) 人，至 19 顆共 \(190\) 人，第 189、190 位皆為 <strong>19</strong>，選 <strong>(4)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-113-1"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e113-2" data-tier="must" data-unit="指對數與成長">
+    <div class="ledger-meta"><div class="ledger-no">02</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">指對數與成長</span></div>
+    <div class="ledger-body">
+      <h4>第 2 題（單選 5 分）對數逐層範圍判定</h4>
+      <div class="prob">已知 \(1&lt;a&lt;10\)，\(b=\log a\)，\(c=\log b\)，選出正確順序。(1) \(c&lt;0&lt;b&lt;1\)　(2) \(0&lt;c&lt;1&lt;b\)　(3) \(0&lt;c&lt;b&lt;1\)　(4) \(1&lt;c&lt;b\)　(5) \(c&lt;b&lt;0\)</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">官方答案 (1)</div>\(1&lt;a&lt;10 \implies 0&lt;\log a&lt;1 \implies 0&lt;b&lt;1 \implies c=\log b &lt; 0\)。故 <strong>\(c&lt;0&lt;b&lt;1\)</strong>，選 <strong>(1)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-113-2"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e113-3" data-tier="must" data-unit="直線與圓">
+    <div class="ledger-meta"><div class="ledger-no">03</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">直線與圓</span></div>
+    <div class="ledger-body">
+      <h4>第 3 題（單選 5 分）射擊遊戲避開兩面牆之視線直線</h4>
+      <div class="prob">目標 \(P(12,10)\)，牆面為線段 \(\overline{AB}: A(10,5)\text{–}B(15,5)\) 與 \(\overline{CD}: C(0,6)\text{–}D(9,6)\)。問玩家在下列哪一點 \(Q\) 可直線射擊 \(P\) 不被兩牆阻擋？(1) \((6,3)\)　(2) \((7,3)\)　(3) \((8,5)\)　(4) \((9,1)\)　(5) \((9,2)\)</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 求合法斜率夾縫</div>\(m_{PD} = \frac{10-6}{12-9}=\frac{4}{3}\)，\(m_{PA} = \frac{10-5}{12-10}=\frac{5}{2}\)。射線必須穿過 \(D\) 與 \(A\) 之間，即斜率滿足 \(\frac{4}{3} &lt; m_{PQ} &lt; \frac{5}{2}\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (2)</div>計算各點斜率：(1) \(7/6\) 過小；(2) \((7,3)\): \(\frac{10-3}{12-7} = \frac{7}{5} = 1.4 \in (1.33, 2.5)\) 合法！選 <strong>(2)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-113-3"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e113-4" data-tier="must" data-unit="平面向量">
+    <div class="ledger-meta"><div class="ledger-no">04</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">平面向量</span></div>
+    <div class="ledger-body">
+      <h4>第 4 題（單選 5 分）單位正方形內向量和最大值</h4>
+      <div class="prob">向量 \(\vec{v}=(-2,3)\)，兩點 \(A,B\) 坐標均在 \([0,1]^2\) 內，求 \(|\vec{v}+\vec{AB}|\) 最大值。(1) \(\sqrt{13}\)　(2) \(\sqrt{17}\)　(3) \(3\sqrt{2}\)　(4) \(5\)　(5) \(\sqrt{2}+\sqrt{13}\)</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">官方答案 (4)</div>\(\vec{AB}\) 兩分量均在 \([-1,1]\)，為推遠長度，取 \(\vec{AB}=(-1,1)\)（令 \(A(1,0), B(0,1)\)），則 \(\vec{v}+\vec{AB}=(-3,4)\)，長度為 \(\sqrt{(-3)^2+4^2}=\mathbf{5}\)，選 <strong>(4)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-113-4"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e113-5" data-tier="must" data-unit="多項式與函數">
+    <div class="ledger-meta"><div class="ledger-no">05</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">多項式與函數</span></div>
+    <div class="ledger-body">
+      <h4>第 5 題（單選 5 分）對稱二次函數區間極值比</h4>
+      <div class="prob">二次函數 \(f(x)=x^2+bx+c\) 滿足 \(f(x-2)=f(-x-2)\)，且 \(-3\le x\le 1\) 時最大值為最小值的 \(4\) 倍，求 \(f(x)\) 最小值。(1) 0　(2) \(\frac{5}{3}\)　(3) 3　(4) 4　(5) 6</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 找對稱軸與頂點</div>兩輸入平均 \(\frac{(x-2)+(-x-2)}{2} = -2\) 為對稱軸，故 \(f(x)=(x+2)^2+k\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (3)</div>區間 \([-3,1]\) 含對稱軸 \(x=-2\)（最小值 \(k\)），最遠端點 \(x=1\) 得最大值 \(3^2+k = k+9\)。由 \(k+9 = 4k \implies k = \mathbf{3}\)，選 <strong>(3)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-113-5"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e113-6" data-tier="mid" data-unit="空間概念">
+    <div class="ledger-meta"><div class="ledger-no">06</div><span class="ledger-tag">穩均</span><span class="ledger-tag">空間概念</span></div>
+    <div class="ledger-body">
+      <h4>第 6 題（單選 5 分）大樓聖誕樹燈飾相似三角形比例</h4>
+      <div class="prob">從五樓外牆 \(P\) 分別向四樓兩端 \(A,B\)、三樓 \(C,D\)、二樓 \(E,F\) 拉燈泡成等腰三角形。每層樓等高、樓地板等長。已知五樓地板在 \(\triangle PAB\) 內截出長度為樓地板長的 \(\frac{1}{3}\)，問五樓地板在 \(\triangle PEF\) 內截出幾分之幾？(1) \(\frac{1}{7}\)　(2) \(\frac{1}{6}\)　(3) \(\frac{1}{5}\)　(4) \(\frac{2}{9}\)　(5) \(\frac{1}{4}\)</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 設層高 1 求 \(P\) 離五樓地板高度 \(h\)</div>由五樓截 \(\triangle PAB\)（底在四樓距 \(P\) 為 \(h+1\)）：\(\frac{h}{h+1} = \frac{1}{3} \implies h = \frac{1}{2}\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (1)</div>\(\triangle PEF\) 底在二樓（距 \(P\) 為 \(h+3 = \frac{7}{2}\)），截出比例為 \(\frac{1/2}{7/2} = \mathbf{\frac{1}{7}}\)，選 <strong>(1)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-113-6"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e113-7" data-tier="mid" data-unit="統計">
+    <div class="ledger-meta"><div class="ledger-no">07</div><span class="ledger-tag">穩均</span><span class="ledger-tag">統計</span></div>
+    <div class="ledger-body">
+      <h4>第 7 題（單選 5 分）東西兩區每日最高溫極大值統計推論</h4>
+      <div class="prob">30 天內東區 \([18,24),[24,30),[30,36),[36,\infty)\) 各 \((0,11,14,5)\) 天；西區為 \((3,12,15,0)\) 天。城市每日最高溫取兩區較大者，分布為 \((A,B,C,D)\) 天，選出可能選項。(1) \((0,15,15,0)\)　(2) \((3,12,15,5)\)　(3) \((0,9,16,5)\)　(4) \((3,7,15,5)\)　(5) \((0,12,13,5)\)</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 上下界限定與配對</div>東區 0 天在 \([18,24)\) 故 \(A=0\)；東區 5 天 \(\ge 36\) 故 \(D=5\)。比較僅剩 (3) 與 (5)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (3)</div>東區在 \([30,36)\) 就有 14 天，取最大值後只會被西區蓋到不低於 30 度的區間（且西區最高不超過 36），因此 \(C\) 至少要 \(14\) 天！\(13&lt;14\) 不合，選 <strong>(3)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-113-7"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e113-8" data-tier="must" data-unit="數列級數與遞迴">
+    <div class="ledger-meta"><div class="ledger-no">08</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">數列級數與遞迴</span></div>
+    <div class="ledger-body">
+      <h4>第 8 題（多選 5 分）等比數列變換判別</h4>
+      <div class="prob">正實數 \(a&lt;b&lt;c&lt;d&lt;e\) 成等比數列，選出仍為等比數列的選項。(1) \(a,-b,c,-d,e\)　(2) \(e,d,c,b,a\)　(3) \(\log a,\dots,\log e\)　(4) \(3^a,\dots,3^e\)　(5) \(abc,bcd,cde\)</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">官方答案 (1, 2, 5)</div>(1) 公比 \(-r\)（對）；(2) 公比 \(1/r\)（對）；(3) 變等差（錯）；(4) 指數無等差（錯）；(5) 相鄰項比 \(\frac{bcd}{abc}=\frac{d}{a}=r^3\) 且 \(\frac{cde}{bcd}=\frac{e}{b}=r^3\)（對）。選 <strong>(1, 2, 5)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-113-8"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e113-9" data-tier="hard" data-unit="多項式與函數">
+    <div class="ledger-meta"><div class="ledger-no">09</div><span class="ledger-tag">陷阱警訊</span><span class="ledger-tag">多項式與函數</span></div>
+    <div class="ledger-body">
+      <h4>第 9 題（多選 5 分）商式固定下可能之原多項式</h4>
+      <div class="prob">\(f(x)\) 除以 \(x^2+5x+1\) 得商式 \(x^3+7x^2+x+3\)，選出可能為 \(f(x)\) 的選項。(1) \(2(x^3+7x^2+x+3)(x^2+5x+1)\)　(2) \((x^3+7x^2+x+3)(x^2+5x+1)-x\)　(3) \((x^3+7x^2+x+3)(x^2+5x+1)+x^2\)　(4) \((x^3+7x^2+x+4)(x^2+5x+1)-x\)　(5) \((x^3+7x^2+x+4)(x^2+5x+1)-x^2\)</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 檢驗餘式次數嚴格小於 2</div>除式為二次式，故與 \((x^3+7x^2+x+3)(x^2+5x+1)\) 相減後剩下的部分必須是次數 \(\le 1\) 的多項式！</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (2, 5)</div>(1) 商加倍（錯）；(2) 餘式 \(-x\)（對）；(3) 餘式 \(x^2\)（錯）；(4) 多出 \((x^2+5x+1)-x\) 為二次（錯）；(5) 多出 \((x^2+5x+1)-x^2 = 5x+1\) 為一次式（對！）。選 <strong>(2, 5)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-113-9"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e113-10" data-tier="mid" data-unit="三角與週期">
+    <div class="ledger-meta"><div class="ledger-no">10</div><span class="ledger-tag">穩均</span><span class="ledger-tag">三角與週期</span></div>
+    <div class="ledger-body">
+      <h4>第 10 題（多選 5 分）直線軌道兩光點來回反彈週期</h4>
+      <div class="prob">120 公分軌道，兩端相向出發：\(A\) 每秒 5 公分，\(B\) 每秒 10 公分，碰端點反向。(1) 首次相遇距一端 40 公分　(2) \(A\) 週期為 24 秒　(3) \(A\) 回起點時 \(B\) 也在起點　(4) 第二次相遇在其中一端點　(5) 軌道上共有 3 個不同相遇位置</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 計算來回週期與相遇時間</div>\(A\) 來回一趟 \(240/5=48\) 秒（(2) 錯）；48 秒時 \(B\) 走 \(480=2\times 240\) 也在起點（(3) 對）。首次相遇 \(t=120/15=8\) 秒，\(A\) 走 40 公分（(1) 對）。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (1, 3, 4)</div>第二次相遇共走 3 趟 \(t=360/15=24\) 秒，\(A\) 走 120 恰好在 \(B\) 端點（(4) 對）。第三次相遇 \(t=40\) 秒，\(A\) 走 200 即回折至距起點 40 公分，只有 40 與 120 共 2 個位置（(5) 錯）。選 <strong>(1, 3, 4)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-113-10"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e113-11" data-tier="mid" data-unit="指對數與成長">
+    <div class="ledger-meta"><div class="ledger-no">11</div><span class="ledger-tag accent">數B經典</span><span class="ledger-tag">指對數與成長</span></div>
+    <div class="ledger-body">
+      <h4>第 11 題（多選 5 分）減碳五年總量與年均成長率</h4>
+      <div class="prob">第 1 年 \(X\) 降至第 5 年 \(Y=(1-0.05)^4 X\)，第 2 至 5 年年成長率依序為 \(-0.07, p, q, r\)，第 2 年排放 \(A\)。(1) \(A=0.93X\)　(2) \(Y\le 0.8X\)　(3) \(\frac{-0.07+p+q+r}{4}=-0.05\)　(4) \(\sqrt[4]{Y/X}-1=-0.05\)　(5) \(0.93(1+p)(1+q)(1+r)=(0.95)^4\)</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">官方答案 (1, 4, 5)</div>(1) \(A=0.93X\) 對；(2) \(0.95^4\approx 0.8145 &gt; 0.8\) 錯；(3) 不可用算術平均（錯）；(4) 與 (5) 正確反映幾何平均倍率 \((1-0.07)(1+p)(1+q)(1+r)=(0.95)^4\)。選 <strong>(1, 4, 5)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-113-11"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e113-12" data-tier="hard" data-unit="機率">
+    <div class="ledger-meta"><div class="ledger-no">12</div><span class="ledger-tag">對稱與不變量</span><span class="ledger-tag">機率</span></div>
+    <div class="ledger-body">
+      <h4>第 12 題（多選 5 分）\(2\times 2\) 棋盤機器人隨機漫步</h4>
+      <div class="prob">\(2\times 2\) 棋盤依序為 \(A\)(左上)、\(B\)(右上)、\(C\)(左下)、\(D\)(右下)。初始在 \(A\)，每次等機率選上下左右一格（撞牆停原地）。\(n\) 次後停在 \(A,B,C,D\) 機率為 \(a_n,b_n,c_n,d_n\)。(1) \(b_1=\frac{1}{4}\)　(2) \(b_2=\frac{1}{8}\)　(3) \(a_2+d_2=\frac{3}{4}\)　(4) \(b_{99}=c_{99}\)　(5) \(a_{100}+d_{100}&gt;\frac{1}{2}\)</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 二分對稱不變量</div>每步留在原地（兩面撞牆）機率為 \(\frac{1}{2}\)，跨到對角組 \(\{A,D\}\leftrightarrow\{B,C\}\) 機率亦為 \(\frac{1}{2}\)！因此對所有 \(n\ge 1\) 恆有 \(a_n+d_n = \frac{1}{2}\) 且 \(b_n+c_n=\frac{1}{2}\)！</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (1, 4)</div>(1) \(b_1=\frac{1}{4}\) 對；由對稱 \(b_n=c_n\) 恆成立（(4) 對）故 \(b_2=\frac{1}{4}\)（(2) 錯）；(3) 與 (5) 恆等於 \(\frac{1}{2}\) 皆錯。選 <strong>(1, 4)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-113-12"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e113-13" data-tier="must" data-unit="矩陣">
+    <div class="ledger-meta"><div class="ledger-no">13</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">矩陣</span></div>
+    <div class="ledger-body">
+      <h4>第 13 題（選填 5 分）矩陣線性運算</h4>
+      <div class="prob">已知 \(\begin{bmatrix}1&amp;-1\\3&amp;-2\end{bmatrix}\begin{bmatrix}a\\b\end{bmatrix}=\begin{bmatrix}1\\0\end{bmatrix}\)，若 \(\begin{bmatrix}1&amp;-1\\3&amp;-2\end{bmatrix}\begin{bmatrix}2a+1\\2b+1\end{bmatrix}=\begin{bmatrix}c\\d\end{bmatrix}\)，求 \(c-3d\)。</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">官方答案 -1</div>拆開為 \(2\begin{bmatrix}1\\0\end{bmatrix} + \begin{bmatrix}1&amp;-1\\3&amp;-2\end{bmatrix}\begin{bmatrix}1\\1\end{bmatrix} = \begin{bmatrix}2\\0\end{bmatrix}+\begin{bmatrix}0\\1\end{bmatrix}=\begin{bmatrix}2\\1\end{bmatrix}\)，故 \(c-3d = 2 - 3(1) = \mathbf{-1}\)。</div>
+      </div>
+      <div class="rate" data-rate="r-113-13"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e113-14" data-tier="must" data-unit="機率">
+    <div class="ledger-meta"><div class="ledger-no">14</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">機率</span></div>
+    <div class="ledger-body">
+      <h4>第 14 題（選填 5 分）報考數 A 與數 B 文氏圖比例</h4>
+      <div class="prob">全校高三學生皆報考數 A 或數 B，只報考數 A 占全體 \(\frac{3}{10}\)；報考數 A 中有 \(\frac{5}{8}\) 也報數 B。求只報考數 B 在所有報考數 B 中所占比例。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 還原各區比例</div>報 A 中「只報 A」占 \(1-\frac{5}{8}=\frac{3}{8}\)，故全體報 A \(= \frac{3/10}{3/8} = \frac{8}{10}\)。兩科皆報 \(= \frac{5}{10}\)，只報 B \(= 1-\frac{8}{10}=\frac{2}{10}\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 2/7</div>全體報 B \(= \frac{5}{10}+\frac{2}{10}=\frac{7}{10}\)，所求比例為 \(\frac{2/10}{7/10} = \mathbf{\frac{2}{7}}\)。</div>
+      </div>
+      <div class="rate" data-rate="r-113-14"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e113-15" data-tier="must" data-unit="平面向量">
+    <div class="ledger-meta"><div class="ledger-no">15</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">平面向量</span></div>
+    <div class="ledger-body">
+      <h4>第 15 題（選填 5 分）向量線性拆解</h4>
+      <div class="prob">\(P_1, P_2, Q_1, Q_2, R\) 相異，且 \(\vec{P_1 R}=4\vec{P_1 Q_1},\; \vec{P_2 R}=7\vec{P_2 Q_2}\)，則 \(\vec{Q_1 Q_2} = \underline{\;\;}\vec{P_1 Q_1} + \underline{\;\;}\vec{P_2 Q_2}\)。</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">官方答案 3 , -6</div>\(\vec{Q_1 Q_2} = \vec{Q_1 P_1} + \vec{P_1 R} + \vec{R P_2} + \vec{P_2 Q_2} = -\vec{P_1 Q_1} + 4\vec{P_1 Q_1} - 7\vec{P_2 Q_2} + \vec{P_2 Q_2} = \mathbf{3}\vec{P_1 Q_1} \mathbf{- 6}\vec{P_2 Q_2}\)。</div>
+      </div>
+      <div class="rate" data-rate="r-113-15"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e113-16" data-tier="mid" data-unit="空間概念">
+    <div class="ledger-meta"><div class="ledger-no">16</div><span class="ledger-tag accent">數B必考</span><span class="ledger-tag">空間概念</span></div>
+    <div class="ledger-body">
+      <h4>第 16 題（選填 5 分）球面空間坐標大圓劣弧長</h4>
+      <div class="prob">球心 \(O(0,0,0)\)、北極 \(N(0,0,2)\)。球面上點 \(A(\frac{\sqrt{3}}{2},\frac{1}{2},\sqrt{3})\)，赤道上距 \(A\) 最遠的點為 \(P\)，求過 \(A,P\) 大圓上這兩點的劣弧長。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 找赤道最遠點 P</div>半徑 \(R=2\)。\(A\) 在赤道投影方向為 \((\frac{\sqrt{3}}{2},\frac{1}{2},0)\)，最遠處即反方向赤道點 \(P(-\sqrt{3}, -1, 0)\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 4π/3</div>\(\cos\angle AOP = \frac{\vec{OA}\cdot\vec{OP}}{2\cdot 2} = \frac{-3/2 - 1/2}{4} = -\frac{1}{2} \implies \angle AOP = \frac{2\pi}{3}\)。劣弧長 \(= 2\cdot\frac{2\pi}{3} = \mathbf{\frac{4\pi}{3}}\)。</div>
+      </div>
+      <div class="rate" data-rate="r-113-16"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e113-17" data-tier="mid" data-unit="排列組合">
+    <div class="ledger-meta"><div class="ledger-no">17</div><span class="ledger-tag">穩均</span><span class="ledger-tag">排列組合</span></div>
+    <div class="ledger-body">
+      <h4>第 17 題（選填 5 分）圓周 12 等分點之等差內角三角形</h4>
+      <div class="prob">圓周 12 等分點任取 3 點成三角形，三個內角由小到大成等差數列的三角形共有幾個？</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 等價轉化為 60° 內角</div>三內角等差 \(\iff\) 中間角為 \(60^\circ\) \(\iff\) 有對邊圓心角 \(120^\circ\)（兩點相隔 4 格）。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 76</div>固定 12 條相隔 4 格底邊，每條可選長弧上 \(7\) 個頂點（\(12\times 7=84\)），扣掉 4 個正三角形各被多算 2 次：\(84 - 8 = \mathbf{76}\) 個。</div>
+      </div>
+      <div class="rate" data-rate="r-113-17"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="ed-block emphasis" style="margin-top:24px">
+    <div class="block-label">MIXED SET ・ 第貳部分混合題 18–20（共 15 分，截角長方體與四面體）</div>
+    長方體石塊截去八個角（截面通過三鄰邊中點）。其中頂點 \(A\) 所在面邊中點 \(B,E,F,D\)，且 \(\overline{BC}=8,\; \overline{BD}=\overline{DC}=9\)。
+  </div>
+
+  <div class="pcard ledger-item" id="e113-18" data-tier="must" data-unit="空間概念">
+    <div class="ledger-meta"><div class="ledger-no">18</div><span class="ledger-tag accent">必拿 3 分</span><span class="ledger-tag">空間概念</span></div>
+    <div class="ledger-body">
+      <h4>第 18 題（單選 3 分）截角後多面體面數</h4>
+      <div class="prob">截角後的石塊為幾面體？(1) 八面體　(2) 十面體　(3) 十二面體　(4) 十四面體　(5) 十六面體</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">官方答案 (4)</div>原本 6 個矩形面 ＋ 截去 8 個角新增 8 個三角形截面 \(= \mathbf{14}\) 面體，選 <strong>(4)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-113-18"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e113-19" data-tier="must" data-unit="空間概念">
+    <div class="ledger-meta"><div class="ledger-no">19</div><span class="ledger-tag accent">必拿 4 分</span><span class="ledger-tag">空間概念</span></div>
+    <div class="ledger-body">
+      <h4>第 19 題（非選 4 分）等腰三角形 BCD 面積</h4>
+      <div class="prob">試求 \(\triangle BCD\) 的面積。</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">官方答案 4√65</div>取 \(\overline{BC}\) 中點 \(P\)，高 \(\overline{DP}=\sqrt{9^2-4^2}=\sqrt{65}\)，面積 \(= \frac{1}{2}\times 8\times\sqrt{65} = \mathbf{4\sqrt{65}}\)。</div>
+      </div>
+      <div class="rate" data-rate="r-113-19"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e113-20" data-tier="mid" data-unit="空間概念">
+    <div class="ledger-meta"><div class="ledger-no">20</div><span class="ledger-tag">非選 8 分</span><span class="ledger-tag">空間概念</span></div>
+    <div class="ledger-body">
+      <h4>第 20 題（非選 8 分）邊長 AD、體積與底面高</h4>
+      <div class="prob">試求 \(\overline{AD}\) 的長度與四面體 \(ABCD\) 的體積，並求此四面體以 \(\triangle BCD\) 為底面時頂點 \(A\) 到底面的高度。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">評分要點 1 (4 分) · 求 AD 與體積</div>由長方體垂直性質及對稱性 \(\overline{AB}=\overline{AC}=4\sqrt{2}\)，故 \(\overline{AD}=\sqrt{9^2-(4\sqrt{2})^2} = \mathbf{7}\)。以 \(A\) 為牆角頂點算體積：\(V = \frac{1}{3}(\frac{1}{2}\cdot 4\sqrt{2}\cdot 4\sqrt{2})\cdot 7 = \mathbf{\frac{112}{3}}\)。</div>
+        <div class="step ans"><div class="step-kicker">評分要點 2 (4 分) · 反推底面高度</div>利用 \(V = \frac{1}{3}\cdot\triangle BCD\cdot h \implies h = \frac{112}{4\sqrt{65}} = \mathbf{\frac{28\sqrt{65}}{65}}\)。</div>
+      </div>
+      <div class="rate" data-rate="r-113-20"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+</section>

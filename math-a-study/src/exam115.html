@@ -1,0 +1,409 @@
+<section class="view" id="v-exam115">
+  <div class="ed-header">
+    <div class="kicker">115 學年度學科能力測驗 ・ 數學A 考科（完整 20 題詳解）</div>
+    <h1>115 學測數學 A 歷屆考場</h1>
+    <p class="lead">本屆特色：單選第 1–5 題與選填 13、15 屬於基本概念必拿分；混合題 18–20 壓軸考「空間平行六面體外積與距離」，拆步可拿大量部分給分。</p>
+  </div>
+
+  <div class="exambar">
+    <div class="timer-box">
+      <span>100 分鐘計時：</span>
+      <span class="clock" data-timer="6000">100:00</span>
+      <button type="button" class="btn primary" data-tctl>開始計時</button>
+      <button type="button" class="btn" data-trst>重設</button>
+    </div>
+    <div class="rate-stat" style="font-size:13px;font-weight:700;color:var(--ink2)">已掌握 0 題 ／ 待加強 0 題</div>
+  </div>
+
+  <div class="filter-bar">
+    <button type="button" class="fbtn on" data-filter="all">全部 20 題</button>
+    <button type="button" class="fbtn" data-filter="tier:must">只看必拿基礎</button>
+    <button type="button" class="fbtn" data-filter="tier:mid">只看穩均核心</button>
+    <button type="button" class="fbtn" data-filter="tier:hard">只看挑戰壓軸</button>
+    <button type="button" class="fbtn" data-filter="unit:空間向量">空間向量</button>
+    <button type="button" class="fbtn" data-filter="unit:直線與圓">直線與圓</button>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-1" data-tier="must" data-unit="機率">
+    <div class="ledger-meta">
+      <div class="ledger-no">01</div>
+      <span class="ledger-tag accent">必拿</span>
+      <span class="ledger-tag">機率</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 1 題（單選 5 分）抽籤獎金期望值</h4>
+    <div class="prob">財神廟抽兩次籤，每次出現「吉」、「祥」機率皆為 \(\frac{1}{3}\)。兩次都抽得「吉」得 180 元；兩次都抽得「祥」得 90 元；其餘無獎金。求期望值。(1) 20　(2) 30　(3) 45　(4) 60　(5) 90</div>
+    <details class="hint"><summary>看思路提示</summary>期望值 = 獎金 × 該事件機率，兩次獨立所以機率相乘。</details>
+    <div class="sol">
+      <div class="step"><div class="step-kicker">Step 1 · 計算兩事件機率</div>\(P(\text{吉,吉}) = \frac{1}{3}\times\frac{1}{3}=\frac{1}{9}\)；\(P(\text{祥,祥}) = \frac{1}{9}\)。</div>
+      <div class="step ans"><div class="step-kicker">官方答案 (2)</div>\(E = 180\times\frac{1}{9} + 90\times\frac{1}{9} = 20+10 = \mathbf{30}\) 元，選 <strong>(2)</strong>。</div>
+    </div>
+    <div class="rate" data-rate="r-115-1"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-2" data-tier="must" data-unit="多項式與函數">
+    <div class="ledger-meta">
+      <div class="ledger-no">02</div>
+      <span class="ledger-tag accent">必拿</span>
+      <span class="ledger-tag">多項式與函數</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 2 題（單選 5 分）高斯符號函數大小比較</h4>
+    <div class="prob">令 \([a]\) 代表滿足 \([a]\le a &lt; [a]+1\) 的整數。函數 \(f(x)=[\sqrt{99-x}]+[\sqrt{99+x}]\)（\(-99\le x\le 99\)），選出正確選項：(1) \(f(-20)\le f(0)&lt;f(1)\)　(2) \(f(-20)&lt;f(1)\le f(0)\)　(3) \(f(1)&lt;f(-20)\le f(0)\)　(4) \(f(0)&lt;f(-20)\le f(1)\)　(5) \(f(0)\le f(1)&lt;f(-20)\)</div>
+    <details class="hint"><summary>看思路提示</summary>只有 3 個點要比較，直接算出它們的整數部分就好！特別注意 \(\sqrt{100}=10\) 剛好進位。</details>
+    <div class="sol">
+      <div class="step"><div class="step-kicker">Step 1 · 分別代值計算</div>
+        <ul>
+          <li>\(f(-20) = [\sqrt{119}]+[\sqrt{79}] = 10 + 8 = 18\)</li>
+          <li>\(f(0) = [\sqrt{99}]+[\sqrt{99}] = 9 + 9 = 18\)</li>
+          <li>\(f(1) = [\sqrt{98}]+[\sqrt{100}] = 9 + 10 = 19\)</li>
+        </ul>
+      </div>
+      <div class="step ans"><div class="step-kicker">官方答案 (1)</div>\(18 \le 18 &lt; 19\)，即 \(f(-20)\le f(0)&lt;f(1)\)，選 <strong>(1)</strong>。</div>
+    </div>
+    <div class="rate" data-rate="r-115-2"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-3" data-tier="must" data-unit="指對數">
+    <div class="ledger-meta">
+      <div class="ledger-no">03</div>
+      <span class="ledger-tag accent">必拿</span>
+      <span class="ledger-tag">指對數</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 3 題（單選 5 分）指數與等差等比連動</h4>
+    <div class="prob">設 \(f(x)=a^x\)（\(a&gt;0\)）。已知 \(c_1,c_2,c_3\) 是公差 \(\frac{10}{3}\) 的等差數列，且 \(f(c_1),f(c_2),f(c_3)\) 是公比為 \(4\) 的等比數列。則 \(f(10),f(8),f(6)\) 的公比為何？(1) \(2^{-\frac{6}{5}}\)　(2) \(2^{-\frac{3}{5}}\)　(3) \(2^{\frac{3}{5}}\)　(4) \(2^{\frac{6}{5}}\)　(5) \(2^{\frac{5}{3}}\)</div>
+    <details class="hint"><summary>看思路提示</summary>公比 \(= a^{c_2-c_1} = a^{10/3}\)，而目標數列公差是 \(8-10 = -2\)。</details>
+    <div class="sol">
+      <div class="step"><div class="step-kicker">Step 1 · 求出 \(a\) 與公比</div>\(a^{10/3} = 4 = 2^2 \Rightarrow a = 2^{3/5}\)。</div>
+      <div class="step ans"><div class="step-kicker">官方答案 (1)</div>\(\frac{f(8)}{f(10)} = a^{8-10} = a^{-2} = (2^{3/5})^{-2} = \mathbf{2^{-6/5}}\)，選 <strong>(1)</strong>。</div>
+    </div>
+    <div class="rate" data-rate="r-115-3"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-4" data-tier="must" data-unit="排列組合">
+    <div class="ledger-meta">
+      <div class="ledger-no">04</div>
+      <span class="ledger-tag accent">必拿</span>
+      <span class="ledger-tag">排列組合</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 4 題（單選 5 分）網遊材料合成計數</h4>
+    <div class="prob">16 種材料中 6 種基本、10 種進階。任選 3 種：(a) 全基本得同一種草藥；(b) 2 基本 1 進階只依進階材料得不同食物；(c) 其餘組合皆得不同藥水。總共可合成幾種道具？(1) 256　(2) 370　(3) 401　(4) 455　(5) 560</div>
+    <details class="hint"><summary>看思路提示</summary>分三類：草藥 1 種、食物看進階材料種類、藥水為 (1基本2進階)+(3進階)。</details>
+    <div class="sol">
+      <div class="step"><div class="step-kicker">Step 1 · 分類加總</div>草藥 \(=1\)；食物 \(=10\)；藥水 \(= C^6_1 C^{10}_2 + C^{10}_3 = 6\times 45 + 120 = 390\)。</div>
+      <div class="step ans"><div class="step-kicker">官方答案 (3)</div>總計 \(1+10+390 = \mathbf{401}\)，選 <strong>(3)</strong>。</div>
+    </div>
+    <div class="rate" data-rate="r-115-4"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-5" data-tier="mid" data-unit="矩陣與方程組">
+    <div class="ledger-meta">
+      <div class="ledger-no">05</div>
+      <span class="ledger-tag">穩均</span>
+      <span class="ledger-tag">矩陣與方程組</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 5 題（單選 5 分）三階方陣與零空間無限解</h4>
+    <div class="prob">三階方陣 \(A\) 滿足 \(A(1,1,0)^T=(0,-1,1)^T\)、\(A(0,-1,1)^T=(1,1,0)^T\)、\(A(1,0,-1)^T=(0,0,0)^T\)。有多少個 \(\vec{v}=(v_1,v_2,v_3)^T\) 滿足 \(A\vec{v}=(1,0,1)^T\) 且 \(\vec{v}\perp(0,1,0)^T\)？(1) 1　(2) 2　(3) 3　(4) 0　(5) 無窮多個</div>
+    <details class="hint"><summary>看思路提示</summary>把前兩式相加得到特解，再加上第三個「映到零向量」的任意倍數！</details>
+    <div class="sol">
+      <div class="step"><div class="step-kicker">Step 1 · 組合出特解與齊次解</div>\((1,1,0)^T + (0,-1,1)^T = (1,0,1)^T\)，其像正好為 \((0,-1,1)^T+(1,1,0)^T=(1,0,1)^T\)。令 \(\vec{v}=(1,0,1)^T + t(1,0,-1)^T\)，皆滿足 \(A\vec{v}=(1,0,1)^T\)。</div>
+      <div class="step ans"><div class="step-kicker">官方答案 (5)</div>檢查第二分量 \(v_2 = 0 + t(0) = 0\)，永遠垂直 \((0,1,0)^T\)，故有 <strong>無窮多個</strong>，選 <strong>(5)</strong>。</div>
+    </div>
+    <div class="rate" data-rate="r-115-5"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-6" data-tier="must" data-unit="直線與圓">
+    <div class="ledger-meta">
+      <div class="ledger-no">06</div>
+      <span class="ledger-tag accent">防呆必看</span>
+      <span class="ledger-tag">直線與圓</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 6 題（單選 5 分）直線上的等腰三角形個數</h4>
+    <div class="prob">坐標平面上有 \(A(2,-2), B(-1,2)\) 兩點，試問直線 \(y=-6\) 上有多少個點 \(C\) 使得 \(\triangle ABC\) 為等腰三角形？(1) 1　(2) 2　(3) 3　(4) 4　(5) 5</div>
+    <details class="hint"><summary>看思路提示</summary>分別考慮 \(CA=CB\)（中垂線）、\(AC=AB\)（以 \(A\) 為圓心）、\(BC=BA\)（以 \(B\) 為圓心），別忘了排除三點共線！</details>
+    <div class="sol">
+      <div class="step"><div class="step-kicker">Step 1 · 三類分別找點</div>\(\overline{AB}=5\)。(1) 中垂線與 \(y=-6\) 交 1 點；(2) \((x-2)^2+(-6+2)^2=25 \Rightarrow x=5,-1\)，其中 \(C(5,-6)\) 與 \(A(2,-2),B(-1,2)\) <strong>三點共線</strong>須剔除！只剩 \((-1,-6)\) 這 1 點；(3) \(B\) 到 \(y=-6\) 距為 \(8&gt;5\) 無交點。</div>
+      <div class="step ans"><div class="step-kicker">官方答案 (2)</div>共 \(1+1+0 = \mathbf{2}\) 個點，選 <strong>(2)</strong>。</div>
+    </div>
+    <div class="rate" data-rate="r-115-6"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-7" data-tier="must" data-unit="直線與圓">
+    <div class="ledger-meta">
+      <div class="ledger-no">07</div>
+      <span class="ledger-tag accent">必拿</span>
+      <span class="ledger-tag">直線與圓</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 7 題（多選 5 分）二元一次聯立不等式區域</h4>
+    <div class="prob">坐標平面上同時滿足 \(\begin{cases}2x-y-3&gt;0\\ x+2y+1&lt;0\end{cases}\) 的點 \(P(x,y)\) 可能位在下列哪些選項？(1) 第一象限　(2) 第二象限　(3) 第三象限　(4) 第四象限　(5) \(x\) 軸</div>
+    <details class="hint"><summary>看思路提示</summary>先求兩條邊界線的交點 \((1,-1)\)，再分別代 \(x=0, y=0\) 看能進到哪些象限！</details>
+    <div class="sol">
+      <div class="step"><div class="step-kicker">Step 1 · 兩不等式改寫與驗證邊界</div>\(y &lt; 2x-3\) 且 \(y &lt; -\frac{x+1}{2}\)。兩線交於 \((1,-1)\)（在第四象限）。
+        <ul>
+          <li>取 \(x=0\)：\(y&lt;-3\) 且 \(y&lt;-\frac{1}{2} \Rightarrow y&lt;-3\)，可進第四象限邊界，取 \(x=-0.1, y=-10\) 皆滿足 → <strong>第三象限可行 (3)</strong>。</li>
+          <li>取 \(x=1, y=-2\)：\(2+2-3=1&gt;0\) 且 \(1-4+1=-2&lt;0\) → <strong>第四象限可行 (4)</strong>。</li>
+          <li>若 \(y\ge 0\)：第 2 式要求 \(x &lt; -1\)，代回第 1 式 \(2x-3 &lt; -5 &lt; 0 \le y\) 矛盾！故 \(y\) 必小於 \(0\)，不可能在第一、二象限或 \(x\) 軸。</li>
+        </ul>
+      </div>
+      <div class="step ans"><div class="step-kicker">官方答案 (3, 4)</div>選 <strong>(3, 4)</strong>。</div>
+    </div>
+    <div class="rate" data-rate="r-115-7"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-8" data-tier="mid" data-unit="矩陣與方程組">
+    <div class="ledger-meta">
+      <div class="ledger-no">08</div>
+      <span class="ledger-tag">穩均</span>
+      <span class="ledger-tag">矩陣與方程組</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 8 題（多選 5 分）二階方陣次方與 Cayley-Hamilton 規律</h4>
+    <div class="prob">已知 \(A=\begin{bmatrix}2&amp;1\\1&amp;0\end{bmatrix}\)，且對所有 \(n\ge 2\) 令 \(A^n=\begin{bmatrix}a_n&amp;b_n\\c_n&amp;d_n\end{bmatrix}\)。選出正確選項：(1) \(b_2&lt;c_2\)　(2) \(A^2=2A+I\)　(3) \(c_{n+2}=c_{n+1}+2c_n\)　(4) \(\begin{bmatrix}a_n&amp;b_n\\c_n&amp;d_n\end{bmatrix}\begin{bmatrix}0\\1\end{bmatrix}=\begin{bmatrix}b_{n+1}\\d_{n+1}\end{bmatrix}\)　(5) \(d_{2n}-a_{2n}=(d_n)^2-(a_n)^2\)</div>
+    <details class="hint"><summary>看思路提示</summary>先直接算出 \(A^2\) 和 \(A^3\)！特徵方程是 \(A^2 - 2A - I = O\)。</details>
+    <div class="sol">
+      <div class="step"><div class="step-kicker">Step 1 · 算出 \(A^2\) 與 \(A^3\)</div>
+        \(A^2 = \begin{bmatrix}5&amp;2\\2&amp;1\end{bmatrix} = 2\begin{bmatrix}2&amp;1\\1&amp;0\end{bmatrix} + \begin{bmatrix}1&amp;0\\0&amp;1\end{bmatrix}\) → <strong>(2) 對</strong>；\(b_2=c_2=2\) → (1) 錯。
+        <br>由 \(A^{n+2}=2A^{n+1}+A^n \Rightarrow c_{n+2}=2c_{n+1}+c_n\)（選項係數寫反！）→ (3) 錯。
+        <br>(4) 左邊其實是 \(\begin{bmatrix}b_n\\d_n\end{bmatrix}\)，但右邊寫成 \(n+1\) 錯！</div>
+      <div class="step ans"><div class="step-kicker">官方答案 (2, 5)</div>檢驗 (5)：因 \(A\) 為對稱矩陣，\(A^n\) 皆對稱，故 \(b_n=c_n\)。由 \(A^{2n}=(A^n)^2\)，得 \(a_{2n}=a_n^2+b_n c_n\)、\(d_{2n}=b_n c_n + d_n^2\)，兩式相減 \(b_n c_n\) 消掉，即 \(d_{2n}-a_{2n}=d_n^2-a_n^2\) → <strong>(5) 對</strong>！選 <strong>(2, 5)</strong>。</div>
+    </div>
+    <div class="rate" data-rate="r-115-8"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-9" data-tier="mid" data-unit="統計">
+    <div class="ledger-meta">
+      <div class="ledger-no">09</div>
+      <span class="ledger-tag">穩均</span>
+      <span class="ledger-tag">統計</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 9 題（多選 5 分）T 分數轉換與迴歸直線斜率</h4>
+    <div class="prob">\(T=50+10\left(\frac{S-\mu}{\sigma}\right)\)。某班數學與英文平均皆為 \(60\)，數學標準差 \(12\)、英文標準差 \(8\)。選出正確選項：(1) 甲英文 52 分則 \(T=40\)　(2) 各生數學 \(T\) 不超過原始分　(3) 乙兩科原始平均高於丙，則 \(T\) 平均亦高　(4) 及格為 \(T\ge 40\)，數學及格原始分比英文低　(5) 原始與 \(T\) 分數的數學對英文迴歸斜率相同。</div>
+    <details class="hint"><summary>看思路提示</summary>把數學 \(T_M = \frac{5}{6}S_M\)、英文 \(T_E = \frac{5}{4}S_E - 25\) 直接化簡出來，五個選項秒判！</details>
+    <div class="sol">
+      <div class="step"><div class="step-kicker">Step 1 · 化簡兩科換算式</div>\(T_M = 50 + \frac{10}{12}(S_M-60) = \frac{5}{6}S_M\)；\(T_E = 50 + \frac{10}{8}(S_E-60) = \frac{5}{4}S_E - 25\)。
+        <br>(1) \(T_E(52)=40\) 對；(2) \(S_M\ge 0 \Rightarrow \frac{5}{6}S_M \le S_M\) 對；(3) 兩科斜率權重不同，反例 乙(62,40)、丙(40,60) 錯；(4) 及格線：數學 \(48\)、英文 \(52\) 對；(5) \(T\) 分數後標準差皆為 \(10\)，斜率比原本 \(\frac{12}{8}r\) 變成 \(r\) 錯。</div>
+      <div class="step ans"><div class="step-kicker">官方答案 (1, 2, 4)</div>選 <strong>(1, 2, 4)</strong>。</div>
+    </div>
+    <div class="rate" data-rate="r-115-9"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-10" data-tier="mid" data-unit="平面向量">
+    <div class="ledger-meta">
+      <div class="ledger-no">10</div>
+      <span class="ledger-tag">穩均</span>
+      <span class="ledger-tag">平面向量</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 10 題（多選 5 分）梯形向量與面積比</h4>
+    <div class="prob">四邊形 \(ABCD\) 中 \(\overline{AB}\parallel\overline{DC}\)，對角線交於 \(E\)。若 \(\vec{AB}=(2,-6), \vec{AD}=(1,5)\)，且 \(\triangle ABE\) 面積為 \(3\)。選出正確選項：(1) \(\cos\angle BAD=\frac{-7\sqrt{65}}{65}\)　(2) \(\triangle ABD\) 面積 \(9\)　(3) \(\vec{AE}=(\frac{3}{2},\frac{1}{2})\)　(4) 四邊形 \(ABCD\) 面積 \(\frac{65}{3}\)　(5) \(\overline{BC}&lt;\frac{8}{3}\)。</div>
+    <details class="hint"><summary>看思路提示</summary>先用二階行列式算出 \(\triangle ABD\) 面積，再與 \(\triangle ABE=3\) 比對出 \(\overline{BE}:\overline{ED}\)！</details>
+    <div class="sol">
+      <div class="step"><div class="step-kicker">Step 1 · 算夾角與 \(\triangle ABD\) 面積</div>
+        \(\vec{AB}\cdot\vec{AD} = 2 - 30 = -28\)，\(|\vec{AB}|=\sqrt{40}=2\sqrt{10}\)、\(|\vec{AD}|=\sqrt{26}\)，故 \(\cos\angle BAD = \frac{-28}{2\sqrt{260}} = \frac{-7}{\sqrt{65}} = \frac{-7\sqrt{65}}{65}\) → <strong>(1) 對</strong>。
+        <br>\(\triangle ABD = \frac{1}{2}|2\cdot 5 - (-6)\cdot 1| = 8\)（不是 9！）→ (2) 錯。</div>
+      <div class="step"><div class="step-kicker">Step 2 · 相似比與向量坐標</div>
+        \(\triangle ABE = 3 \implies \triangle AED = 8 - 3 = 5\)，故 \(\overline{BE}:\overline{ED} = 3:5\)，且 \(\triangle ABE \sim \triangle CDE\) 相似比 \(3:5\)，\(\vec{DC} = \frac{5}{3}\vec{AB} = (\frac{10}{3}, -10)\)。
+        <br>\(\vec{AE} = \frac{5}{8}\vec{AB} + \frac{3}{8}\vec{AD} = (\frac{10+3}{8}, \frac{-30+15}{8}) = (\frac{13}{8}, -\frac{15}{8})\) → (3) 錯。
+        <br>梯形面積（以 \(AB\) 與 \(DC\) 為底高相同）：\(\text{ABCD} = \triangle ABD + \triangle BCD = 8 + \frac{5}{3}\times 8 = \mathbf{\frac{64}{3}} \neq \frac{65}{3}\) → (4) 錯。</div>
+      <div class="step ans"><div class="step-kicker">官方答案 (1, 5)</div>算 \(\vec{BC} = \vec{BA} + \vec{AD} + \vec{DC} = \vec{AD} + \frac{2}{3}\vec{AB} = (1,5) + (\frac{4}{3}, -4) = (\frac{7}{3}, 1)\)，故 \(\overline{BC} = \sqrt{\frac{49}{9}+1} = \sqrt{\frac{58}{9}} &lt; \sqrt{\frac{64}{9}} = \frac{8}{3}\) → <strong>(5) 對</strong>！選 <strong>(1, 5)</strong>。</div>
+    </div>
+    <div class="rate" data-rate="r-115-10"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-11" data-tier="mid" data-unit="三角函數">
+    <div class="ledger-meta">
+      <div class="ledger-no">11</div>
+      <span class="ledger-tag">穩均</span>
+      <span class="ledger-tag">三角函數</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 11 題（多選 5 分）三角波 \(y=\cos(\frac{\pi}{2}x)\) 與過 \((0,1)\) 直線交點</h4>
+    <div class="prob">令 \(\Gamma: y=\cos(\frac{\pi}{2}x)\)，對 \(m\neq 0\)，\(L_m: y=mx+1\)。選出正確選項：(1) \(m&gt;0\) 時交點 \(x\) 皆負　(2) 若 \((a,b)\) 為 \(L_m\) 與 \(\Gamma\) 交點，則 \((-a,b)\) 為 \(L_{-m}\) 與 \(\Gamma\) 交點　(3) 可找 \(m\neq 0\) 使交於 \((\frac{20}{3}, \frac{1}{2})\)　(4) 若有交點在 \(y=-1\) 上，則 \(\frac{1}{m}\) 是奇數　(5) 若有交點在 \(x\) 軸上，則共有偶數個交點。</div>
+    <details class="hint"><summary>看思路提示</summary>\((0,1)\) 恆為交點（\(x=0\) 也是實數！）。\(\Gamma\) 是偶函數且週期為 \(4\)。</details>
+    <div class="sol">
+      <div class="step"><div class="step-kicker">Step 1 · 逐項畫圖驗算</div>
+        <ul>
+          <li>(1) \(L_m\) 與 \(\Gamma\) 恆交於 \((0,1)\)，其 \(x=0\) 不是負的 → 錯。</li>
+          <li>(2) \(\cos(-\frac{\pi}{2}a)=\cos(\frac{\pi}{2}a)=b\) 且 \((-m)(-a)+1 = ma+1 = b\) → <strong>(2) 對</strong>。</li>
+          <li>(3) \(\cos(\frac{\pi}{2}\cdot\frac{20}{3})=\cos(\frac{10\pi}{3})=\cos(\frac{4\pi}{3})=-\frac{1}{2}\neq\frac{1}{2}\) → 錯。</li>
+          <li>(4) 在 \(y=-1\) 上代表 \(\cos(\frac{\pi}{2}x)=-1 \Rightarrow x = 2 + 4k = 2(2k+1)\)。代入 \(y=mx+1=-1 \Rightarrow mx=-2 \Rightarrow \frac{1}{m}=-\frac{x}{2}=-(2k+1)\)，必為奇數！→ <strong>(4) 對</strong>。</li>
+          <li>(5) 必有 \((0,1)\)，在 \(x\) 軸上交點在 \(x=1+2k\)（即 \(|y|\le 1\) 範圍 \(y=mx+1\in[-1,1]\) 共覆蓋長度 \(\frac{2}{|m|}\) 的區間），計算通過 \((0,1)\) 與 \((1,0)\) 時 \(m=-1\)：除了 \((0,1), (1,0)\) 還有 \((2,-1)\)，共 <strong>3 個（奇數）</strong>交點！→ 錯。</li>
+        </ul>
+      </div>
+      <div class="step ans"><div class="step-kicker">官方答案 (2, 4)</div>選 <strong>(2, 4)</strong>。</div>
+    </div>
+    <div class="rate" data-rate="r-115-11"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-12" data-tier="hard" data-unit="多項式與函數">
+    <div class="ledger-meta">
+      <div class="ledger-no">12</div>
+      <span class="ledger-tag accent">挑戰</span>
+      <span class="ledger-tag">多項式與函數</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 12 題（多選 5 分）三次多項式相減與對稱中心關係</h4>
+    <div class="prob">\(f(x), g(x)\) 為實係數三次多項式且 \(f\) 首項係數為 \(1\)，已知 \(f(x)-g(x)=2x^3+2x\)。對稱中心分別為 \((a_1,b_1), (a_2,b_2)\)。選出正確選項：(1) \(\Gamma_1, \Gamma_2\) 恰交於三點　(2) \(a_1+a_2\) 可唯一確定　(3) \(b_1+b_2\) 可唯一確定　(4) 若 \(a_1=a_2\) 則 \(b_1=b_2\)　(5) 若 \(b_1=b_2\) 則 \(a_1=a_2\)。</div>
+    <details class="hint"><summary>看思路提示</summary>由 \(f-g=2x^3+2x\) 可知 \(g\) 的三次項係數是 \(1-2=-1\)，且 \(f\) 與 \(g\) 的二次項係數 <strong>完全一樣</strong>！</details>
+    <div class="sol">
+      <div class="step"><div class="step-kicker">Step 1 · 比較係數算出 \(a_1, a_2\)</div>
+        設 \(f(x)=x^3+Ax^2+Bx+C\)，則 \(g(x)=-x^3+Ax^2+(B-2)x+C\)。
+        <br>公式 \(h=-\frac{\text{二次項}}{3\times\text{三次項}}\)：\(a_1 = -\frac{A}{3}\)，\(a_2 = -\frac{A}{3(-1)} = +\frac{A}{3}\)。
+        <br>所以 <strong>\(a_1 + a_2 = 0\) 恆成立</strong>！→ <strong>(2) 對</strong>！且若 \(a_1=a_2\) 必得 \(A=0 \Rightarrow a_1=a_2=0\)，代回 \(b_1=f(0)=C, b_2=g(0)=C \Rightarrow b_1=b_2\)！→ <strong>(4) 對</strong>！</div>
+      <div class="step ans"><div class="step-kicker">官方答案 (2, 4)</div>(1) \(2x^3+2x=2x(x^2+1)=0\) 只有實根 \(x=0\)（1 交點），錯。(3) \(C\) 可任取，錯。(5) 取 \(A=3, B=0, C=0\) 得 \(a_1=-1, b_1=-1+3=2\); \(a_2=1, b_2=-1+3-2=0\)（另取 \(B\) 調整可使 \(b_1=b_2\) 但 \(a_1\neq a_2\)：\(b_1-b_2 = \dots\)），確實存在 \(b_1=b_2\) 但 \(A\neq 0\)。選 <strong>(2, 4)</strong>。</div>
+    </div>
+    <div class="rate" data-rate="r-115-12"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-13" data-tier="must" data-unit="機率">
+    <div class="ledger-meta">
+      <div class="ledger-no">13</div>
+      <span class="ledger-tag accent">必拿</span>
+      <span class="ledger-tag">機率</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 13 題（選填 5 分）條件機率</h4>
+    <div class="prob">全體教師 \(\frac{1}{4}\) 學士、\(\frac{3}{4}\) 碩士；學士中 \(\frac{1}{5}\) 過英聽、碩士中 \(\frac{3}{5}\) 過英聽。抽中通過英聽者，有碩士學位的條件機率為何？</div>
+    <div class="sol">
+      <div class="step ans"><div class="step-kicker">官方答案 9/10</div>\[P(\text{碩}\mid\text{過}) = \frac{\frac{3}{4}\cdot\frac{3}{5}}{\frac{1}{4}\cdot\frac{1}{5}+\frac{3}{4}\cdot\frac{3}{5}} = \frac{9}{1+9} = \mathbf{\frac{9}{10}}\]</div>
+    </div>
+    <div class="rate" data-rate="r-115-13"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-14" data-tier="must" data-unit="直線與圓">
+    <div class="ledger-meta">
+      <div class="ledger-no">14</div>
+      <span class="ledger-tag accent">必拿</span>
+      <span class="ledger-tag">直線與圓</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 14 題（選填 5 分）向量與直線垂直＋二次函數極值</h4>
+    <div class="prob">向量 \((a,b)\) 與直線 \(y=bx-1\) 垂直，則 \(a+b\) 的最大可能值為多少？</div>
+    <div class="sol">
+      <div class="step"><div class="step-kicker">Step 1 · 用法向量列式</div>直線 \(bx - y - 1 = 0\) 的方向向量為 \((1, b)\)。向量 \((a,b)\) 與直線垂直即垂直其方向向量：\((a,b)\cdot(1,b) = a + b^2 = 0 \implies a = -b^2\)。</div>
+      <div class="step ans"><div class="step-kicker">官方答案 1/4</div>\[a + b = -b^2 + b = -\left(b-\frac{1}{2}\right)^2 + \frac{1}{4} \le \mathbf{\frac{1}{4}}\]</div>
+    </div>
+    <div class="rate" data-rate="r-115-14"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-15" data-tier="must" data-unit="指對數">
+    <div class="ledger-meta">
+      <div class="ledger-no">15</div>
+      <span class="ledger-tag accent">必拿</span>
+      <span class="ledger-tag">指對數</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 15 題（選填 5 分）等差三點共線與對數</h4>
+    <div class="prob">三正數 \(a&lt;b&lt;c\) 成等差數列，且 \((a,\log 3a), (b,\log 4b), (c,\log 6c)\) 共線，求 \(\frac{b}{a}\)。</div>
+    <div class="sol">
+      <div class="step"><div class="step-kicker">Step 1 · 等間隔橫坐標 \(\Rightarrow\) 縱坐標必也等差！</div>因為 \(a,b,c\) 等差，三點共線代表 \(\log 3a,\; \log 4b,\; \log 6c\) 也成等差數列！</div>
+      <div class="step ans"><div class="step-kicker">官方答案 3/2</div>\(2\log 4b = \log 3a + \log 6c \implies 16b^2 = 18ac \implies 8b^2 = 9ac\)。又 \(c = 2b-a\)，代入得 \(8b^2 = 9a(2b-a) \Rightarrow 8b^2 - 18ab + 9a^2 = 0 \Rightarrow (4b-3a)(2b-3a)=0\)。因 \(b&gt;a\)，故 \(\frac{b}{a} = \mathbf{\frac{3}{2}}\)。</div>
+    </div>
+    <div class="rate" data-rate="r-115-15"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-16" data-tier="mid" data-unit="多項式與函數">
+    <div class="ledger-meta">
+      <div class="ledger-no">16</div>
+      <span class="ledger-tag">穩均</span>
+      <span class="ledger-tag">多項式與函數</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 16 題（選填 5 分）二次函數平移頂點距離</h4>
+    <div class="prob">二次函數 \(\Gamma: y=f(x)\) 頂點 \(P\) 在直線 \(y=1+2x\) 上，交 \(x\) 軸於 \(A(-\frac{1}{2},0), B(\frac{1}{2},0)\)。平移後頂點 \(Q\) 仍在 \(y=1+2x\) 上且仍過 \(B(\frac{1}{2},0)\)，求 \(\overline{PQ}\)。</div>
+    <div class="sol">
+      <div class="step"><div class="step-kicker">Step 1 · 算出原頂點 \(P\) 與開口 \(a\)</div>對稱軸為 \(x=0 \Rightarrow P=(0, 1)\)。代 \(B(\frac{1}{2},0)\) 進 \(y=ax^2+1\) 得 \(0=\frac{1}{4}a+1 \Rightarrow a=-4\)。</div>
+      <div class="step ans"><div class="step-kicker">官方答案 3√5/2</div>設 \(Q(h, 1+2h)\)，平移不改開口 \(a=-4\)，且過 \(B(\frac{1}{2},0)\)：\(-4(\frac{1}{2}-h)^2 + (1+2h) = 0 \Rightarrow 4h^2 - 6h = 0 \Rightarrow h=\frac{3}{2}\)（\(h=0\) 為原點 \(P\)）。故 \(Q(\frac{3}{2}, 4)\)，\(\overline{PQ} = \sqrt{(\frac{3}{2})^2 + 3^2} = \mathbf{\frac{3\sqrt{5}}{2}}\)。</div>
+    </div>
+    <div class="rate" data-rate="r-115-16"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-17" data-tier="mid" data-unit="三角函數">
+    <div class="ledger-meta">
+      <div class="ledger-no">17</div>
+      <span class="ledger-tag">穩均</span>
+      <span class="ledger-tag">三角函數</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 17 題（選填 5 分）直角三角形二倍角與正切</h4>
+    <div class="prob">直角 \(\triangle ABC\) 中 \(\angle CAB=90^\circ\)，\(D\) 在 \(\overline{AB}\) 上滿足 \(\angle BCD = 2\angle ACD\) 且 \(\overline{BC}=2\overline{BD}\)。若 \(\vec{AD}=k\vec{AB}\)，求 \(k\)。</div>
+    <details class="hint"><summary>看思路提示</summary>設 \(\angle ACD=\theta\)、\(\overline{AC}=1\)，用三角函數表達 \(\overline{AD}, \overline{AB}, \overline{BC}, \overline{BD}\)！</details>
+    <div class="sol">
+      <div class="step"><div class="step-kicker">Step 1 · 設角表示線段</div>令 \(\angle ACD=\theta\)、\(\overline{AC}=1\)，則 \(\angle ACB=3\theta\)。\(\overline{AD}=\tan\theta\)、\(\overline{AB}=\tan 3\theta\)、\(\overline{BC}=\frac{1}{\cos 3\theta}\)。條件 \(\overline{BC}=2\overline{BD}=2(\overline{AB}-\overline{AD})\)。</div>
+      <div class="step ans"><div class="step-kicker">官方答案 3/11</div>在 \(\triangle BCD\) 中套正弦定理：\(\frac{\overline{BD}}{\sin 2\theta} = \frac{\overline{BC}}{\sin\angle BDC} = \frac{\overline{BC}}{\cos\theta}\)（因為 \(\angle ADC=90^\circ-\theta\)）。由 \(\overline{BC}=2\overline{BD}\) 得 \(\cos\theta = 2\sin 2\theta = 4\sin\theta\cos\theta \implies \sin\theta = \frac{1}{4}\)！<br>算出 \(\tan\theta = \frac{1}{\sqrt{15}}\)，再算 \(\tan 3\theta = \frac{3\tan\theta-\tan^3\theta}{1-3\tan^2\theta} = \tan\theta\cdot\frac{3-1/15}{1-3/15} = \tan\theta\cdot\frac{44/15}{12/15} = \frac{11}{3}\tan\theta\)。故 \(k=\frac{\overline{AD}}{\overline{AB}}=\mathbf{\frac{3}{11}}\)！</div>
+    </div>
+    <div class="rate" data-rate="r-115-17"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-18" data-tier="must" data-unit="空間向量">
+    <div class="ledger-meta">
+      <div class="ledger-no">18</div>
+      <span class="ledger-tag accent">必拿3分</span>
+      <span class="ledger-tag">空間向量</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 18 題（混合單選 3 分）平行四邊形面積</h4>
+    <div class="prob">平行六面體 \(PQRS-ABCD\) 中，\(\vec{AB}\times\vec{AD}=(-5,5,5)\)、\(\vec{AD}\times\vec{AP}=(-2,0,-4)\)、\(\vec{AP}\times\vec{AB}=(6,-10,-8)\)，\(\overline{AP}=6\)。求平行四邊形 \(ABCD\) 面積。(1) \(2\sqrt{5}\)　(2) \(5\sqrt{2}\)　(3) \(5\sqrt{3}\)　(4) \(6\sqrt{3}\)　(5) \(10\sqrt{2}\)</div>
+    <div class="sol">
+      <div class="step ans"><div class="step-kicker">官方答案 (3)</div>面積 \(= |\vec{AB}\times\vec{AD}| = \sqrt{(-5)^2+5^2+5^2} = \sqrt{75} = \mathbf{5\sqrt{3}}\)，選 <strong>(3)</strong>。</div>
+    </div>
+    <div class="rate" data-rate="r-115-18"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-19" data-tier="must" data-unit="空間向量">
+    <div class="ledger-meta">
+      <div class="ledger-no">19</div>
+      <span class="ledger-tag accent">必拿4分</span>
+      <span class="ledger-tag">空間向量</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 19 題（混合非選 4 分）平面方程式</h4>
+    <div class="prob">承上題，設 \(B(1,2,0)\)，求平面 \(ABCD\) 的平面方程式。</div>
+    <div class="sol">
+      <div class="step ans"><div class="step-kicker">官方答案 x − y − z = −1（評分重點）</div>法向量平行 \(\vec{AB}\times\vec{AD}=(-5,5,5)\)，取 \((1,-1,-1)\)（寫對這句先拿部分分！）。代入 \(B(1,2,0)\) 得 \((x-1)-(y-2)-(z-0)=0\)，即 \(\mathbf{x-y-z=-1}\)。</div>
+    </div>
+    <div class="rate" data-rate="r-115-19"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-20" data-tier="hard" data-unit="空間向量">
+    <div class="ledger-meta">
+      <div class="ledger-no">20</div>
+      <span class="ledger-tag accent">壓軸拆步</span>
+      <span class="ledger-tag">空間向量</span>
+    </div>
+    <div class="ledger-body">
+      <h4>第 20 題（混合非選 8 分）體積與最遠距離</h4>
+    <div class="prob">求平行六面體體積，並求平行六面體上（含邊界）距點 \(A\) 的最長距離。</div>
+    <div class="sol">
+      <div class="step"><div class="step-kicker">Step 1 · 反求 \(\vec{AP}\) 與體積（前 4 分先拿）</div>\(\vec{AP} \parallel (\vec{AD}\times\vec{AP})\times(\vec{AP}\times\vec{AB}) = (-2,0,-4)\times(6,-10,-8) = -20(2,2,-1)\)。因 \(\overline{AP}=6\)，得 \(\vec{AP}=\pm(4,4,-2)\)。體積 \(= |(4,4,-2)\cdot(-5,5,5)| = \mathbf{10}\)。</div>
+      <div class="step ans"><div class="step-kicker">官方答案 體積 10，最長距離 √94</div>取 \(\vec{AP}=(4,4,-2)\)，同理反求 \(\vec{AB}=(1,-1,2)\)、\(\vec{AD}=(2,3,-1)\)。距 \(A\) 最遠必在頂點，比較 \(\overline{AB}=\sqrt{6}, \overline{AD}=\sqrt{14}, \overline{AC}=\sqrt{14}, \overline{AQ}=\sqrt{34}, \overline{AR}=\sqrt{86}, \overline{AS}=\sqrt{94}\)，故最長為 \(\mathbf{\sqrt{94}}\)。</div>
+    </div>
+    <div class="rate" data-rate="r-115-20"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+</section>

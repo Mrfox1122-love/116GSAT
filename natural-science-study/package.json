@@ -1,0 +1,14 @@
+{
+  "name": "gsat-natural-science-study",
+  "version": "1.0.0",
+  "private": true,
+  "description": "學測自然科（物理、化學、生物、地科）互動複習網頁與可列印講義系統（112-115歷屆＋三回模擬卷）",
+  "scripts": {
+    "build": "node build.js",
+    "check": "node tools/check-answers.js",
+    "pdf": "node build-pdf.js"
+  },
+  "devDependencies": {
+    "katex": "^0.16.11"
+  }
+}

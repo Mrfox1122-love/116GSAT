@@ -1,0 +1,315 @@
+<section class="view" id="v-exam115">
+  <div class="ed-header">
+    <div class="kicker">115 學年度學科能力測驗 ・ 數學B 考科（完整 20 題詳解）</div>
+    <h1>115 學測數學 B 歷屆考場</h1>
+    <p class="lead">本屆特色：單選 1–7 與選填 14、16 屬經典必拿分；單選第 2 題考出計算機 \(\ln\) 連續複利、第 4 題考北緯 \(60^\circ\) 緯圓半徑換算、選填 17 考單點透視法，第貳部分 18–20 題組考「星軌照片旋轉 \(90^\circ\) 與圓方程式」。</p>
+  </div>
+
+  <div class="exambar">
+    <div class="timer-box">
+      <span>100 分鐘計時：</span>
+      <span class="clock" data-timer="6000">100:00</span>
+      <button type="button" class="btn primary" data-tctl>開始計時</button>
+      <button type="button" class="btn" data-trst>重設</button>
+    </div>
+    <div class="rate-stat" style="font-size:13px;font-weight:700;color:var(--ink2)">已掌握 0 題 ／ 待加強 0 題</div>
+  </div>
+
+  <div class="filter-bar">
+    <button type="button" class="fbtn on" data-filter="all">全部 20 題</button>
+    <button type="button" class="fbtn" data-filter="tier:must">只看必拿基礎</button>
+    <button type="button" class="fbtn" data-filter="tier:mid">只看穩均核心</button>
+    <button type="button" class="fbtn" data-filter="tier:hard">只看挑戰壓軸</button>
+    <button type="button" class="fbtn" data-filter="unit:直線與圓">直線與圓</button>
+    <button type="button" class="fbtn" data-filter="unit:空間概念">空間概念</button>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-1" data-tier="must" data-unit="實數與絕對值">
+    <div class="ledger-meta"><div class="ledger-no">01</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">實數與絕對值</span></div>
+    <div class="ledger-body">
+      <h4>第 1 題（單選 5 分）誤差百分比與整數個數</h4>
+      <div class="prob">當標準值為 \(95\)，試選出有幾個整數 \(N\) 與標準值的誤差百分比 \(\frac{|N-95|}{95}\times 100\%\) 小於 \(5\%\)。(1) 4 個　(2) 5 個　(3) 8 個　(4) 9 個　(5) 10 個</div>
+      <details class="hint"><summary>看思路提示</summary>將不等式化簡為 \(|N-95| &lt; 95 \times 0.05\)，直接算出區間端點。</details>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 化簡絕對值不等式</div>\(\frac{|N-95|}{95} &lt; 0.05 \iff |N-95| &lt; 4.75 \iff 90.25 &lt; N &lt; 99.75\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (4)</div>區間內的整數 \(N\) 為 \(91, 92, 93, 94, 95, 96, 97, 98, 99\)，共 <strong>9 個</strong>，選 <strong>(4)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-115-1"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-2" data-tier="must" data-unit="指對數與成長">
+    <div class="ledger-meta"><div class="ledger-no">02</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">指對數與成長</span></div>
+    <div class="ledger-body">
+      <h4>第 2 題（單選 5 分）連續複利與自然對數 ln</h4>
+      <div class="prob">以計算機的自然對數按鍵 \(\ln\)（即 \(\ln x = \log_e x\)）估算連續複利本利和 \(100 e^{\frac{3n}{100}} = 135\) 所需期數 \(n\)，試選出等於 \(n\) 的選項。(1) \(\frac{3}{100}\ln(135-100)\)　(2) \(\frac{100}{3}\ln(135-100)\)　(3) \(\frac{135}{100}\ln(\frac{3}{100})\)　(4) \(\frac{3}{100}\ln(\frac{135}{100})\)　(5) \(\frac{100}{3}\ln(\frac{135}{100})\)</div>
+      <details class="hint"><summary>看思路提示</summary>先除以 100，再兩邊同取 \(\ln\) 消掉底數 \(e\)。</details>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 兩邊取自然對數</div>\(e^{\frac{3n}{100}} = \frac{135}{100} \implies \frac{3n}{100} = \ln\left(\frac{135}{100}\right)\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (5)</div>\(n = \mathbf{\frac{100}{3}\ln\left(\frac{135}{100}\right)}\)，選 <strong>(5)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-115-2"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-3" data-tier="must" data-unit="矩陣">
+    <div class="ledger-meta"><div class="ledger-no">03</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">矩陣</span></div>
+    <div class="ledger-body">
+      <h4>第 3 題（單選 5 分）由基底像反求反方陣</h4>
+      <div class="prob">已知實數二階方陣 \(A\) 滿足 \(A\begin{bmatrix}1\\1\end{bmatrix}=\begin{bmatrix}0\\1\end{bmatrix}\) 以及 \(A\begin{bmatrix}1\\-1\end{bmatrix}=\begin{bmatrix}1\\0\end{bmatrix}\)。試選出 \(A\) 的反方陣。(1) \(\begin{bmatrix}0&amp;1\\1&amp;0\end{bmatrix}\)　(2) \(\begin{bmatrix}1&amp;1\\-1&amp;1\end{bmatrix}\)　(3) \(\begin{bmatrix}1&amp;1\\1&amp;-1\end{bmatrix}\)　(4) \(\begin{bmatrix}1&amp;\frac{1}{2}\\-\frac{1}{2}&amp;1\end{bmatrix}\)　(5) \(\begin{bmatrix}1&amp;-\frac{1}{2}\\\frac{1}{2}&amp;1\end{bmatrix}\)</div>
+      <details class="hint"><summary>看思路提示</summary>把 \(A^{-1}\) 乘到左邊，直接得到 \(A^{-1}\begin{bmatrix}1\\0\end{bmatrix}\) 與 \(A^{-1}\begin{bmatrix}0\\1\end{bmatrix}\)，也就是 \(A^{-1}\) 的兩直行！</details>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 左右同乘 \(A^{-1}\)</div>\(A^{-1}\begin{bmatrix}0\\1\end{bmatrix}=\begin{bmatrix}1\\1\end{bmatrix}\)（此為第 2 行），且 \(A^{-1}\begin{bmatrix}1\\0\end{bmatrix}=\begin{bmatrix}1\\-1\end{bmatrix}\)（此為第 1 行）。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (2)</div>將兩直行並排得 \(A^{-1} = \mathbf{\begin{bmatrix}1&amp;1\\-1&amp;1\end{bmatrix}}\)，選 <strong>(2)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-115-3"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-4" data-tier="must" data-unit="空間概念">
+    <div class="ledger-meta"><div class="ledger-no">04</div><span class="ledger-tag accent">數B必考</span><span class="ledger-tag">空間概念</span></div>
+    <div class="ledger-body">
+      <h4>第 4 題（單選 5 分）北緯 60° 與赤道等速航行經度換算</h4>
+      <div class="prob">甲船沿北緯 \(60^\circ\) 向西航行，乙船沿赤道向東航行，兩船等速。某時刻甲在西經 \(169^\circ\)、乙在東經 \(140^\circ\)。試選出當甲船到達東經 \(171^\circ\) 時，乙船在東經幾度。(1) 120 度　(2) 130 度　(3) 150 度　(4) 160 度　(5) 180 度</div>
+      <details class="hint"><summary>看思路提示</summary>向西跨越 \(180^\circ\) 經線的經度差為 \((180-169)+(180-171)\)，北緯 \(60^\circ\) 緯圓半徑只有赤道的一半（\(\cos 60^\circ = \frac{1}{2}\)）。</details>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 算甲船經過之經度差</div>西經 \(169^\circ\) 向西至 \(180^\circ\) 走 \(11^\circ\)，再向西至東經 \(171^\circ\) 走 \(9^\circ\)，合計經度差 \(20^\circ\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (3)</div>北緯 \(60^\circ\) 緯圓半徑 \(r = R\cos 60^\circ = \frac{1}{2}R\)，故甲航程相當於赤道經度 \(20^\circ\times\frac{1}{2} = 10^\circ\)。乙船向東至東經 \(140^\circ + 10^\circ = \mathbf{150^\circ}\)，選 <strong>(3)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-115-4"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-5" data-tier="must" data-unit="數列級數與遞迴">
+    <div class="ledger-meta"><div class="ledger-no">05</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">數列級數與遞迴</span></div>
+    <div class="ledger-body">
+      <h4>第 5 題（單選 5 分）彩券超額減半遞迴</h4>
+      <div class="prob">第一次投注 \(N\) 元，之後每次先將前次投注金額增半（\(\times\frac{3}{2}\)）作為預定金額；若預定大於 \(2N\) 則減半（\(\div 2\)）投注，否則直接以預定金額投注。前四次投注為 \(N,\; \frac{3}{2}N,\; \frac{9}{8}N,\; \frac{27}{16}N\)，問第七次投注金額為何？(1) \(\frac{3^6}{2^6}N\)　(2) \(\frac{3^6}{2^8}N\)　(3) \(\frac{3^6}{2^9}N\)　(4) \(\frac{3^7}{2^7}N\)　(5) \(\frac{3^7}{2^{10}}N\)</div>
+      <details class="hint"><summary>看思路提示</summary>只要依序推出第 5、6、7 次即可，完全不用背公式！</details>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 逐次代入規則</div>
+          <ul>
+            <li>第 5 次：預定 \(\frac{27}{16}\cdot\frac{3}{2}N = \frac{81}{32}N &gt; 2N\) \(\implies\) 減半為 \(\frac{81}{64}N = \frac{3^4}{2^6}N\)。</li>
+            <li>第 6 次：預定 \(\frac{243}{128}N &lt; 2N\) \(\implies\) 直接投注 \(\frac{243}{128}N = \frac{3^5}{2^7}N\)。</li>
+            <li>第 7 次：預定 \(\frac{729}{256}N &gt; 2N\) \(\implies\) 減半為 \(\frac{729}{512}N = \frac{3^6}{2^9}N\)。</li>
+          </ul>
+        </div>
+        <div class="step ans"><div class="step-kicker">官方答案 (3)</div>選 <strong>(3)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-115-5"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-6" data-tier="mid" data-unit="直線與圓">
+    <div class="ledger-meta"><div class="ledger-no">06</div><span class="ledger-tag">穩均</span><span class="ledger-tag">直線與圓</span></div>
+    <div class="ledger-body">
+      <h4>第 6 題（單選 5 分）領海基線外側平行線判定</h4>
+      <div class="prob">領海為領海基線外側距離 \(12\) 浬間之海域。某國部分領海基線為直線 \(L: 4x+3y-12=0\) 上的線段，且點 \((5,5)\) 位於內側。試選出該段領海在 \(L\) 與哪條直線之間。(1) \(4x+3y+48=0\)　(2) \(4x+3y+18=0\)　(3) \(4x+3y=0\)　(4) \(4x+3y-24=0\)　(5) \(4x+3y-72=0\)</div>
+      <details class="hint"><summary>看思路提示</summary>由平行線距 \(12\) 可算出兩個候選常數項，再代入 \((5,5)\) 判斷正負號方向即可！</details>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 兩平行線距離公式</div>設領海外界線 \(4x+3y+c=0\)，則 \(\frac{|c-(-12)|}{\sqrt{4^2+3^2}} = 12 \implies |c+12| = 60 \implies c = 48\) 或 \(-72\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (1)</div>內側點 \((5,5)\) 代入 \(4(5)+3(5)-12 = +23 &gt; 0\)。領海在 \(L\) 的另一側（即 \(4x+3y-12&lt;0\) 側），故與內側點之間必須隔著 \(L\)！若取 \(c=-72\) 則 \((5,5)\) 代入得 \(-37&lt;0\) 會變在兩線中間不合；取 \(c=48\) 則 \((5,5)\) 到 \(4x+3y+48=0\) 比到 \(L\) 更遠，故選 <strong>(1)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-115-6"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-7" data-tier="mid" data-unit="機率">
+    <div class="ledger-meta"><div class="ledger-no">07</div><span class="ledger-tag">穩均</span><span class="ledger-tag">機率</span></div>
+    <div class="ledger-body">
+      <h4>第 7 題（單選 5 分）獨立事件與條件機率比值</h4>
+      <div class="prob">A、B、C 三種福袋中獎機率分別為 \(\frac{3}{4},\; \frac{2}{3},\; \frac{1}{2}\) 且互相獨立。設在 A 中獎條件下至少兩者中獎機率為 \(p\)；在至少兩者中獎條件下 A 中獎機率為 \(q\)，求 \(\frac{p}{q}\)。(1) \(\frac{11}{18}\)　(2) \(\frac{17}{18}\)　(3) \(1\)　(4) \(\frac{18}{17}\)　(5) \(\frac{18}{11}\)</div>
+      <details class="hint"><summary>看思路提示</summary>利用 \(p = P(E\mid A) = \frac{P(A\cap E)}{P(A)}\) 與 \(q = P(A\mid E) = \frac{P(A\cap E)}{P(E)}\)，交集直接約掉！</details>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 化簡比值並求 \(P(\text{至少兩中})\)</div>令事件 \(E=\) 至少兩中，則 \(\frac{p}{q} = \frac{P(E)}{P(A)}\)。計算 \(P(E)\)：
+          \[P(E) = \frac{3}{4}\cdot\frac{2}{3}\cdot\frac{1}{2} + \frac{3}{4}\cdot\frac{1}{3}\cdot\frac{1}{2} + \frac{1}{4}\cdot\frac{2}{3}\cdot\frac{1}{2} + \frac{3}{4}\cdot\frac{2}{3}\cdot\frac{1}{2} = \frac{6+3+2+6}{24} = \frac{17}{24}\]
+        </div>
+        <div class="step ans"><div class="step-kicker">官方答案 (2)</div>\(\frac{p}{q} = \frac{17/24}{3/4} = \mathbf{\frac{17}{18}}\)，選 <strong>(2)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-115-7"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-8" data-tier="must" data-unit="三角與週期">
+    <div class="ledger-meta"><div class="ledger-no">08</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">三角與週期</span></div>
+    <div class="ledger-body">
+      <h4>第 8 題（多選 5 分）正弦週期函數等價判別</h4>
+      <div class="prob">試選出與函數 \(y = 3\sin\left(\frac{\pi}{5}x + \pi\right) + 3\) 在每個實數 \(x\) 所得函數值皆相同的函數。(1) \(y = 6\sin(\frac{\pi}{5}x)+3\)　(2) \(y = 3\sin\bigl((\frac{\pi}{5}+2\pi)x+\pi\bigr)+3\)　(3) \(y = 3\sin(\frac{\pi}{5}x-\pi)+3\)　(4) \(y = -3\sin(\frac{\pi}{5}x)-3\)　(5) \(y = -3\sin(\frac{\pi}{5}x)+3\)</div>
+      <details class="hint"><summary>看思路提示</summary>利用誘導公式 \(\sin(\theta \pm \pi) = -\sin\theta\)！注意 (2) 把 \(2\pi\) 加到 \(x\) 的係數上會改變週期。</details>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 化簡原函數</div>\(\sin(\frac{\pi}{5}x + \pi) = -\sin(\frac{\pi}{5}x)\)，故原函數為 \(y = -3\sin(\frac{\pi}{5}x)+3\)，得 (5) 正確。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (3, 5)</div>(3) \(\sin(\frac{\pi}{5}x-\pi) = -\sin(\frac{\pi}{5}x)\)，亦相等！選 <strong>(3, 5)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-115-8"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-9" data-tier="mid" data-unit="多項式與函數">
+    <div class="ledger-meta"><div class="ledger-no">09</div><span class="ledger-tag">穩均</span><span class="ledger-tag">多項式與函數</span></div>
+    <div class="ledger-body">
+      <h4>第 9 題（多選 5 分）高次多項式餘式、展開與大數比較</h4>
+      <div class="prob">設 \(f(x)=(1-x)(2-x)^2(4+x)\)。試選出正確選項：(1) 除以 \((1-x)(2-x)(4+x)\) 餘式為 \(-x+2\)　(2) 若表為 \(a(x-2)^4+b(x-2)^3+c(x-2)^2\) 則 \(c=-6\)　(3) \(f(x)&gt;0\) 解區間為 \((-4,2)\)　(4) \(\frac{f(2026)}{f(-2022)}&gt;1\)　(5) \(f(2026)&gt;f(-2022)\)</div>
+      <details class="hint"><summary>看思路提示</summary>令 \(t=x-2\) 改寫多項式即可秒解 (2)；注意領導係數是 \(-1\)，所以兩個極大極小值都是負的！</details>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 逐項檢驗</div>(1) 直接整除餘式為 \(0\)（錯）；(2) 設 \(t=x-2\)，\(f=(-1-t)t^2(t+6)=-t^4-7t^3-6t^2\)，故 \(c=-6\)（對）；(3) \(x=1\sim 2\) 時 \((1-x)&lt;0, (4+x)&gt;0 \Rightarrow f(x)&lt;0\)，錯！</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (2, 4)</div>\(f(2026)=-2025\cdot 2024^2\cdot 2030 &lt; 0\)；\(f(-2022)=-2023\cdot 2024^2\cdot 2018 &lt; 0\)。兩負數相除比值 \(&gt;1\)（(4) 對），但絕對值較大者更小故 \(f(2026)&lt;f(-2022)\)（(5) 錯）。選 <strong>(2, 4)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-115-9"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-10" data-tier="must" data-unit="統計">
+    <div class="ledger-meta"><div class="ledger-no">10</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">統計</span></div>
+    <div class="ledger-body">
+      <h4>第 10 題（多選 5 分）線性倍數與迴歸直線斜率</h4>
+      <div class="prob">昆蟲身長（\(\mu=65\)，變異數 \(100\)）與體內 A 濃度（\(\mu=50\)，變異數 \(225\)）之相關係數為 \(0.75\)；每隻昆蟲體內 B 濃度均為 A 濃度的 \(0.5\) 倍。(1) B 濃度標準差為 \(\frac{15}{2}\)　(2) 若身長中位數為 \(65\) 則 B 濃度中位數為 \(25\)　(3) B 與 A 相關係數為 \(0.5\)　(4) 身長 \(65\) 預測 A 濃度為 \(50\)　(5) B 對身長迴歸斜率為 \(\frac{1}{2}\)</div>
+      <details class="hint"><summary>看思路提示</summary>B = 0.5A 是完全正相關（r = 1），且平均數無法推斷中位數！</details>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 檢驗統計量</div>(1) \(\sigma_A = \sqrt{225}=15 \implies \sigma_B = 0.5\times 15 = \frac{15}{2}\)（對）；(2) 未給 A 的中位數無法確定 B 的中位數（錯）；(3) \(B=0.5A\) 完全正相關 \(r=1\)（錯）。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (1, 4)</div>(4) 迴歸直線恆過平均點 \((65,50)\)（對）；(5) B 對身長斜率 \(= 0.75\times\frac{7.5}{10} = \frac{9}{16} \neq \frac{1}{2}\)（錯）。選 <strong>(1, 4)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-115-10"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-11" data-tier="mid" data-unit="圓錐曲線">
+    <div class="ledger-meta"><div class="ledger-no">11</div><span class="ledger-tag accent">數B必考</span><span class="ledger-tag">圓錐曲線</span></div>
+    <div class="ledger-body">
+      <h4>第 11 題（多選 5 分）大小燈罩照射地面截痕比較</h4>
+      <div class="prob">大、小兩直圓錐燈罩同軸線且燈源在頂點，大燈罩照射地面範圍大於小燈罩，其邊緣分別為 \(\Gamma, \gamma\)。選出正確選項：(1) \(\Gamma\) 橢圓 \(\Rightarrow \gamma\) 拋物線　(2) \(\Gamma\) 拋物線 \(\Rightarrow \gamma\) 橢圓　(3) \(\Gamma\) 雙曲線 \(\Rightarrow \gamma\) 拋物線　(4) \(\gamma\) 拋物線 \(\Rightarrow \Gamma\) 拋物線　(5) \(\gamma\) 雙曲線 \(\Rightarrow \Gamma\) 雙曲線</div>
+      <details class="hint"><summary>看思路提示</summary>比較大燈罩半頂角 \(\alpha_\Gamma &gt; \alpha_\gamma\) 與地面傾角 \(\theta\)！角度越大越容易截出雙曲線，角度越小越偏向橢圓。</details>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 半頂角不等式</div>\(\alpha_\Gamma &gt; \alpha_\gamma\)，平面與軸交角為固定 \(\theta\)：\(\theta &gt; \alpha\) 為橢圓、\(\theta = \alpha\) 為拋物線、\(\theta &lt; \alpha\) 為雙曲線。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (2, 5)</div>(2) \(\theta = \alpha_\Gamma &gt; \alpha_\gamma \Rightarrow \gamma\) 必橢圓（對）；(5) \(\theta &lt; \alpha_\gamma &lt; \alpha_\Gamma \Rightarrow \Gamma\) 必雙曲線（對）。其餘皆錯。選 <strong>(2, 5)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-115-11"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-12" data-tier="mid" data-unit="數列級數與遞迴">
+    <div class="ledger-meta"><div class="ledger-no">12</div><span class="ledger-tag">穩均</span><span class="ledger-tag">數列級數與遞迴</span></div>
+    <div class="ledger-body">
+      <h4>第 12 題（多選 5 分）A、B 兩瓶紅茶稀釋遞迴</h4>
+      <div class="prob">A 瓶含糖 100 克紅茶 1000 mL，B 瓶無糖紅茶 500 mL。每次 A 混勻倒 500 mL 至 B，再將 B 混勻倒 500 mL 回 A。第 \(n\) 次完後 A 瓶含糖量為 \(a_n\) 克。(1) \(a_1=75\)　(2) 第 \(n\) 次完 B 瓶含糖為 \(50-\frac{1}{2}a_n\)　(3) \(a_{n+1}=\frac{1}{2}a_n+\frac{1}{2}(100-\frac{1}{2}a_n)\)　(4) 存在 \(c\) 使 \(\langle a_n-c\rangle\) 為公比 \(\frac{1}{4}\) 等比數列　(5) 第 100 次完 A 瓶含糖小於 60 克</div>
+      <details class="hint"><summary>看思路提示</summary>總糖量恆為 100 克！每次倒出倒回後 A 瓶遞迴式為 \(a_{n+1} = \frac{1}{4}a_n + 50\)。</details>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 推導遞迴式</div>A 留 \(\frac{1}{2}a_n\)，B 收到一半後總糖為 \(100-\frac{1}{2}a_n\)（1000 mL），倒回一半給 A 故 \(a_{n+1}=\frac{1}{2}a_n+\frac{1}{2}(100-\frac{1}{2}a_n)=\frac{1}{4}a_n+50\)（(3) 對，\(a_1=75\) (1) 對）。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (1, 3, 4)</div>(2) 稀釋完 B 瓶為 \(100-a_n\)（錯）；(4) 令 \(c=\frac{200}{3}\)，\(a_{n+1}-c=\frac{1}{4}(a_n-c)\)（對）；(5) 極限為 \(\frac{200}{3}\approx 66.7 &gt; 60\)（錯）。選 <strong>(1, 3, 4)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-115-12"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-13" data-tier="must" data-unit="三角與週期">
+    <div class="ledger-meta"><div class="ledger-no">13</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">三角與週期</span></div>
+    <div class="ledger-body">
+      <h4>第 13 題（選填 5 分）兩斜角直線交點距離</h4>
+      <div class="prob">\(L_1\) 過原點 \(O\) 且斜角 \(75^\circ\)；\(L_2\) 過點 \(A(-20,0)\) 且斜角 \(30^\circ\)。則 \(L_1, L_2\) 交點 \(P\) 到原點的距離為幾？（四捨五入至整數）</div>
+      <details class="hint"><summary>看思路提示</summary>在 \(\triangle OAP\) 中直接用正弦定理！</details>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 找角度代正弦定理</div>\(\angle OAP = 30^\circ\)，外角 \(75^\circ = 30^\circ + \angle P \implies \angle P = 45^\circ\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 14</div>\(\frac{\overline{OP}}{\sin 30^\circ} = \frac{20}{\sin 45^\circ} \implies \overline{OP} = 10\sqrt{2} \approx 14.14 \to \mathbf{14}\)。</div>
+      </div>
+      <div class="rate" data-rate="r-115-13"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-14" data-tier="must" data-unit="排列組合">
+    <div class="ledger-meta"><div class="ledger-no">14</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">排列組合</span></div>
+    <div class="ledger-body">
+      <h4>第 14 題（選填 5 分）七位數相鄰排列</h4>
+      <div class="prob">將 \(1,2,3,4,5,6,7\) 排成七位數，要求 \(3,4\) 相鄰、\(5,6\) 相鄰且 \(6,7\) 相鄰，共有幾個七位數？</div>
+      <details class="hint"><summary>看思路提示</summary>\(6\) 要同時跟 \(5\) 與 \(7\) 相鄰，所以 \(5,6,7\) 只有 \(567\) 或 \(765\) 兩種排法！</details>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 捆綁計數</div>把 \((3,4)\) 綁成 1 塊，\((5,6,7)\) 綁成 1 塊（6 必在中間），與 \(1, 2\) 共 4 塊排列。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 96</div>\(4!\times 2!\times 2 = 24\times 2\times 2 = \mathbf{96}\)。</div>
+      </div>
+      <div class="rate" data-rate="r-115-14"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-15" data-tier="mid" data-unit="機率">
+    <div class="ledger-meta"><div class="ledger-no">15</div><span class="ledger-tag">穩均</span><span class="ledger-tag">機率</span></div>
+    <div class="ledger-body">
+      <h4>第 15 題（選填 5 分）近視與蛀牙列聯表不等式</h4>
+      <div class="prob">全體學生近視占 \(\frac{1}{2}\)、蛀牙占 \(\frac{1}{3}\)，無近視且無蛀牙占 \(p\)。已知有近視中有蛀牙占少數；有蛀牙中有近視占多數。求 \(p\) 的範圍。</div>
+      <details class="hint"><summary>看思路提示</summary>先把 \(2\times 2\) 表格另外三格都用 \(p\) 表示，再列出「分子小於另一半」的不等式。</details>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 用 \(p\) 填滿表格</div>無近視有蛀牙 \(=\frac{1}{2}-p\)；有近視無蛀牙 \(=\frac{2}{3}-p\)；有近視有蛀牙 \(= p - \frac{1}{6}\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 1/3 &lt; p &lt; 5/12</div>(1) 有近視中：\(p-\frac{1}{6} &lt; \frac{2}{3}-p \implies p &lt; \frac{5}{12}\)；(2) 有蛀牙中：\(p-\frac{1}{6} &gt; \frac{1}{2}-p \implies p &gt; \frac{1}{3}\)。故 <strong>\(\frac{1}{3} &lt; p &lt; \frac{5}{12}\)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-115-15"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-16" data-tier="must" data-unit="多項式與函數">
+    <div class="ledger-meta"><div class="ledger-no">16</div><span class="ledger-tag accent">必拿</span><span class="ledger-tag">多項式與函數</span></div>
+    <div class="ledger-body">
+      <h4>第 16 題（選填 5 分）直線與拋物線交點最大差值</h4>
+      <div class="prob">一次函數 \(y=f(x)\) 與二次函數 \(y=g(x)\) 交於 \((1,0),(5,4)\)，且 \((2,2)\) 在 \(g(x)\) 上，求 \(g(x)-f(x)\) 之最大值。</div>
+      <details class="hint"><summary>看思路提示</summary>直接令 \(g(x)-f(x) = a(x-1)(x-5)\)，代 \(x=2\) 求 \(a\)！</details>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 兩根式假設</div>\(f(x)=x-1\)。設 \(g(x)-f(x)=a(x-1)(x-5)\)。代 \(x=2\)：\(2 - 1 = a(1)(-3) \implies a = -\frac{1}{3}\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 4/3</div>頂點在對稱軸 \(x=3\)，最大值 \(-\frac{1}{3}(3-1)(3-5) = \mathbf{\frac{4}{3}}\)。</div>
+      </div>
+      <div class="rate" data-rate="r-115-16"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-17" data-tier="hard" data-unit="空間概念">
+    <div class="ledger-meta"><div class="ledger-no">17</div><span class="ledger-tag accent">數B經典</span><span class="ledger-tag">空間概念</span></div>
+    <div class="ledger-body">
+      <h4>第 17 題（選填 5 分）單點透視畫布坐標計算</h4>
+      <div class="prob">單點透視中，與 \(y\) 軸平行之直線消失點為 \((0,15)\)，與 \(z\) 軸平行之直線在畫布上皆與 \(y\) 軸平行。若 \((0,0,0)\mapsto(0,0)\)、\((3,4,0)\mapsto(\frac{13}{5},2)\)、\((3,0,3)\mapsto(3,3)\)，求 \((3,4,3)\) 畫布 \(y\) 坐標。</div>
+      <details class="hint"><summary>看思路提示</summary>連線 \((3,0,3)\) 到 \((3,4,3)\) 在空間平行 \(y\) 軸，因此畫布上必過 \((3,3)\) 與消失點 \((0,15)\)！</details>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 1 · 列參數線段比例</div>該線畫布參數式為 \((3t,\; 15 - 12t)\)。而 \((3,4,3)\) 與 \((3,4,0)\) 同在鉛直線上，故畫布 \(x = \frac{13}{5}\)。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 23/5</div>令 \(3t = \frac{13}{5} \implies t = \frac{13}{15}\)，代入得 \(y = 15 - 12\cdot\frac{13}{15} = 15 - \frac{52}{5} = \mathbf{\frac{23}{5}}\)。</div>
+      </div>
+      <div class="rate" data-rate="r-115-17"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="ed-block emphasis" style="margin-top:24px">
+    <div class="block-label">MIXED SET ・ 第貳部分混合題 18–20（共 15 分，星軌照片）</div>
+    星星皆繞以北極星為圓心 \(P\) 逆時針旋轉 \(90^\circ\) 角所畫出之圓弧。甲星軌跡起點為 \((8,0)\)、終點為 \((0,0)\)。
+  </div>
+
+  <div class="pcard ledger-item" id="e115-18" data-tier="must" data-unit="直線與圓">
+    <div class="ledger-meta"><div class="ledger-no">18</div><span class="ledger-tag accent">必拿 3 分</span><span class="ledger-tag">直線與圓</span></div>
+    <div class="ledger-body">
+      <h4>第 18 題（單選 3 分）起終點中垂線</h4>
+      <div class="prob">選出甲星軌跡起點 \((8,0)\) 與終點 \((0,0)\) 連線線段的中垂線方程式。(1) \(x=4\)　(2) \(y=4\)　(3) \(y=x-4\)　(4) \(y=-x+4\)　(5) \(y=4x\)</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">官方答案 (1)</div>中點為 \((4,0)\)，垂直 \(x\) 軸之中垂線為 <strong>\(x=4\)</strong>，選 <strong>(1)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-115-18"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-19" data-tier="mid" data-unit="直線與圓">
+    <div class="ledger-meta"><div class="ledger-no">19</div><span class="ledger-tag">非選 6 分</span><span class="ledger-tag">直線與圓</span></div>
+    <div class="ledger-body">
+      <h4>第 19 題（非選 6 分）說明點 P 在 L 上並求圓方程式</h4>
+      <div class="prob">\(L\) 過 \((8,0)\) 且斜率 \(1\)。說明 \(P\) 在 \(L\) 上，並求甲星軌跡所在圓方程式。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">評分要點 1 (3 分) · 說明 P 在 L 上</div>令 \(O(0,0), A(8,0)\)。\(\overline{PO}=\overline{PA}\) 且 \(\angle OPA=90^\circ\)，\(\triangle OPA\) 為等腰直角三角形；而由逆時針旋轉圖示 \(P\) 在 \(x\) 軸下方 \((4,-4)\)，直線 \(PA\) 斜率為 \(\frac{0-(-4)}{8-4}=1\)，故即為直線 \(L\)。</div>
+        <div class="step ans"><div class="step-kicker">評分要點 2 (3 分) · 圓方程式</div>半徑 \(\overline{OP} = \sqrt{4^2+(-4)^2} = 4\sqrt{2}\)，圓方程式為 <strong>\((x-4)^2+(y+4)^2=32\)</strong>。</div>
+      </div>
+      <div class="rate" data-rate="r-115-19"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+
+  <div class="pcard ledger-item" id="e115-20" data-tier="mid" data-unit="直線與圓">
+    <div class="ledger-meta"><div class="ledger-no">20</div><span class="ledger-tag">非選 6 分</span><span class="ledger-tag">直線與圓</span></div>
+    <div class="ledger-body">
+      <h4>第 20 題（非選 6 分）旋轉向量與終點坐標</h4>
+      <div class="prob">乙星軌跡起點 \(Q(2,8)\)，令 \(R\) 為其軌跡終點，求 \(\vec{PR}\) 以及點 \(R\) 的坐標。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">評分要點 1 (3 分) · 求向量 PR</div>\(\vec{PQ} = (2-4,\; 8-(-4)) = (-2, 12)\)。因 \(\vec{PR}\) 由 \(\vec{PQ}\) 逆時針旋轉 \(90^\circ\) 而得，故 \(\vec{PR} = \mathbf{(-12, -2)}\)。</div>
+        <div class="step ans"><div class="step-kicker">評分要點 2 (3 分) · 求點 R 坐標</div>\(R = P + \vec{PR} = (4,-4) + (-12,-2) = \mathbf{(-8, -6)}\)。</div>
+      </div>
+      <div class="rate" data-rate="r-115-20"><span>自評：</span><button type="button" data-r="g">完全掌握</button><button type="button" data-r="m">小失誤</button><button type="button" data-r="b">需重練</button></div>
+    </div>
+  </div>
+</section>

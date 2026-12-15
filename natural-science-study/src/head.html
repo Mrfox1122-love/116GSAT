@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>學測自然科 — 編輯式複習全書</title>
+<style>/*KATEX_CSS*/</style>
+<style>/*APP_CSS*/</style>
+</head>
+<body>
+<div class="topbar">
+  <button type="button" class="iconbtn" id="menuBtn" aria-label="開啟目錄">目錄</button>
+  <span class="brand-mini">學測自然科全書</span>
+  <button type="button" class="iconbtn" id="themeBtnTop" aria-label="切換深淺色">明暗</button>
+</div>
+<div class="backdrop" id="backdrop"></div>
+
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="全書目錄">
+    <div class="side-head">
+      <div class="side-edition">GSAT NATURAL SCIENCE ・ 112–115</div>
+      <h1>學測自然科<br><small>四科統整・穩均衝前複習全書</small></h1>
+      <div class="side-prog">
+        <div class="side-prog-row"><span>全書進度</span><strong id="progText">0 / 16</strong></div>
+        <div class="prog-track"><div class="prog-fill" id="progFill"></div></div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <div class="nav-grp">導讀與急救</div>
+      <button type="button" class="nav-btn on" data-go="home"><span class="nav-idx">00</span>總覽與配分脈絡</button>
+      <button type="button" class="nav-btn" data-go="cheat"><span class="nav-idx">※</span>考前 30 秒急救箱</button>
+
+      <div class="nav-grp">物理・化學・生物・地科（八大單元）</div>
+      <button type="button" class="nav-btn" data-go="u1"><span class="nav-idx">01</span>物理｜力學、運動與熱能</button>
+      <button type="button" class="nav-btn" data-go="u2"><span class="nav-idx">02</span>物理｜電磁、波動與原子核</button>
+      <button type="button" class="nav-btn" data-go="u3"><span class="nav-idx">03</span>化學｜計量、物質與週期表</button>
+      <button type="button" class="nav-btn" data-go="u4"><span class="nav-idx">04</span>化學｜酸鹼、電化與有機</button>
+      <button type="button" class="nav-btn" data-go="u5"><span class="nav-idx">05</span>生物｜細胞、生理與生態</button>
+      <button type="button" class="nav-btn" data-go="u6"><span class="nav-idx">06</span>生物｜遺傳、分生與演化</button>
+      <button type="button" class="nav-btn" data-go="u7"><span class="nav-idx">07</span>地科｜天文尺度與地質板塊</button>
+      <button type="button" class="nav-btn" data-go="u8"><span class="nav-idx">08</span>地科｜大氣、海洋與永續</button>
+
+      <div class="nav-grp">歷屆真題（229 題）</div>
+      <button type="button" class="nav-btn" data-go="exam115"><span class="nav-idx">115</span>115 學測自然全解（56 題）</button>
+      <button type="button" class="nav-btn" data-go="exam114"><span class="nav-idx">114</span>114 學測自然全解（57 題）</button>
+      <button type="button" class="nav-btn" data-go="exam113"><span class="nav-idx">113</span>113 學測自然全解（56 題）</button>
+      <button type="button" class="nav-btn" data-go="exam112"><span class="nav-idx">112</span>112 學測自然全解（60 題）</button>
+
+      <div class="nav-grp">全真模擬測驗（三回 168 題）</div>
+      <button type="button" class="nav-btn" data-go="mock1"><span class="nav-idx">M1</span>第一回・基礎穩均定心卷</button>
+      <button type="button" class="nav-btn" data-go="mock2"><span class="nav-idx">M2</span>第二回・四科聯動核心卷</button>
+      <button type="button" class="nav-btn" data-go="mock3"><span class="nav-idx">M3</span>第三回・探究素養衝前卷</button>
+      <button type="button" class="nav-btn" data-go="wrongbook"><span class="nav-idx">WB</span>個人錯題本 <span class="badge-cnt" id="wbCount">0</span></button>
+    </nav>
+
+    <div class="side-foot">
+      <button type="button" class="theme-toggle" id="themeBtn">切換深色 / 淺色紙面</button>
+      <a class="pdf-link" href="./pdf/學測自然_核心講義.pdf" target="_blank">PDF — 核心講義列印版</a>
+      <a class="pdf-link" href="./pdf/學測自然_全真模擬卷與詳解.pdf" target="_blank">PDF — 三回模擬卷與詳解</a>
+    </div>
+  </aside>
+
+  <main class="main" id="main">

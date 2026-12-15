@@ -1,0 +1,73 @@
+<section class="view" id="v-cheat">
+  <div class="ed-header">
+    <div class="kicker">QUICK REFERENCE ・ 30-SECOND DECISION TREE</div>
+    <h1>考前 30 秒急救箱</h1>
+    <p class="lead">進考場前最後 10 分鐘只讀這一頁：區分「試卷末頁已附公式」與「大考不附、必須自己記熟的 10 個救命公式」，並掃過 10 大考場扣分陷阱。</p>
+  </div>
+
+  <h2 id="cheat-sec-1">01 / 題型決策樹（看見關鍵字立刻反射解法）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead><tr><th>題目出現的關鍵字</th><th>立刻啟動的解法</th><th>對應</th></tr></thead>
+      <tbody>
+        <tr><td>「三次多項式」「對稱中心」「一次近似」</td><td>配立方化為 \(a(x-h)^3+p(x-h)+k\)，對稱中心 \(h=-\frac{b}{3a}\)。</td><td><button type="button" class="btn" data-jump="v-u1">01</button></td></tr>
+        <tr><td>「等差／等比」「遞迴 \(a_{n+1}=pa_n+q\)」</td><td>先代入前幾項找規律；若 \(p\neq 1\)，設 \(b_n=a_n-c\) 湊等比。</td><td><button type="button" class="btn" data-jump="v-u1">01</button></td></tr>
+        <tr><td>「幾位數」「半衰期」「\(a^x\) 與 \(\log_a x\)」</td><td>幾位數看 \(\lfloor\log N\rfloor+1\)；衰減用 \(N_0 (1/2)^{t/T}\)；指數對數對稱於 \(y=x\)。</td><td><button type="button" class="btn" data-jump="v-u2">02</button></td></tr>
+        <tr><td>「圓與直線相切／相交／弦長」</td><td>別急著聯立！先算圓心距 \(d\)，再用畢氏定理：弦長 \(=2\sqrt{r^2-d^2}\)。</td><td><button type="button" class="btn" data-jump="v-u3">03</button></td></tr>
+        <tr><td>「正射影」「夾角」「垂直／分點」</td><td>正射影長 \(=\frac{|\vec{a}\cdot\vec{b}|}{|\vec{b}|}\)；兩向量垂直 \(\iff \vec{a}\cdot\vec{b}=0\)。</td><td><button type="button" class="btn" data-jump="v-u3">03</button></td></tr>
+        <tr><td>「\(a\sin x+b\cos x\)」「最大值／週期」</td><td>疊合振幅 \(R=\sqrt{a^2+b^2}\)；若出現 \(\sin^2 x\) 或 \(\cos 2x\) 先降次倍角。</td><td><button type="button" class="btn" data-jump="v-u4">04</button></td></tr>
+        <tr><td>「平行六面體」「平面方程式」「兩面角」</td><td>法向量找外積 \(\vec{u}\times\vec{v}\)；體積 \(|\vec{w}\cdot(\vec{u}\times\vec{v})|\)；角錐乘 \(\frac{1}{3}\)（四面體 \(\frac{1}{6}\)）。</td><td><button type="button" class="btn" data-jump="v-u5">05</button></td></tr>
+        <tr><td>「旋轉矩陣」「鏡射矩陣」「面積倍率」</td><td>旋轉角可相加；兩鏡射相乘等於旋轉；面積倍率為 \(|\det(A)|\)。</td><td><button type="button" class="btn" data-jump="v-u6">06</button></td></tr>
+        <tr><td>「已知某條件發生，求……機率」</td><td>畫樹狀圖或 \(2\times 2\) 列聯表，分母只保留「已發生條件」的總機率。</td><td><button type="button" class="btn" data-jump="v-u7">07</button></td></tr>
+        <tr><td>「線性調整 \(y'=ay+b\)」「迴歸直線」</td><td>平均跟加乘，標準差只看 \(|a|\)，相關係數只看 \(a\) 正負號。</td><td><button type="button" class="btn" data-jump="v-u7">07</button></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="cheat-sec-2">02 / 試卷附錄 vs 必背救命公式對照</h2>
+  <div class="two-col-ed">
+    <div class="ed-block">
+      <div class="block-label">OFFICIAL APPENDIX / 試卷末頁已附（會用即可）</div>
+      <ul>
+        <li>等差與等比級數前 \(n\) 項和 \(S_n\)</li>
+        <li>和角公式 \(\sin(A+B),\;\cos(A+B),\;\tan(A+B)\)</li>
+        <li>正弦定理 \(\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}=2R\)</li>
+        <li>餘弦定理 \(c^2=a^2+b^2-2ab\cos C\)</li>
+        <li>一維平均 \(\mu_X\)、標準差 \(\sigma_X\)；二維相關係數 \(r_{X,Y}\) 與迴歸直線 \(y-\mu_Y=r_{X,Y}\frac{\sigma_Y}{\sigma_X}(x-\mu_X)\)</li>
+        <li>數值：\(\sqrt{2}\approx 1.414, \sqrt{3}\approx 1.732, \sqrt{5}\approx 2.236\)；\(\log 2\approx 0.3010, \log 3\approx 0.4771, \log 5\approx 0.6990\)</li>
+      </ul>
+    </div>
+    <div class="ed-block emphasis">
+      <div class="block-label">MUST MEMORIZE / 大考不附的 10 個必背公式</div>
+      <ol>
+        <li>三次對稱中心橫坐標：\(h = -\frac{b}{3a}\)。</li>
+        <li>點到線／面距：\(d=\frac{|ax_0+by_0+c|}{\sqrt{a^2+b^2}}\)、\(\frac{|ax_0+by_0+cz_0-d|}{\sqrt{a^2+b^2+c^2}}\)。</li>
+        <li>三角形面積：\(\frac{1}{2}ab\sin C = \sqrt{s(s-a)(s-b)(s-c)} = \frac{1}{2}|x_1y_2-x_2y_1|\)。</li>
+        <li>正餘弦疊合：\(a\sin\theta+b\cos\theta=\sqrt{a^2+b^2}\sin(\theta+\phi)\)。</li>
+        <li>空間外積：\((a_1,a_2,a_3)\times(b_1,b_2,b_3)=(a_2b_3-a_3b_2,\;a_3b_1-a_1b_3,\;a_1b_2-a_2b_1)\)。</li>
+        <li>逆轉 \(\theta\) 矩陣：\(\begin{bmatrix}\cos\theta&amp;-\sin\theta\\ \sin\theta&amp;\cos\theta\end{bmatrix}\)。</li>
+        <li>軸傾角 \(\theta\) 鏡射：\(\begin{bmatrix}\cos 2\theta&amp;\sin 2\theta\\ \sin 2\theta&amp;-\cos 2\theta\end{bmatrix}\)。</li>
+        <li>二階反矩陣：\(\frac{1}{ad-bc}\begin{bmatrix}d&amp;-b\\-c&amp;a\end{bmatrix}\)。</li>
+        <li>柯西不等式：\((a_1^2+a_2^2)(b_1^2+b_2^2)\ge (a_1b_1+a_2b_2)^2\)。</li>
+        <li>期望值線性性：\(E(aX+bY+c)=aE(X)+bE(Y)+c\)。</li>
+      </ol>
+    </div>
+  </div>
+
+  <h2 id="cheat-sec-3">03 / 考場 10 大高頻地雷檢查清單</h2>
+  <div class="ed-block warn-block">
+    <div class="block-label">CRITICAL CHECKLIST / 交卷前務必核對</div>
+    <ol>
+      <li><strong>對數真數大於 0、底數不等於 1</strong>：解完方程務必代回檢驗（區分 \(\log(x^2)\) 與 \(2\log x\) 定義域）。</li>
+      <li><strong>一般式判圓</strong>：\(x^2+y^2+dx+ey+f=0\) 須檢查 \(d^2+e^2-4f&gt;0\)。</li>
+      <li><strong>負數高斯符號</strong>：\([-3.1] = -4\)，而非 \(-3\)。</li>
+      <li><strong>外積中間項變號</strong>：交叉相乘寫兩遍遮頭尾，第二分量務必變號。</li>
+      <li><strong>兩平面銳夾角</strong>：分子 \(\vec{n}_1\cdot\vec{n}_2\) 必須取絕對值。</li>
+      <li><strong>平行線／平面距離</strong>：須先將 \(x,y,z\) 係數統一才能套差值公式。</li>
+      <li><strong>圓切線漏鉛直線</strong>：設點斜式若僅解出一個斜率 \(m\)，另一條切線必為鉛直線 \(x=x_0\)。</li>
+      <li><strong>旋轉矩陣負號</strong>：逆時針轉右上負、左下正；順時針則相反。</li>
+      <li><strong>迴歸斜率不等於相關係數</strong>：斜率為 \(r\frac{\sigma_Y}{\sigma_X}\)，僅當標準差相等時才等於 \(r\)。</li>
+      <li><strong>多選題寧缺勿濫</strong>：錯 1 剩 3 分、錯 2 剩 1 分、錯 3 歸零；沒把握的選項勿亂劃。</li>
+    </ol>
+  </div>
+</section>

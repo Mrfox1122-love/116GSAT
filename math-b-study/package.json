@@ -1,0 +1,14 @@
+{
+  "name": "gsat-math-b-study",
+  "version": "1.0.0",
+  "private": true,
+  "description": "學測數學B 互動複習網頁與可列印講義系統（112-115歷屆＋模擬卷）",
+  "scripts": {
+    "build": "node build.js",
+    "check": "node tools/check-answers.js",
+    "pdf": "node build-pdf.js"
+  },
+  "devDependencies": {
+    "katex": "^0.16.11"
+  }
+}

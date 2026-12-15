@@ -1,0 +1,1301 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>學測四年命題分析（112–115）— 學測六科複習全書</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f7f5f0;
+  --surface: #eeebe4;
+  --ink: #141413;
+  --ink2: #5c5850;
+  --ink3: #868178;
+  --rule: #d5d0c5;
+  --accent: #b5382a;
+  --accent-soft: rgba(181, 56, 42, 0.08);
+  --font-serif: "Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
+  --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #111110;
+  --surface: #1b1a18;
+  --ink: #edeae4;
+  --ink2: #a5a096;
+  --ink3: #757168;
+  --rule: #2d2b27;
+  --accent: #e05a47;
+  --accent-soft: rgba(224, 90, 71, 0.12);
+}
+
+* { box-sizing: border-box; }
+
+html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 15.5px;
+  line-height: 1.72;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  background: var(--bg);
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Sticky Top Editorial Navigation Bar */
+.portal-bar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--bg);
+  border-bottom: 1px solid var(--ink);
+}
+.portal-bar-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 10px 28px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 18px;
+}
+.bar-brand {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--ink);
+}
+.bar-brand-code {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}
+.bar-brand-title {
+  font-family: var(--font-serif);
+  font-size: 16.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.bar-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 16px;
+}
+.bar-nav a {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink2);
+  text-decoration: none;
+  padding: 3px 0;
+  border-bottom: 1px solid transparent;
+  white-space: nowrap;
+}
+.bar-nav a:hover, .bar-nav a.active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.bar-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.iconbtn {
+  border: 1px solid var(--rule);
+  background: transparent;
+  color: var(--ink);
+  border-radius: 0;
+  padding: 5px 11px;
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.iconbtn:hover { border-color: var(--ink); }
+
+.wrap {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 36px 28px 80px;
+}
+
+.kicker {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(28px, 3.6vw, 42px);
+  line-height: 1.15;
+  margin: 0 0 12px;
+  letter-spacing: -0.02em;
+}
+h2 {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  margin: 0 0 10px;
+  padding-top: 14px;
+  border-top: 2px solid var(--ink);
+  line-height: 1.25;
+}
+h3 {
+  font-family: var(--font-serif);
+  font-size: 17.5px;
+  margin: 30px 0 8px;
+  line-height: 1.3;
+}
+p { margin: 8px 0; }
+.lead {
+  margin: 0 0 16px;
+  color: var(--ink2);
+  font-size: 15.5px;
+  max-width: 68ch;
+  line-height: 1.72;
+}
+.meta {
+  color: var(--ink2);
+  max-width: 72ch;
+  font-size: 14.5px;
+}
+.fine {
+  color: var(--ink2);
+  font-size: 13px;
+  max-width: 78ch;
+  line-height: 1.65;
+}
+
+/* Masthead */
+.masthead-split {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: 36px;
+  padding-bottom: 24px;
+  border-bottom: 2px solid var(--ink);
+  margin-bottom: 20px;
+  align-items: end;
+}
+.stat-ledger {
+  border-top: 1px solid var(--ink);
+}
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.stat-row .slabel { font-size: 13px; color: var(--ink2); }
+.stat-row .sval {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.stat-row .sval.accent { color: var(--accent); }
+
+/* Subject Tab Bar */
+.tab-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 24px;
+}
+.tab-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.tbtn {
+  border: 1px solid var(--rule);
+  background: transparent;
+  color: var(--ink2);
+  border-radius: 0;
+  padding: 6px 13px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+.tbtn:hover { border-color: var(--ink); color: var(--ink); }
+.tbtn.on {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg);
+}
+
+/* Panels */
+.panel { display: none; }
+.panel.on { display: block; margin-bottom: 44px; }
+body.show-all .panel { display: block; margin-bottom: 52px; }
+body.show-all #overview { display: block; }
+
+/* Overview Cards (Editorial Broadsheet Grid) */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px 24px;
+  margin: 18px 0 28px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+  padding: 16px 0;
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 0.12s;
+}
+.card:hover { border-top-color: var(--accent); }
+.card-kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+.card h3 { margin: 0; font-size: 20px; }
+.card .big {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 700;
+  margin: 2px 0;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.card .big small {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink2);
+}
+.card p.card-desc {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--ink2);
+  line-height: 1.65;
+}
+.card-foot {
+  margin-top: auto;
+  padding-top: 6px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.card:hover .card-foot { color: var(--accent); }
+
+/* Summary Lists */
+.sum {
+  padding-left: 20px;
+  max-width: 78ch;
+  margin: 12px 0 18px;
+}
+.sum li { margin: 6px 0; line-height: 1.72; }
+
+/* Sub-discipline Filter & Proportion Strip */
+.sub-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px 18px;
+  padding: 10px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  margin: 14px 0;
+}
+.sub-filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.sub-filter-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink2);
+  margin-right: 4px;
+}
+.fbtn {
+  border: 1px solid var(--rule);
+  background: transparent;
+  color: var(--ink2);
+  border-radius: 0;
+  padding: 4px 10px;
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.fbtn:hover { border-color: var(--ink); color: var(--ink); }
+.fbtn.on {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.share-strip {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 16px;
+  background: var(--surface);
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  margin: 14px 0;
+}
+.share-bar {
+  display: flex;
+  width: 100%;
+  height: 12px;
+  border: 1px solid var(--ink);
+  overflow: hidden;
+}
+.share-seg { height: 100%; }
+.share-seg.s1 { background: var(--ink); }
+.share-seg.s2 { background: var(--accent); }
+.share-seg.s3 { background: var(--ink2); }
+.share-seg.s4 { background: var(--ink3); }
+.share-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  font-size: 12.5px;
+  color: var(--ink2);
+}
+.share-leg-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.share-swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border: 1px solid var(--ink);
+}
+.share-swatch.s1 { background: var(--ink); }
+.share-swatch.s2 { background: var(--accent); border-color: var(--accent); }
+.share-swatch.s3 { background: var(--ink2); border-color: var(--ink2); }
+.share-swatch.s4 { background: var(--ink3); border-color: var(--ink3); }
+
+/* Editorial Tables */
+.tablewrap {
+  overflow-x: auto;
+  margin: 12px 0;
+  max-width: 100%;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+th {
+  text-align: left;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 13px;
+  padding: 10px 10px;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  background: var(--surface);
+  white-space: nowrap;
+}
+td {
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: middle;
+}
+.num { text-align: right; white-space: nowrap; }
+th.num { text-align: right; }
+
+.heat {
+  background: color-mix(in srgb, var(--accent) var(--m), var(--bg));
+}
+.uname { min-width: 12em; }
+.barcell { min-width: 210px; white-space: nowrap; }
+.bar {
+  height: 12px;
+  border-radius: 0;
+  display: inline-block;
+  vertical-align: middle;
+  min-width: 2px;
+}
+.bar.b-lead { background: var(--accent); }
+.bar.b-core { background: var(--ink); }
+.bar.b-sup { background: var(--ink3); }
+.pct {
+  margin-left: 8px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Editorial Sub-discipline & Tier Tags (zero radius, zero rainbow) */
+.tag-ed {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 0 6px;
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--ink2);
+  background: var(--surface);
+  vertical-align: middle;
+}
+.tier {
+  display: inline-block;
+  padding: 1px 9px;
+  border-radius: 0;
+  font-size: 12px;
+  font-weight: 700;
+  border: 1px solid var(--rule);
+  white-space: nowrap;
+}
+.t-先攻 {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}
+.t-穩固 {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+.t-補強 {
+  background: transparent;
+  color: var(--ink2);
+  border-color: var(--rule);
+}
+
+tr.is-hidden-row { display: none; }
+
+.plain td { vertical-align: top; }
+.plain td:first-child { white-space: nowrap; font-weight: 600; }
+
+/* Mini Horizontal Bars (English Sub-analysis) */
+.mini {
+  display: grid;
+  gap: 8px;
+  max-width: 680px;
+  margin: 12px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  padding: 12px 0;
+}
+.mrow {
+  display: grid;
+  grid-template-columns: 15em 1fr 4.5em;
+  gap: 12px;
+  align-items: center;
+  font-size: 13.5px;
+}
+.mtrack {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  height: 12px;
+}
+.mrow .pct { margin: 0; text-align: right; }
+
+/* Panel Quick Action Footer */
+.panel-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule);
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  border-radius: 0;
+  padding: 7px 14px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn:hover { background: var(--surface); }
+.btn.primary { background: var(--ink); color: var(--bg); }
+.btn.primary:hover { opacity: 0.88; }
+.btn.accent { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+.btn.accent:hover { opacity: 0.88; }
+
+.ed-note {
+  background: var(--surface);
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+  padding: 14px 18px;
+  margin: 18px 0;
+  font-size: 13.5px;
+  color: var(--ink2);
+}
+
+/* Footer */
+.portal-foot {
+  margin-top: 56px;
+  padding-top: 18px;
+  border-top: 2px solid var(--ink);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px 24px;
+  font-size: 13px;
+  color: var(--ink2);
+}
+.portal-foot a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--rule);
+}
+.portal-foot a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+@media (max-width: 920px) {
+  .portal-bar { position: static; }
+  .portal-bar-inner { padding: 10px 16px; }
+  .wrap { padding: 24px 16px 64px; }
+  .masthead-split { grid-template-columns: 1fr; gap: 18px; }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .cards { grid-template-columns: 1fr; }
+  .mrow { grid-template-columns: 9.5em 1fr 4em; }
+}
+</style>
+</head>
+<body>
+
+<header class="portal-bar">
+  <div class="portal-bar-inner">
+    <a class="bar-brand" href="./index.html">
+      <span class="bar-brand-code">GSAT 112–115</span>
+      <span class="bar-brand-title">學測六科複習全書總站</span>
+    </a>
+    <nav class="bar-nav" aria-label="總站頁面導覽">
+      <a href="./index.html">總目錄首頁</a>
+      <a href="./學測四年命題分析.html" class="active">四年命題分析</a>
+      <a href="./學測六科考試範圍.html">考試範圍整理</a>
+      <a href="./學測官方連結清單.html">官方連結清單</a>
+    </nav>
+    <div class="bar-tools">
+      <button type="button" class="iconbtn" id="themeBtn" aria-label="切換深淺色紙面">切換紙面</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <section class="masthead-split">
+    <div>
+      <div class="kicker">GSAT 112–115 EMPIRICAL AUDIT ・ 1,013 道大考真題統計</div>
+      <h1>學測四年命題分析</h1>
+      <p class="lead">統計 112 至 115 學年度大考中心公布之國文、英文、數學 A、數學 B、社會、自然六科正式試題與配分。將每題歸入對應核心單元，依四年平均配分占比區分「先攻（前 50%）／穩固（50–80%）／補強（其餘）」，協助優先鎖定高投報率主戰場。</p>
+    </div>
+    <div class="stat-ledger" aria-label="分析統計基準">
+      <div class="stat-row">
+        <span class="slabel">統計學年度區間</span>
+        <span class="sval">112 – 115</span>
+      </div>
+      <div class="stat-row">
+        <span class="slabel">涵蓋正式試卷數</span>
+        <span class="sval">28 份試卷</span>
+      </div>
+      <div class="stat-row">
+        <span class="slabel">已歸類歷屆試題總量</span>
+        <span class="sval">1,013 題</span>
+      </div>
+      <div class="stat-row">
+        <span class="slabel">先攻判斷基準</span>
+        <span class="sval accent">累計配分前 50%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subject Switch Bar -->
+  <div class="tab-strip">
+    <nav class="tab-group" id="tabNav" aria-label="考科分析切換">
+      <a class="tbtn on" href="#overview" data-tab="overview">總覽</a>
+      <a class="tbtn" href="#chinese" data-tab="chinese">國文</a>
+      <a class="tbtn" href="#english" data-tab="english">英文</a>
+      <a class="tbtn" href="#matha" data-tab="matha">數學 A</a>
+      <a class="tbtn" href="#mathb" data-tab="mathb">數學 B</a>
+      <a class="tbtn" href="#social" data-tab="social">社會</a>
+      <a class="tbtn" href="#science" data-tab="science">自然</a>
+    </nav>
+    <button type="button" class="iconbtn" id="toggleAllBtn">全部展開檢視</button>
+  </div>
+
+  <!-- Overview -->
+  <section id="overview" class="panel on">
+    <h2>先看這裡：每科先攻哪些單元</h2>
+    <p class="meta">將 112 到 115 學年度四年題目逐題歸類至單元，依配分計算四年平均占比。以下六張摘要卡為各科「先攻」群組（依占比由高到低累計至至少 50% 配分為止），點選即可檢視完整排名、逐年配分變化與跨單元連動分析。</p>
+
+    <div class="cards">
+      <a class="card" href="#chinese">
+        <div class="card-kicker">01 / CHINESE</div>
+        <h3>國文</h3>
+        <p class="big">2 <small>個核心單元 ≈ 50% 配分</small></p>
+        <p class="card-desc">國寫：知性題（資訊解讀＋短文）、國寫：情意題（抒情寫作）。國寫共占總分 50%，是拉開頂標與前標的最大關鍵。</p>
+        <div class="card-foot">查看國文完整數據 →</div>
+      </a>
+      <a class="card" href="#english">
+        <div class="card-kicker">02 / ENGLISH</div>
+        <h3>英文</h3>
+        <p class="big">3 <small>個核心題型 ＝ 54% 配分</small></p>
+        <p class="card-desc">閱讀測驗（3 篇題組 24%）、英文作文（雙段寫作 20%）、詞彙題（10%）。讀長文題型＋作文合計佔比超過七成。</p>
+        <div class="card-foot">查看英文完整數據 →</div>
+      </a>
+      <a class="card" href="#matha">
+        <div class="card-kicker">03 / MATH A</div>
+        <h3>數學 A</h3>
+        <p class="big">4 <small>個單元 ≈ 54% 配分</small></p>
+        <p class="card-desc">空間向量（16.2%）、三角函數（14.8%）、直線與圓（11.5%）、矩陣與方程組（11.2%）。幾何與線性代數主導中高分區。</p>
+        <div class="card-foot">查看數學 A 完整數據 →</div>
+      </a>
+      <a class="card" href="#mathb">
+        <div class="card-kicker">04 / MATH B</div>
+        <h3>數學 B</h3>
+        <p class="big">6 <small>個單元 ≈ 58% 配分</small></p>
+        <p class="card-desc">空間概念、多項式與函數、直線與圓、三角與週期、機率、數列級數與遞迴。考點分散於情境建模，各單元比重較平均。</p>
+        <div class="card-foot">查看數學 B 完整數據 →</div>
+      </a>
+      <a class="card" href="#social">
+        <div class="card-kicker">05 / SOCIAL STUDIES</div>
+        <h3>社會</h3>
+        <p class="big">5 <small>個單元 ≈ 53% 配分</small></p>
+        <p class="card-desc">世界史、臺灣史、經濟、政治與民主人權、中國史。13 個分類每年皆全數出現，跨科史地公整合題組比例逐年升高。</p>
+        <div class="card-foot">查看社會完整數據 →</div>
+      </a>
+      <a class="card" href="#science">
+        <div class="card-kicker">06 / NATURAL SCIENCE</div>
+        <h3>自然</h3>
+        <p class="big">8 <small>個單元 ≈ 56% 配分</small></p>
+        <p class="card-desc">反應與計量、生理與生態、遺傳與基因、演化與分類、原子與原子核、力學與能量、天文與宇宙、電與磁。四科總配分相當均衡。</p>
+        <div class="card-foot">查看自然完整數據 →</div>
+      </a>
+    </div>
+
+    <h3>如何配合全書使用這份分析</h3>
+    <ul class="sum">
+      <li><strong>時間有限時先守住「先攻」單元</strong>：先把該科占分前 50% 的核心題型練到穩定，再依序補強「穩固」區（50–80% 累計區間）。</li>
+      <li><strong>盯緊低占比但年年必出的固定題型</strong>：例如國文字音字形、數學排列組合與矩陣等投資報酬率極高的單元，題型穩定且容易在短時間拿分。</li>
+      <li><strong>直接銜接本站逐題全解與模擬卷</strong>：切換至各科分析頁底端，即可一鍵開啟對應科目複習全書、考前 30 秒急救箱、112–115 年逐題解析與考綱範圍對照。</li>
+    </ul>
+  </section>
+
+  <!-- 01 Chinese -->
+  <section id="chinese" class="panel">
+    <h2>01 / 國文命題分析</h2>
+    <p class="meta">滿分 100 分：國綜 100 分 × 0.5 ＋ 國寫 50 分。下表已將國綜各題型原始配分乘以 0.5，統一換算為占國文總分之實際比例。</p>
+    <ul class="sum">
+      <li>先攻 2 個單元（國寫知性題、國寫情意題）合計占 50.0% 配分，每年固定各占 25 分。</li>
+      <li>四年每年皆考的項目有 10／12 個；非每年出現者為「古典詩詞曲賞析」與「文章結構（排序／填入）」。</li>
+      <li>逐年變動最大的是「白話知性閱讀」，四年換算配分依序為 10 / 14 / 9 / 12 分。</li>
+      <li>國綜每年固定有字音字形 2 題（換算 2 分），以及一組跨文本混合題組（原始 22–24 分，換算後約 11–12 分，含簡答非選）。</li>
+    </ul>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>題型／能力</th>
+            <th>四年平均占比</th>
+            <th class="num">112</th>
+            <th class="num">113</th>
+            <th class="num">114</th>
+            <th class="num">115</th>
+            <th class="num">出現年數</th>
+            <th>建議</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="uname">國寫：知性題（資訊解讀＋短文）</td><td class="barcell"><div class="bar b-lead" style="width:62.0%"></div><span class="pct">25.0%</span></td><td class="num heat" style="--m:24%" title="112 學年度：25 分（25.0%）">25</td><td class="num heat" style="--m:24%" title="113 學年度：25 分（25.0%）">25</td><td class="num heat" style="--m:24%" title="114 學年度：25 分（25.0%）">25</td><td class="num heat" style="--m:24%" title="115 學年度：25 分（25.0%）">25</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr><td class="uname">國寫：情意題（抒情寫作）</td><td class="barcell"><div class="bar b-lead" style="width:62.0%"></div><span class="pct">25.0%</span></td><td class="num heat" style="--m:24%" title="112 學年度：25 分（25.0%）">25</td><td class="num heat" style="--m:24%" title="113 學年度：25 分（25.0%）">25</td><td class="num heat" style="--m:24%" title="114 學年度：25 分（25.0%）">25</td><td class="num heat" style="--m:24%" title="115 學年度：25 分（25.0%）">25</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr><td class="uname">混合題組（跨文本統整＋簡答）</td><td class="barcell"><div class="bar b-core" style="width:29.3%"></div><span class="pct">11.8%</span></td><td class="num heat" style="--m:22%" title="112 學年度：11 分（11.0%）">11</td><td class="num heat" style="--m:24%" title="113 學年度：12 分（12.0%）">12</td><td class="num heat" style="--m:24%" title="114 學年度：12 分（12.0%）">12</td><td class="num heat" style="--m:24%" title="115 學年度：12 分（12.0%）">12</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr><td class="uname">白話知性閱讀</td><td class="barcell"><div class="bar b-core" style="width:27.8%"></div><span class="pct">11.2%</span></td><td class="num heat" style="--m:20%" title="112 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:24%" title="113 學年度：14 分（14.0%）">14</td><td class="num heat" style="--m:18%" title="114 學年度：9 分（9.0%）">9</td><td class="num heat" style="--m:24%" title="115 學年度：12 分（12.0%）">12</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr><td class="uname">文言文閱讀</td><td class="barcell"><div class="bar b-core" style="width:22.3%"></div><span class="pct">9.0%</span></td><td class="num heat" style="--m:22%" title="112 學年度：11 分（11.0%）">11</td><td class="num heat" style="--m:16%" title="113 學年度：8 分（8.0%）">8</td><td class="num heat" style="--m:16%" title="114 學年度：8 分（8.0%）">8</td><td class="num heat" style="--m:18%" title="115 學年度：9 分（9.0%）">9</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr><td class="uname">字詞義與成語運用</td><td class="barcell"><div class="bar b-sup" style="width:9.9%"></div><span class="pct">4.0%</span></td><td class="num heat" style="--m:6%" title="112 學年度：3 分（3.0%）">3</td><td class="num heat" style="--m:8%" title="113 學年度：4 分（4.0%）">4</td><td class="num heat" style="--m:10%" title="114 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:8%" title="115 學年度：4 分（4.0%）">4</td><td class="num">4/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr><td class="uname">白話文學閱讀</td><td class="barcell"><div class="bar b-sup" style="width:9.4%"></div><span class="pct">3.8%</span></td><td class="num heat" style="--m:12%" title="112 學年度：6 分（6.0%）">6</td><td class="num heat" style="--m:8%" title="113 學年度：4 分（4.0%）">4</td><td class="num heat" style="--m:6%" title="114 學年度：3 分（3.0%）">3</td><td class="num heat" style="--m:4%" title="115 學年度：2 分（2.0%）">2</td><td class="num">4/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr><td class="uname">古典詩詞曲賞析</td><td class="barcell"><div class="bar b-sup" style="width:8.7%"></div><span class="pct">3.5%</span></td><td class="num heat" style="--m:8%" title="112 學年度：4 分（4.0%）">4</td><td class="num heat" style="--m:0%" title="113 學年度：0 分（0.0%）">0</td><td class="num heat" style="--m:10%" title="114 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:10%" title="115 學年度：5 分（5.0%）">5</td><td class="num">3/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr><td class="uname">字音字形</td><td class="barcell"><div class="bar b-sup" style="width:5.0%"></div><span class="pct">2.0%</span></td><td class="num heat" style="--m:4%" title="112 學年度：2 分（2.0%）">2</td><td class="num heat" style="--m:4%" title="113 學年度：2 分（2.0%）">2</td><td class="num heat" style="--m:4%" title="114 學年度：2 分（2.0%）">2</td><td class="num heat" style="--m:4%" title="115 學年度：2 分（2.0%）">2</td><td class="num">4/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr><td class="uname">語法與虛詞句式</td><td class="barcell"><div class="bar b-sup" style="width:5.0%"></div><span class="pct">2.0%</span></td><td class="num heat" style="--m:4%" title="112 學年度：2 分（2.0%）">2</td><td class="num heat" style="--m:4%" title="113 學年度：2 分（2.0%）">2</td><td class="num heat" style="--m:4%" title="114 學年度：2 分（2.0%）">2</td><td class="num heat" style="--m:4%" title="115 學年度：2 分（2.0%）">2</td><td class="num">4/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr><td class="uname">圖表與資料判讀</td><td class="barcell"><div class="bar b-sup" style="width:4.5%"></div><span class="pct">1.8%</span></td><td class="num heat" style="--m:2%" title="112 學年度：1 分（1.0%）">1</td><td class="num heat" style="--m:4%" title="113 學年度：2 分（2.0%）">2</td><td class="num heat" style="--m:6%" title="114 學年度：3 分（3.0%）">3</td><td class="num heat" style="--m:2%" title="115 學年度：1 分（1.0%）">1</td><td class="num">4/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr><td class="uname">文章結構（排序／填入）</td><td class="barcell"><div class="bar b-sup" style="width:2.5%"></div><span class="pct">1.0%</span></td><td class="num heat" style="--m:0%" title="112 學年度：0 分（0.0%）">0</td><td class="num heat" style="--m:4%" title="113 學年度：2 分（2.0%）">2</td><td class="num heat" style="--m:2%" title="114 學年度：1 分（1.0%）">1</td><td class="num heat" style="--m:2%" title="115 學年度：1 分（1.0%）">1</td><td class="num">3/4</td><td><span class="tier t-補強">補強</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine">年度欄為該項目當年換算配分（滿分 100 分），網格底色愈深代表占比愈高。建議欄依四年平均占比由高到低累計：前 50% 為「先攻」、50–80% 為「穩固」、其餘為「補強」。</p>
+
+    <h3>國寫四年題目總覽</h3>
+    <div class="tablewrap">
+      <table class="plain">
+        <thead><tr><th>學年度</th><th>知性題（問題一 4 分＋問題二 21 分）</th><th>情意題（25 分）</th></tr></thead>
+        <tbody>
+          <tr><td>112</td><td>比較福爾摩斯與華生的生活態度並表態</td><td>花草樹木的氣味記憶</td></tr>
+          <tr><td>113</td><td>「標籤」的正負作用與生活實例</td><td>縫隙的聯想</td></tr>
+          <tr><td>114</td><td>「擬社會互動」的特徵與正負影響</td><td>關於 52 赫茲，我想說的是……</td></tr>
+          <tr><td>115</td><td>人與動物的「臉」與倫理責任</td><td>隔在我們之間的種種</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine">知性題每年皆提供改寫自專書或學術文本之材料，問題一要求 80 字內精準摘要或對比，問題二要求 400 字內短文論證。情意題偏重經驗感知與關係意象。</p>
+
+    <div class="panel-actions">
+      <a class="btn primary" href="./chinese-study/index.html">進入國文複習全書 →</a>
+      <a class="btn" href="./chinese-study/index.html#cheat">30 秒急救箱</a>
+      <a class="btn accent" href="./chinese-study/index.html#exam115">115 真題全解</a>
+      <a class="btn" href="./學測六科考試範圍.html#scope-chinese">對照考試範圍</a>
+    </div>
+  </section>
+
+  <!-- 02 English -->
+  <section id="english" class="panel">
+    <h2>02 / 英文命題分析</h2>
+    <p class="meta">英文科各大題題型與配分在 112–115 四年間完全固定（滿分 100 分）；依占比由高到低排序後，前 3 項（閱讀測驗 24%、英文作文 20%、詞彙題 10%）即累計達 54% 先攻比重。</p>
+    <ul class="sum">
+      <li><strong>長文理解決定過半選擇題得分</strong>：閱讀測驗、文意選填、篇章結構、混合題皆需閱讀完整文本，合計 62 分選擇題中有 52 分依賴閱讀能力。</li>
+      <li><strong>非選擇題佔 28 分（近三成）</strong>：中譯英 8 分（2 句）＋ 英文作文 20 分（雙段式、至少 120 字）。</li>
+      <li><strong>詞彙題與綜合測驗合計 20 分</strong>：詞彙、綜合測驗、文意選填與混合題同為 10% 並列；綜合測驗中單字搭配與語意辨析佔最大宗。</li>
+      <li><strong>115 學年度起新制提醒</strong>：篇章結構由過往 4 選 4 調整為「5 選 4」（多 1 個干擾選項），佔比維持 8 分。</li>
+    </ul>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>題型</th>
+            <th>四年平均占比</th>
+            <th class="num">112</th>
+            <th class="num">113</th>
+            <th class="num">114</th>
+            <th class="num">115</th>
+            <th class="num">出現年數</th>
+            <th>建議</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="uname">閱讀測驗（3 篇題組）</td><td class="barcell"><div class="bar b-lead" style="width:62.0%"></div><span class="pct">24.0%</span></td><td class="num heat" style="--m:24%" title="112 學年度：24 分（24.0%）">24</td><td class="num heat" style="--m:24%" title="113 學年度：24 分（24.0%）">24</td><td class="num heat" style="--m:24%" title="114 學年度：24 分（24.0%）">24</td><td class="num heat" style="--m:24%" title="115 學年度：24 分（24.0%）">24</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr><td class="uname">英文作文（引導式雙段寫作）</td><td class="barcell"><div class="bar b-lead" style="width:51.7%"></div><span class="pct">20.0%</span></td><td class="num heat" style="--m:22%" title="112 學年度：20 分（20.0%）">20</td><td class="num heat" style="--m:22%" title="113 學年度：20 分（20.0%）">20</td><td class="num heat" style="--m:22%" title="114 學年度：20 分（20.0%）">20</td><td class="num heat" style="--m:22%" title="115 學年度：20 分（20.0%）">20</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr><td class="uname">詞彙題（Level 1–5 為主）</td><td class="barcell"><div class="bar b-lead" style="width:25.8%"></div><span class="pct">10.0%</span></td><td class="num heat" style="--m:14%" title="112 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="113 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="114 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="115 學年度：10 分（10.0%）">10</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr><td class="uname">綜合測驗（克漏字）</td><td class="barcell"><div class="bar b-core" style="width:25.8%"></div><span class="pct">10.0%</span></td><td class="num heat" style="--m:14%" title="112 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="113 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="114 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="115 學年度：10 分（10.0%）">10</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr><td class="uname">文意選填（10 選 10）</td><td class="barcell"><div class="bar b-core" style="width:25.8%"></div><span class="pct">10.0%</span></td><td class="num heat" style="--m:14%" title="112 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="113 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="114 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="115 學年度：10 分（10.0%）">10</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr><td class="uname">混合題（閱讀＋簡答／填充）</td><td class="barcell"><div class="bar b-core" style="width:25.8%"></div><span class="pct">10.0%</span></td><td class="num heat" style="--m:14%" title="112 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="113 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="114 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="115 學年度：10 分（10.0%）">10</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr><td class="uname">篇章結構（115 新制 5 選 4）</td><td class="barcell"><div class="bar b-sup" style="width:20.7%"></div><span class="pct">8.0%</span></td><td class="num heat" style="--m:10%" title="112 學年度：8 分（8.0%）">8</td><td class="num heat" style="--m:10%" title="113 學年度：8 分（8.0%）">8</td><td class="num heat" style="--m:10%" title="114 學年度：8 分（8.0%）">8</td><td class="num heat" style="--m:10%" title="115 學年度：8 分（8.0%）">8</td><td class="num">4/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr><td class="uname">中譯英（2 句）</td><td class="barcell"><div class="bar b-sup" style="width:20.7%"></div><span class="pct">8.0%</span></td><td class="num heat" style="--m:10%" title="112 學年度：8 分（8.0%）">8</td><td class="num heat" style="--m:10%" title="113 學年度：8 分（8.0%）">8</td><td class="num heat" style="--m:10%" title="114 學年度：8 分（8.0%）">8</td><td class="num heat" style="--m:10%" title="115 學年度：8 分（8.0%）">8</td><td class="num">4/4</td><td><span class="tier t-補強">補強</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine">年度欄為該題型當年配分（滿分 100 分）。詞彙、綜合測驗、文意選填與混合題同為 10.0%，依累計至 54% 處切分先攻與穩固門檻。</p>
+
+    <h3>32 篇文章的主題分布（四年各 8 篇）</h3>
+    <div class="mini">
+      <div class="mrow"><span class="mlabel">醫學健康與心理</span><div class="mtrack"><div class="bar b-core" style="width:100%"></div></div><span class="pct">8 篇</span></div>
+      <div class="mrow"><span class="mlabel">歷史與文化</span><div class="mtrack"><div class="bar b-core" style="width:100%"></div></div><span class="pct">8 篇</span></div>
+      <div class="mrow"><span class="mlabel">社會、商業與生活旅遊</span><div class="mtrack"><div class="bar b-core" style="width:100%"></div></div><span class="pct">8 篇</span></div>
+      <div class="mrow"><span class="mlabel">自然生態與動物</span><div class="mtrack"><div class="bar b-core" style="width:62%"></div></div><span class="pct">5 篇</span></div>
+      <div class="mrow"><span class="mlabel">科學與科技發明</span><div class="mtrack"><div class="bar b-core" style="width:38%"></div></div><span class="pct">3 篇</span></div>
+    </div>
+    <p class="fine">主題統計涵蓋綜合測驗、文意選填、篇章結構、閱讀測驗與混合題之全部文本；醫療心理、歷史文化與社會生活三類各占四分之一。</p>
+
+    <h3>詞彙題 40 題之答案詞性統計</h3>
+    <div class="mini">
+      <div class="mrow"><span class="mlabel">名詞（N）</span><div class="mtrack"><div class="bar b-core" style="width:100%"></div></div><span class="pct">12 題</span></div>
+      <div class="mrow"><span class="mlabel">動詞（V）</span><div class="mtrack"><div class="bar b-core" style="width:100%"></div></div><span class="pct">12 題</span></div>
+      <div class="mrow"><span class="mlabel">形容詞（Adj）</span><div class="mtrack"><div class="bar b-core" style="width:100%"></div></div><span class="pct">12 題</span></div>
+      <div class="mrow"><span class="mlabel">副詞（Adv）</span><div class="mtrack"><div class="bar b-core" style="width:33%"></div></div><span class="pct">4 題</span></div>
+    </div>
+    <p class="fine">每年 10 題中固定出現 1 題副詞，其餘名詞、動詞、形容詞各約 3 題。兼類詞依題幹語境詞性歸類。</p>
+
+    <h3>綜合測驗 40 個空格考點分布</h3>
+    <div class="mini">
+      <div class="mrow"><span class="mlabel">單字詞彙辨析</span><div class="mtrack"><div class="bar b-lead" style="width:100%"></div></div><span class="pct">18 題</span></div>
+      <div class="mrow"><span class="mlabel">片語與轉折連接詞</span><div class="mtrack"><div class="bar b-lead" style="width:72%"></div></div><span class="pct">13 題</span></div>
+      <div class="mrow"><span class="mlabel">文法（關代、時態、助動詞、分詞等）</span><div class="mtrack"><div class="bar b-lead" style="width:50%"></div></div><span class="pct">9 題</span></div>
+    </div>
+
+    <h3>中譯英與作文四年題目對照</h3>
+    <div class="tablewrap">
+      <table class="plain">
+        <thead><tr><th>學年度</th><th>中譯英主題（2 句共 8 分）</th><th>作文主題（兩段式引導寫作、至少 120 字）</th></tr></thead>
+        <tbody>
+          <tr><td>112</td><td>歷史證明戰爭造成災難；避免衝突、確保和平</td><td>表情符號（emoji）：為何喜歡用，與可能造成的誤會</td></tr>
+          <tr><td>113</td><td>選舉季政治人物拜廟</td><td>青少年三種困擾，選一個請機器人助手解決</td></tr>
+          <tr><td>114</td><td>想像與創意推動科技進步；科幻物件成真</td><td>颱風假：對比圖描述，加上自己的看法</td></tr>
+          <tr><td>115</td><td>英文老師增加課堂英語比例；依程度分組</td><td>寵物角色改變：圖片描述，再說原因與影響</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine">四年作文皆延續「第一段描述圖表或現象，第二段闡述看法或個人經驗」的雙段式架構，適合建立固定審題與段落展開流程。</p>
+
+    <div class="panel-actions">
+      <a class="btn primary" href="./english-study/index.html">進入英文複習全書 →</a>
+      <a class="btn" href="./english-study/index.html#cheat">30 秒急救箱</a>
+      <a class="btn accent" href="./english-study/index.html#exam115">115 真題全解</a>
+      <a class="btn" href="./學測六科考試範圍.html#scope-english">對照考試範圍</a>
+    </div>
+  </section>
+
+  <!-- 03 Math A -->
+  <section id="matha" class="panel">
+    <h2>03 / 數學 A 命題分析</h2>
+    <p class="meta">滿分 100 分：單選 30 分、多選 30 分、選填 25 分、混合題組 15 分。每題以最核心的主測驗單元統計。</p>
+    <ul class="sum">
+      <li>先攻 4 個單元（空間向量、三角函數、直線與圓、矩陣與方程組）合計約占 53.7% 配分。</li>
+      <li>四年每年都出現的單元有 10／11 個；唯一未每年單獨命題者為「數列級數」。</li>
+      <li>逐年配分變動最大的是「空間向量」，四年依序為 20 / 20 / 10 / 15 分。</li>
+    </ul>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>單元</th>
+            <th>四年平均占比</th>
+            <th class="num">112</th>
+            <th class="num">113</th>
+            <th class="num">114</th>
+            <th class="num">115</th>
+            <th class="num">出現年數</th>
+            <th>建議</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="uname">空間向量</td><td class="barcell"><div class="bar b-lead" style="width:62.0%"></div><span class="pct">16.2%</span></td><td class="num heat" style="--m:24%" title="112 學年度：20 分（20.0%）">20</td><td class="num heat" style="--m:24%" title="113 學年度：20 分（20.0%）">20</td><td class="num heat" style="--m:14%" title="114 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:19%" title="115 學年度：15 分（15.0%）">15</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr><td class="uname">三角函數</td><td class="barcell"><div class="bar b-lead" style="width:56.6%"></div><span class="pct">14.8%</span></td><td class="num heat" style="--m:23%" title="112 學年度：19 分（19.0%）">19</td><td class="num heat" style="--m:19%" title="113 學年度：15 分（15.0%）">15</td><td class="num heat" style="--m:19%" title="114 學年度：15 分（15.0%）">15</td><td class="num heat" style="--m:14%" title="115 學年度：10 分（10.0%）">10</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr><td class="uname">直線與圓</td><td class="barcell"><div class="bar b-lead" style="width:44.0%"></div><span class="pct">11.5%</span></td><td class="num heat" style="--m:15%" title="112 學年度：11 分（11.0%）">11</td><td class="num heat" style="--m:14%" title="113 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="114 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:19%" title="115 學年度：15 分（15.0%）">15</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr><td class="uname">矩陣與方程組</td><td class="barcell"><div class="bar b-lead" style="width:42.9%"></div><span class="pct">11.2%</span></td><td class="num heat" style="--m:14%" title="112 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="113 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:19%" title="114 學年度：15 分（15.0%）">15</td><td class="num heat" style="--m:14%" title="115 學年度：10 分（10.0%）">10</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr><td class="uname">多項式與函數</td><td class="barcell"><div class="bar b-core" style="width:38.3%"></div><span class="pct">10.0%</span></td><td class="num heat" style="--m:8%" title="112 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:14%" title="113 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="114 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:19%" title="115 學年度：15 分（15.0%）">15</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr><td class="uname">指對數</td><td class="barcell"><div class="bar b-core" style="width:33.7%"></div><span class="pct">8.8%</span></td><td class="num heat" style="--m:8%" title="112 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:14%" title="113 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="114 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="115 學年度：10 分（10.0%）">10</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr><td class="uname">機率</td><td class="barcell"><div class="bar b-core" style="width:28.7%"></div><span class="pct">7.5%</span></td><td class="num heat" style="--m:8%" title="112 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:8%" title="113 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:14%" title="114 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="115 學年度：10 分（10.0%）">10</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr><td class="uname">統計</td><td class="barcell"><div class="bar b-sup" style="width:23.7%"></div><span class="pct">6.2%</span></td><td class="num heat" style="--m:8%" title="112 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:14%" title="113 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:8%" title="114 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:8%" title="115 學年度：5 分（5.0%）">5</td><td class="num">4/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr><td class="uname">排列組合</td><td class="barcell"><div class="bar b-sup" style="width:19.1%"></div><span class="pct">5.0%</span></td><td class="num heat" style="--m:8%" title="112 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:8%" title="113 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:8%" title="114 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:8%" title="115 學年度：5 分（5.0%）">5</td><td class="num">4/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr><td class="uname">平面向量</td><td class="barcell"><div class="bar b-sup" style="width:19.1%"></div><span class="pct">5.0%</span></td><td class="num heat" style="--m:8%" title="112 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:8%" title="113 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:8%" title="114 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:8%" title="115 學年度：5 分（5.0%）">5</td><td class="num">4/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr><td class="uname">數列級數</td><td class="barcell"><div class="bar b-sup" style="width:14.5%"></div><span class="pct">3.8%</span></td><td class="num heat" style="--m:14%" title="112 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:0%" title="113 學年度：0 分（0.0%）">0</td><td class="num heat" style="--m:8%" title="114 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:0%" title="115 學年度：0 分（0.0%）">0</td><td class="num">2/4</td><td><span class="tier t-補強">補強</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine">年度欄為該單元當年配分（滿分 100 分）。建議欄依累計占比分級：前 50% 先攻、50–80% 穩固、其餘補強。</p>
+
+    <h3>常被綁在一起的單元</h3>
+    <ul class="sum">
+      <li><strong>三角函數</strong> 與 <strong>矩陣與方程組</strong>：四年共 3 題同時牽涉（旋轉矩陣與三角求值）</li>
+      <li><strong>指對數</strong> 與 <strong>數列級數</strong>：四年共 2 題同時牽涉</li>
+      <li><strong>三角函數</strong> 與 <strong>直線與圓</strong>：四年共 2 題同時牽涉</li>
+      <li><strong>指對數</strong> 與 <strong>統計</strong>、<strong>機率</strong> 與 <strong>空間向量</strong>、<strong>多項式與函數</strong> 與 <strong>數列級數</strong>：各 1 題同時牽涉</li>
+    </ul>
+    <p class="fine">僅統計單題同時涉及兩個核心觀念之複合題型，主單元仍依解題關鍵歸類。</p>
+
+    <h3>第貳部分混合題（15 分）四年考點</h3>
+    <div class="tablewrap">
+      <table class="plain">
+        <thead><tr><th>學年度</th><th>混合題組核心主題與考法</th></tr></thead>
+        <tbody>
+          <tr><td>112</td><td>坐標平面上的圓與三角函數（線段長、點坐標、四邊形面積）</td></tr>
+          <tr><td>113</td><td>空間向量（平面 x − z = 4 的投影點與夾角、不等式與最短距離）</td></tr>
+          <tr><td>114</td><td>矩陣（旋轉矩陣的次方）、三角與直線交點</td></tr>
+          <tr><td>115</td><td>空間向量（平行六面體的外積、平面方程式、體積）</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="panel-actions">
+      <a class="btn primary" href="./math-a-study/index.html">進入數 A 複習全書 →</a>
+      <a class="btn" href="./math-a-study/index.html#cheat">30 秒急救箱</a>
+      <a class="btn accent" href="./math-a-study/index.html#exam115">115 真題全解</a>
+      <a class="btn" href="./學測六科考試範圍.html#scope-matha">對照考試範圍</a>
+    </div>
+  </section>
+
+  <!-- 04 Math B -->
+  <section id="mathb" class="panel">
+    <h2>04 / 數學 B 命題分析</h2>
+    <p class="meta">滿分 100 分：單選 35 分、多選 25 分、選填 25 分、混合題組 15 分。每題以主要測驗單元計分。</p>
+    <ul class="sum">
+      <li>先攻 6 個單元（空間概念、多項式與函數、直線與圓、三角與週期、機率、數列級數與遞迴）合計約占 58.0% 配分。</li>
+      <li>四年每年都出現的單元有 10／13 個；未每年單獨命題者為「平面向量」、「圓錐曲線」、「實數與絕對值」。</li>
+      <li>逐年變動最大的是「空間概念」與「直線與圓」（分別落在 5–20 分區間）。</li>
+    </ul>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th>單元</th>
+            <th>四年平均占比</th>
+            <th class="num">112</th>
+            <th class="num">113</th>
+            <th class="num">114</th>
+            <th class="num">115</th>
+            <th class="num">出現年數</th>
+            <th>建議</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="uname">空間概念</td><td class="barcell"><div class="bar b-lead" style="width:62.0%"></div><span class="pct">11.2%</span></td><td class="num heat" style="--m:8%" title="112 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:24%" title="113 學年度：20 分（20.0%）">20</td><td class="num heat" style="--m:14%" title="114 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="115 學年度：10 分（10.0%）">10</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr><td class="uname">多項式與函數</td><td class="barcell"><div class="bar b-lead" style="width:55.4%"></div><span class="pct">10.0%</span></td><td class="num heat" style="--m:14%" title="112 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="113 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="114 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="115 學年度：10 分（10.0%）">10</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr><td class="uname">直線與圓</td><td class="barcell"><div class="bar b-lead" style="width:55.4%"></div><span class="pct">10.0%</span></td><td class="num heat" style="--m:14%" title="112 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:8%" title="113 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:8%" title="114 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:24%" title="115 學年度：20 分（20.0%）">20</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr><td class="uname">三角與週期</td><td class="barcell"><div class="bar b-lead" style="width:50.9%"></div><span class="pct">9.2%</span></td><td class="num heat" style="--m:14%" title="112 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:8%" title="113 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:17%" title="114 學年度：12 分（12.0%）">12</td><td class="num heat" style="--m:14%" title="115 學年度：10 分（10.0%）">10</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr><td class="uname">機率</td><td class="barcell"><div class="bar b-lead" style="width:48.7%"></div><span class="pct">8.8%</span></td><td class="num heat" style="--m:8%" title="112 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:14%" title="113 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="114 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="115 學年度：10 分（10.0%）">10</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr><td class="uname">數列級數與遞迴</td><td class="barcell"><div class="bar b-lead" style="width:48.7%"></div><span class="pct">8.8%</span></td><td class="num heat" style="--m:8%" title="112 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:14%" title="113 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="114 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="115 學年度：10 分（10.0%）">10</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr><td class="uname">平面向量</td><td class="barcell"><div class="bar b-core" style="width:48.7%"></div><span class="pct">8.8%</span></td><td class="num heat" style="--m:20%" title="112 學年度：15 分（15.0%）">15</td><td class="num heat" style="--m:14%" title="113 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="114 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:0%" title="115 學年度：0 分（0.0%）">0</td><td class="num">3/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr><td class="uname">指對數與成長</td><td class="barcell"><div class="bar b-core" style="width:45.4%"></div><span class="pct">8.2%</span></td><td class="num heat" style="--m:14%" title="112 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:14%" title="113 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:12%" title="114 學年度：8 分（8.0%）">8</td><td class="num heat" style="--m:8%" title="115 學年度：5 分（5.0%）">5</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr><td class="uname">統計</td><td class="barcell"><div class="bar b-core" style="width:34.3%"></div><span class="pct">6.2%</span></td><td class="num heat" style="--m:8%" title="112 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:14%" title="113 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:8%" title="114 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:8%" title="115 學年度：5 分（5.0%）">5</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr><td class="uname">排列組合</td><td class="barcell"><div class="bar b-sup" style="width:34.3%"></div><span class="pct">6.2%</span></td><td class="num heat" style="--m:14%" title="112 學年度：10 分（10.0%）">10</td><td class="num heat" style="--m:8%" title="113 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:8%" title="114 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:8%" title="115 學年度：5 分（5.0%）">5</td><td class="num">4/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr><td class="uname">矩陣</td><td class="barcell"><div class="bar b-sup" style="width:27.7%"></div><span class="pct">5.0%</span></td><td class="num heat" style="--m:8%" title="112 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:8%" title="113 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:8%" title="114 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:8%" title="115 學年度：5 分（5.0%）">5</td><td class="num">4/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr><td class="uname">圓錐曲線</td><td class="barcell"><div class="bar b-sup" style="width:21.0%"></div><span class="pct">3.8%</span></td><td class="num heat" style="--m:8%" title="112 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:0%" title="113 學年度：0 分（0.0%）">0</td><td class="num heat" style="--m:8%" title="114 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:8%" title="115 學年度：5 分（5.0%）">5</td><td class="num">3/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr><td class="uname">實數與絕對值</td><td class="barcell"><div class="bar b-sup" style="width:21.0%"></div><span class="pct">3.8%</span></td><td class="num heat" style="--m:8%" title="112 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:0%" title="113 學年度：0 分（0.0%）">0</td><td class="num heat" style="--m:8%" title="114 學年度：5 分（5.0%）">5</td><td class="num heat" style="--m:8%" title="115 學年度：5 分（5.0%）">5</td><td class="num">3/4</td><td><span class="tier t-補強">補強</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine">年度欄為該單元當年配分（滿分 100 分）。建議欄依累計占比分級：前 50% 先攻、50–80% 穩固、其餘補強。</p>
+
+    <h3>常被綁在一起的單元</h3>
+    <ul class="sum">
+      <li><strong>三角與週期</strong> 與 <strong>數列級數與遞迴</strong>：四年共 3 題同時牽涉</li>
+      <li><strong>排列組合</strong> 與 <strong>數列級數與遞迴</strong>：四年共 2 題同時牽涉</li>
+      <li><strong>平面向量</strong> 與 <strong>直線與圓</strong>、<strong>指對數與成長</strong> 與 <strong>數列級數與遞迴</strong>、<strong>平面向量</strong> 與 <strong>空間概念</strong>：各 1 題同時牽涉</li>
+    </ul>
+
+    <h3>第貳部分混合題（15 分）四年考點</h3>
+    <div class="tablewrap">
+      <table class="plain">
+        <thead><tr><th>學年度</th><th>混合題組核心主題與考法</th></tr></thead>
+        <tbody>
+          <tr><td>112</td><td>單點透視（平面向量與比例、坐標）</td></tr>
+          <tr><td>113</td><td>空間概念（截角四面體、體積與高度）</td></tr>
+          <tr><td>114</td><td>指數成長（UVI）與三角函數 sin 週期模型</td></tr>
+          <tr><td>115</td><td>直線與圓（星軌的圓方程式與旋轉）</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="panel-actions">
+      <a class="btn primary" href="./math-b-study/index.html">進入數 B 複習全書 →</a>
+      <a class="btn" href="./math-b-study/index.html#cheat">30 秒急救箱</a>
+      <a class="btn accent" href="./math-b-study/index.html#exam115">115 真題全解</a>
+      <a class="btn" href="./學測六科考試範圍.html#scope-mathb">對照考試範圍</a>
+    </div>
+  </section>
+
+  <!-- 05 Social -->
+  <section id="social" class="panel">
+    <h2>05 / 社會命題分析</h2>
+    <p class="meta">滿分 144 分（選擇題每題 2 分，非選擇題依題末標示配分，無多選扣分）。歷史、地理、公民三科比例每年均相當接近。</p>
+
+    <div class="share-strip" aria-label="社會三科四年合計配分比例">
+      <div class="share-bar">
+        <div class="share-seg s1" style="width:40.1%"></div>
+        <div class="share-seg s2" style="width:31.1%"></div>
+        <div class="share-seg s3" style="width:28.8%"></div>
+      </div>
+      <div class="share-legend">
+        <span class="share-leg-item"><span class="share-swatch s1"></span>歷史：231 分（40.1%）</span>
+        <span class="share-leg-item"><span class="share-swatch s2"></span>地理：179 分（31.1%）</span>
+        <span class="share-leg-item"><span class="share-swatch s3"></span>公民：166 分（28.8%）</span>
+        <span class="share-leg-item">四年總配分合計：576 分</span>
+      </div>
+    </div>
+
+    <ul class="sum">
+      <li>先攻 5 個單元（世界史、臺灣史、經濟、政治與民主人權、中國史）合計約占 53.1% 配分。</li>
+      <li>13 個細分單元在 112–115 四年皆達到 4/4 年全勤出現。</li>
+      <li>逐年變動幅度最大的是「世界史」，四年配分依序為 16 / 28 / 21 / 14 分。</li>
+    </ul>
+
+    <div class="sub-toolbar">
+      <div class="sub-filter-group" data-filter-target="socialTable">
+        <span class="sub-filter-label">依分科篩選</span>
+        <button type="button" class="fbtn on" data-sub="all">全部 (13)</button>
+        <button type="button" class="fbtn" data-sub="歷史">歷史 (4)</button>
+        <button type="button" class="fbtn" data-sub="地理">地理 (5)</button>
+        <button type="button" class="fbtn" data-sub="公民">公民 (4)</button>
+      </div>
+    </div>
+
+    <div class="tablewrap">
+      <table id="socialTable">
+        <thead>
+          <tr>
+            <th>單元</th>
+            <th>四年平均占比</th>
+            <th class="num">112</th>
+            <th class="num">113</th>
+            <th class="num">114</th>
+            <th class="num">115</th>
+            <th class="num">出現年數</th>
+            <th>建議</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-sub="歷史"><td class="uname">世界史<span class="tag-ed">歷史</span></td><td class="barcell"><div class="bar b-lead" style="width:62.0%"></div><span class="pct">13.7%</span></td><td class="num heat" style="--m:14%" title="112 學年度：16 分（11.1%）">16</td><td class="num heat" style="--m:24%" title="113 學年度：28 分（19.4%）">28</td><td class="num heat" style="--m:18%" title="114 學年度：21 分（14.6%）">21</td><td class="num heat" style="--m:12%" title="115 學年度：14 分（9.7%）">14</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr data-sub="歷史"><td class="uname">臺灣史<span class="tag-ed">歷史</span></td><td class="barcell"><div class="bar b-lead" style="width:58.8%"></div><span class="pct">13.0%</span></td><td class="num heat" style="--m:16%" title="112 學年度：19 分（13.2%）">19</td><td class="num heat" style="--m:12%" title="113 學年度：14 分（9.7%）">14</td><td class="num heat" style="--m:17%" title="114 學年度：20 分（13.9%）">20</td><td class="num heat" style="--m:19%" title="115 學年度：22 分（15.3%）">22</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr data-sub="公民"><td class="uname">經濟<span class="tag-ed">公民</span></td><td class="barcell"><div class="bar b-lead" style="width:47.1%"></div><span class="pct">10.4%</span></td><td class="num heat" style="--m:11%" title="112 學年度：13 分（9.0%）">13</td><td class="num heat" style="--m:15%" title="113 學年度：17 分（11.8%）">17</td><td class="num heat" style="--m:11%" title="114 學年度：13 分（9.0%）">13</td><td class="num heat" style="--m:15%" title="115 學年度：17 分（11.8%）">17</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr data-sub="公民"><td class="uname">政治與民主人權<span class="tag-ed">公民</span></td><td class="barcell"><div class="bar b-lead" style="width:40.3%"></div><span class="pct">8.9%</span></td><td class="num heat" style="--m:13%" title="112 學年度：15 分（10.4%）">15</td><td class="num heat" style="--m:12%" title="113 學年度：14 分（9.7%）">14</td><td class="num heat" style="--m:5%" title="114 學年度：6 分（4.2%）">6</td><td class="num heat" style="--m:14%" title="115 學年度：16 分（11.1%）">16</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr data-sub="歷史"><td class="uname">中國史<span class="tag-ed">歷史</span></td><td class="barcell"><div class="bar b-lead" style="width:32.1%"></div><span class="pct">7.1%</span></td><td class="num heat" style="--m:11%" title="112 學年度：13 分（9.0%）">13</td><td class="num heat" style="--m:7%" title="113 學年度：8 分（5.6%）">8</td><td class="num heat" style="--m:9%" title="114 學年度：10 分（6.9%）">10</td><td class="num heat" style="--m:9%" title="115 學年度：10 分（6.9%）">10</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr data-sub="地理"><td class="uname">區域與國際<span class="tag-ed">地理</span></td><td class="barcell"><div class="bar b-core" style="width:31.2%"></div><span class="pct">6.9%</span></td><td class="num heat" style="--m:2%" title="112 學年度：2 分（1.4%）">2</td><td class="num heat" style="--m:9%" title="113 學年度：10 分（6.9%）">10</td><td class="num heat" style="--m:10%" title="114 學年度：12 分（8.3%）">12</td><td class="num heat" style="--m:14%" title="115 學年度：16 分（11.1%）">16</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr data-sub="地理"><td class="uname">產業與經濟活動<span class="tag-ed">地理</span></td><td class="barcell"><div class="bar b-core" style="width:29.0%"></div><span class="pct">6.4%</span></td><td class="num heat" style="--m:7%" title="112 學年度：8 分（5.6%）">8</td><td class="num heat" style="--m:7%" title="113 學年度：8 分（5.6%）">8</td><td class="num heat" style="--m:13%" title="114 學年度：15 分（10.4%）">15</td><td class="num heat" style="--m:5%" title="115 學年度：6 分（4.2%）">6</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr data-sub="歷史"><td class="uname">東亞與海域交流<span class="tag-ed">歷史</span></td><td class="barcell"><div class="bar b-core" style="width:28.1%"></div><span class="pct">6.2%</span></td><td class="num heat" style="--m:8%" title="112 學年度：9 分（6.2%）">9</td><td class="num heat" style="--m:9%" title="113 學年度：11 分（7.6%）">11</td><td class="num heat" style="--m:7%" title="114 學年度：8 分（5.6%）">8</td><td class="num heat" style="--m:7%" title="115 學年度：8 分（5.6%）">8</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr data-sub="地理"><td class="uname">自然環境<span class="tag-ed">地理</span></td><td class="barcell"><div class="bar b-core" style="width:28.1%"></div><span class="pct">6.2%</span></td><td class="num heat" style="--m:9%" title="112 學年度：11 分（7.6%）">11</td><td class="num heat" style="--m:7%" title="113 學年度：8 分（5.6%）">8</td><td class="num heat" style="--m:7%" title="114 學年度：8 分（5.6%）">8</td><td class="num heat" style="--m:8%" title="115 學年度：9 分（6.2%）">9</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr data-sub="地理"><td class="uname">人口與都市<span class="tag-ed">地理</span></td><td class="barcell"><div class="bar b-core" style="width:25.8%"></div><span class="pct">5.7%</span></td><td class="num heat" style="--m:13%" title="112 學年度：15 分（10.4%）">15</td><td class="num heat" style="--m:7%" title="113 學年度：8 分（5.6%）">8</td><td class="num heat" style="--m:4%" title="114 學年度：4 分（2.8%）">4</td><td class="num heat" style="--m:5%" title="115 學年度：6 分（4.2%）">6</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr data-sub="地理"><td class="uname">地理技能與GIS<span class="tag-ed">地理</span></td><td class="barcell"><div class="bar b-sup" style="width:25.8%"></div><span class="pct">5.7%</span></td><td class="num heat" style="--m:10%" title="112 學年度：12 分（8.3%）">12</td><td class="num heat" style="--m:4%" title="113 學年度：4 分（2.8%）">4</td><td class="num heat" style="--m:6%" title="114 學年度：7 分（4.9%）">7</td><td class="num heat" style="--m:9%" title="115 學年度：10 分（6.9%）">10</td><td class="num">4/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr data-sub="公民"><td class="uname">法律<span class="tag-ed">公民</span></td><td class="barcell"><div class="bar b-sup" style="width:22.2%"></div><span class="pct">4.9%</span></td><td class="num heat" style="--m:8%" title="112 學年度：9 分（6.2%）">9</td><td class="num heat" style="--m:5%" title="113 學年度：6 分（4.2%）">6</td><td class="num heat" style="--m:6%" title="114 學年度：7 分（4.9%）">7</td><td class="num heat" style="--m:5%" title="115 學年度：6 分（4.2%）">6</td><td class="num">4/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr data-sub="公民"><td class="uname">社會與媒體文化<span class="tag-ed">公民</span></td><td class="barcell"><div class="bar b-sup" style="width:21.3%"></div><span class="pct">4.7%</span></td><td class="num heat" style="--m:2%" title="112 學年度：2 分（1.4%）">2</td><td class="num heat" style="--m:7%" title="113 學年度：8 分（5.6%）">8</td><td class="num heat" style="--m:11%" title="114 學年度：13 分（9.0%）">13</td><td class="num heat" style="--m:4%" title="115 學年度：4 分（2.8%）">4</td><td class="num">4/4</td><td><span class="tier t-補強">補強</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine">年度欄為該單元當年配分（滿分 144 分）。歷史分臺灣史、中國史、東亞與海域交流、世界史；地理分地理技能、自然環境、人口與都市、產業與經濟活動、區域與國際；公民分政治與民主人權、法律、經濟、社會與媒體文化。跨科題組以核心考點歸類。</p>
+
+    <div class="panel-actions">
+      <a class="btn primary" href="./social-study/index.html">進入社會複習全書 →</a>
+      <a class="btn" href="./social-study/index.html#cheat">30 秒急救箱</a>
+      <a class="btn accent" href="./social-study/index.html#exam115">115 真題全解</a>
+      <a class="btn" href="./學測六科考試範圍.html#scope-social">對照考試範圍</a>
+    </div>
+  </section>
+
+  <!-- 06 Science -->
+  <section id="science" class="panel">
+    <h2>06 / 自然命題分析</h2>
+    <p class="meta">滿分 128 分：第壹部分選擇題 36 題（72 分）＋ 第貳部分混合與非選擇題組（56 分）。物理、化學、生物、地球科學四科合計考評。</p>
+
+    <div class="share-strip" aria-label="自然四科四年合計配分比例">
+      <div class="share-bar">
+        <div class="share-seg s1" style="width:26.6%"></div>
+        <div class="share-seg s2" style="width:25.0%"></div>
+        <div class="share-seg s3" style="width:24.6%"></div>
+        <div class="share-seg s4" style="width:23.8%"></div>
+      </div>
+      <div class="share-legend">
+        <span class="share-leg-item"><span class="share-swatch s1"></span>生物：136 分（26.6%）</span>
+        <span class="share-leg-item"><span class="share-swatch s2"></span>地球科學：128 分（25.0%）</span>
+        <span class="share-leg-item"><span class="share-swatch s3"></span>物理：126 分（24.6%）</span>
+        <span class="share-leg-item"><span class="share-swatch s4"></span>化學：122 分（23.8%）</span>
+        <span class="share-leg-item">四年總配分合計：512 分</span>
+      </div>
+    </div>
+
+    <ul class="sum">
+      <li>先攻 8 個單元（反應與計量、生理與生態、遺傳與基因、演化與分類、原子與原子核、力學與能量、天文與宇宙、電與磁）合計約占 55.8% 配分。</li>
+      <li>四年每年都考的單元有 16／20 個；非每年出現者為「氧化還原與電化」、「酸鹼與溶液」、「原子結構與週期表」、「熱學」。</li>
+      <li>逐年變動最大的是「氧化還原與電化」，四年配分依序為 0 / 12 / 6 / 0 分。</li>
+    </ul>
+
+    <div class="sub-toolbar">
+      <div class="sub-filter-group" data-filter-target="scienceTable">
+        <span class="sub-filter-label">依分科篩選</span>
+        <button type="button" class="fbtn on" data-sub="all">全部 (20)</button>
+        <button type="button" class="fbtn" data-sub="物理">物理 (4)</button>
+        <button type="button" class="fbtn" data-sub="化學">化學 (6)</button>
+        <button type="button" class="fbtn" data-sub="生物">生物 (4)</button>
+        <button type="button" class="fbtn" data-sub="地球科學">地球科學 (6)</button>
+      </div>
+    </div>
+
+    <div class="tablewrap">
+      <table id="scienceTable">
+        <thead>
+          <tr>
+            <th>單元</th>
+            <th>四年平均占比</th>
+            <th class="num">112</th>
+            <th class="num">113</th>
+            <th class="num">114</th>
+            <th class="num">115</th>
+            <th class="num">出現年數</th>
+            <th>建議</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-sub="化學"><td class="uname">反應與計量<span class="tag-ed">化學</span></td><td class="barcell"><div class="bar b-lead" style="width:62.0%"></div><span class="pct">8.6%</span></td><td class="num heat" style="--m:21%" title="112 學年度：12 分（9.4%）">12</td><td class="num heat" style="--m:10%" title="113 學年度：6 分（4.7%）">6</td><td class="num heat" style="--m:24%" title="114 學年度：14 分（10.9%）">14</td><td class="num heat" style="--m:21%" title="115 學年度：12 分（9.4%）">12</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr data-sub="生物"><td class="uname">生理與生態<span class="tag-ed">生物</span></td><td class="barcell"><div class="bar b-lead" style="width:59.1%"></div><span class="pct">8.2%</span></td><td class="num heat" style="--m:14%" title="112 學年度：8 分（6.2%）">8</td><td class="num heat" style="--m:24%" title="113 學年度：16 分（12.5%）">16</td><td class="num heat" style="--m:17%" title="114 學年度：10 分（7.8%）">10</td><td class="num heat" style="--m:14%" title="115 學年度：8 分（6.2%）">8</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr data-sub="生物"><td class="uname">遺傳與基因<span class="tag-ed">生物</span></td><td class="barcell"><div class="bar b-lead" style="width:56.2%"></div><span class="pct">7.8%</span></td><td class="num heat" style="--m:24%" title="112 學年度：14 分（10.9%）">14</td><td class="num heat" style="--m:10%" title="113 學年度：6 分（4.7%）">6</td><td class="num heat" style="--m:17%" title="114 學年度：10 分（7.8%）">10</td><td class="num heat" style="--m:17%" title="115 學年度：10 分（7.8%）">10</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr data-sub="生物"><td class="uname">演化與分類<span class="tag-ed">生物</span></td><td class="barcell"><div class="bar b-lead" style="width:47.6%"></div><span class="pct">6.6%</span></td><td class="num heat" style="--m:17%" title="112 學年度：10 分（7.8%）">10</td><td class="num heat" style="--m:21%" title="113 學年度：12 分（9.4%）">12</td><td class="num heat" style="--m:7%" title="114 學年度：4 分（3.1%）">4</td><td class="num heat" style="--m:14%" title="115 學年度：8 分（6.2%）">8</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr data-sub="物理"><td class="uname">原子與原子核<span class="tag-ed">物理</span></td><td class="barcell"><div class="bar b-lead" style="width:47.6%"></div><span class="pct">6.6%</span></td><td class="num heat" style="--m:14%" title="112 學年度：8 分（6.2%）">8</td><td class="num heat" style="--m:14%" title="113 學年度：8 分（6.2%）">8</td><td class="num heat" style="--m:17%" title="114 學年度：10 分（7.8%）">10</td><td class="num heat" style="--m:14%" title="115 學年度：8 分（6.2%）">8</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr data-sub="物理"><td class="uname">力學與能量<span class="tag-ed">物理</span></td><td class="barcell"><div class="bar b-lead" style="width:44.7%"></div><span class="pct">6.2%</span></td><td class="num heat" style="--m:17%" title="112 學年度：10 分（7.8%）">10</td><td class="num heat" style="--m:7%" title="113 學年度：4 分（3.1%）">4</td><td class="num heat" style="--m:14%" title="114 學年度：8 分（6.2%）">8</td><td class="num heat" style="--m:17%" title="115 學年度：10 分（7.8%）">10</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr data-sub="地球科學"><td class="uname">天文與宇宙<span class="tag-ed">地球科學</span></td><td class="barcell"><div class="bar b-lead" style="width:42.5%"></div><span class="pct">5.9%</span></td><td class="num heat" style="--m:17%" title="112 學年度：10 分（7.8%）">10</td><td class="num heat" style="--m:3%" title="113 學年度：2 分（1.6%）">2</td><td class="num heat" style="--m:14%" title="114 學年度：8 分（6.2%）">8</td><td class="num heat" style="--m:17%" title="115 學年度：10 分（7.8%）">10</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr data-sub="物理"><td class="uname">電與磁<span class="tag-ed">物理</span></td><td class="barcell"><div class="bar b-lead" style="width:42.5%"></div><span class="pct">5.9%</span></td><td class="num heat" style="--m:3%" title="112 學年度：2 分（1.6%）">2</td><td class="num heat" style="--m:14%" title="113 學年度：8 分（6.2%）">8</td><td class="num heat" style="--m:17%" title="114 學年度：10 分（7.8%）">10</td><td class="num heat" style="--m:17%" title="115 學年度：10 分（7.8%）">10</td><td class="num">4/4</td><td><span class="tier t-先攻">先攻</span></td></tr>
+          <tr data-sub="地球科學"><td class="uname">大氣與天氣<span class="tag-ed">地球科學</span></td><td class="barcell"><div class="bar b-core" style="width:36.8%"></div><span class="pct">5.1%</span></td><td class="num heat" style="--m:10%" title="112 學年度：6 分（4.7%）">6</td><td class="num heat" style="--m:14%" title="113 學年度：8 分（6.2%）">8</td><td class="num heat" style="--m:14%" title="114 學年度：8 分（6.2%）">8</td><td class="num heat" style="--m:7%" title="115 學年度：4 分（3.1%）">4</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr data-sub="地球科學"><td class="uname">海洋<span class="tag-ed">地球科學</span></td><td class="barcell"><div class="bar b-core" style="width:36.8%"></div><span class="pct">5.1%</span></td><td class="num heat" style="--m:10%" title="112 學年度：6 分（4.7%）">6</td><td class="num heat" style="--m:3%" title="113 學年度：2 分（1.6%）">2</td><td class="num heat" style="--m:21%" title="114 學年度：12 分（9.4%）">12</td><td class="num heat" style="--m:10%" title="115 學年度：6 分（4.7%）">6</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr data-sub="地球科學"><td class="uname">地質與板塊<span class="tag-ed">地球科學</span></td><td class="barcell"><div class="bar b-core" style="width:33.9%"></div><span class="pct">4.7%</span></td><td class="num heat" style="--m:3%" title="112 學年度：2 分（1.6%）">2</td><td class="num heat" style="--m:17%" title="113 學年度：10 分（7.8%）">10</td><td class="num heat" style="--m:10%" title="114 學年度：6 分（4.7%）">6</td><td class="num heat" style="--m:10%" title="115 學年度：6 分（4.7%）">6</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr data-sub="地球科學"><td class="uname">氣候與環境永續<span class="tag-ed">地球科學</span></td><td class="barcell"><div class="bar b-core" style="width:31.0%"></div><span class="pct">4.3%</span></td><td class="num heat" style="--m:17%" title="112 學年度：10 分（7.8%）">10</td><td class="num heat" style="--m:14%" title="113 學年度：8 分（6.2%）">8</td><td class="num heat" style="--m:3%" title="114 學年度：2 分（1.6%）">2</td><td class="num heat" style="--m:3%" title="115 學年度：2 分（1.6%）">2</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr data-sub="物理"><td class="uname">波動與光<span class="tag-ed">物理</span></td><td class="barcell"><div class="bar b-core" style="width:31.0%"></div><span class="pct">4.3%</span></td><td class="num heat" style="--m:14%" title="112 學年度：8 分（6.2%）">8</td><td class="num heat" style="--m:7%" title="113 學年度：4 分（3.1%）">4</td><td class="num heat" style="--m:7%" title="114 學年度：4 分（3.1%）">4</td><td class="num heat" style="--m:10%" title="115 學年度：6 分（4.7%）">6</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr data-sub="生物"><td class="uname">細胞與細胞分裂<span class="tag-ed">生物</span></td><td class="barcell"><div class="bar b-core" style="width:28.1%"></div><span class="pct">3.9%</span></td><td class="num heat" style="--m:10%" title="112 學年度：6 分（4.7%）">6</td><td class="num heat" style="--m:7%" title="113 學年度：4 分（3.1%）">4</td><td class="num heat" style="--m:7%" title="114 學年度：4 分（3.1%）">4</td><td class="num heat" style="--m:10%" title="115 學年度：6 分（4.7%）">6</td><td class="num">4/4</td><td><span class="tier t-穩固">穩固</span></td></tr>
+          <tr data-sub="化學"><td class="uname">有機與生化高分子<span class="tag-ed">化學</span></td><td class="barcell"><div class="bar b-sup" style="width:28.1%"></div><span class="pct">3.9%</span></td><td class="num heat" style="--m:7%" title="112 學年度：4 分（3.1%）">4</td><td class="num heat" style="--m:3%" title="113 學年度：2 分（1.6%）">2</td><td class="num heat" style="--m:10%" title="114 學年度：6 分（4.7%）">6</td><td class="num heat" style="--m:14%" title="115 學年度：8 分（6.2%）">8</td><td class="num">4/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr data-sub="化學"><td class="uname">物質狀態與分離純化<span class="tag-ed">化學</span></td><td class="barcell"><div class="bar b-sup" style="width:25.2%"></div><span class="pct">3.5%</span></td><td class="num heat" style="--m:3%" title="112 學年度：2 分（1.6%）">2</td><td class="num heat" style="--m:14%" title="113 學年度：8 分（6.2%）">8</td><td class="num heat" style="--m:7%" title="114 學年度：4 分（3.1%）">4</td><td class="num heat" style="--m:7%" title="115 學年度：4 分（3.1%）">4</td><td class="num">4/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr data-sub="化學"><td class="uname">氧化還原與電化<span class="tag-ed">化學</span></td><td class="barcell"><div class="bar b-sup" style="width:25.2%"></div><span class="pct">3.5%</span></td><td class="num heat" style="--m:0%" title="112 學年度：0 分（0.0%）">0</td><td class="num heat" style="--m:21%" title="113 學年度：12 分（9.4%）">12</td><td class="num heat" style="--m:10%" title="114 學年度：6 分（4.7%）">6</td><td class="num heat" style="--m:0%" title="115 學年度：0 分（0.0%）">0</td><td class="num">2/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr data-sub="化學"><td class="uname">酸鹼與溶液<span class="tag-ed">化學</span></td><td class="barcell"><div class="bar b-sup" style="width:16.6%"></div><span class="pct">2.3%</span></td><td class="num heat" style="--m:10%" title="112 學年度：6 分（4.7%）">6</td><td class="num heat" style="--m:0%" title="113 學年度：0 分（0.0%）">0</td><td class="num heat" style="--m:3%" title="114 學年度：2 分（1.6%）">2</td><td class="num heat" style="--m:7%" title="115 學年度：4 分（3.1%）">4</td><td class="num">3/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr data-sub="化學"><td class="uname">原子結構與週期表<span class="tag-ed">化學</span></td><td class="barcell"><div class="bar b-sup" style="width:14.4%"></div><span class="pct">2.0%</span></td><td class="num heat" style="--m:3%" title="112 學年度：2 分（1.6%）">2</td><td class="num heat" style="--m:7%" title="113 學年度：4 分（3.1%）">4</td><td class="num heat" style="--m:0%" title="114 學年度：0 分（0.0%）">0</td><td class="num heat" style="--m:7%" title="115 學年度：4 分（3.1%）">4</td><td class="num">3/4</td><td><span class="tier t-補強">補強</span></td></tr>
+          <tr data-sub="物理"><td class="uname">熱學<span class="tag-ed">物理</span></td><td class="barcell"><div class="bar b-sup" style="width:11.5%"></div><span class="pct">1.6%</span></td><td class="num heat" style="--m:3%" title="112 學年度：2 分（1.6%）">2</td><td class="num heat" style="--m:7%" title="113 學年度：4 分（3.1%）">4</td><td class="num heat" style="--m:0%" title="114 學年度：0 分（0.0%）">0</td><td class="num heat" style="--m:3%" title="115 學年度：2 分（1.6%）">2</td><td class="num">3/4</td><td><span class="tier t-補強">補強</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine">年度欄為該單元當年配分（滿分 128 分）。自然科單元分得較細，單一單元最高占比為 8.6%；比起單押熱門單元，四科必修觀念全面建立後再針對先攻單元精練更穩妥。氧化還原與電化、熱學、酸鹼與溶液、原子結構與週期表雖非年年單獨出現，但跨科探究與實作混合題組常將這些基礎觀念融入實驗情境，考前仍應掌握基本定義與判讀。</p>
+
+    <div class="panel-actions">
+      <a class="btn primary" href="./natural-science-study/index.html">進入自然複習全書 →</a>
+      <a class="btn" href="./natural-science-study/index.html#cheat">30 秒急救箱</a>
+      <a class="btn accent" href="./natural-science-study/index.html#exam115">115 真題全解</a>
+      <a class="btn" href="./學測六科考試範圍.html#scope-science">對照考試範圍</a>
+    </div>
+  </section>
+
+  <div class="ed-note">
+    <strong>統計說明與資料基準：</strong>本頁數據係依據大學入學考試中心公布之 112–115 學年度學科能力測驗試題、選擇題答案與非選擇題評分原則進行單元歸類。一題計入一個主要核心單元，占比依該題配分計算；四年樣本仍屬有限，某單元某年未單獨命題不代表當年度不考。
+  </div>
+
+  <footer class="portal-foot">
+    <div>
+      <strong>學測六科編輯式複習全書總站</strong> ・ 四年命題統計（112–115）
+    </div>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;">
+      <a href="./index.html">總目錄首頁</a>
+      <a href="./學測四年命題分析.html">四年命題分析</a>
+      <a href="./學測六科考試範圍.html">考試範圍整理</a>
+      <a href="./學測官方連結清單.html">官方連結清單</a>
+    </div>
+  </footer>
+</main>
+
+<script>
+(() => {
+  'use strict';
+
+  const PORTAL_KEY = 'gsat_portal_v1';
+  let portalState = { theme: 'light', track: 'all', examDate: '' };
+  try {
+    const saved = JSON.parse(localStorage.getItem(PORTAL_KEY) || 'null');
+    if (saved && typeof saved === 'object') {
+      portalState = { ...portalState, ...saved };
+    }
+  } catch (_) {}
+
+  function applyTheme(theme) {
+    const next = theme === 'dark' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', next);
+    portalState.theme = next;
+    try {
+      const existing = JSON.parse(localStorage.getItem(PORTAL_KEY) || 'null') || {};
+      localStorage.setItem(PORTAL_KEY, JSON.stringify({ ...existing, theme: next }));
+    } catch (_) {}
+    const btn = document.getElementById('themeBtn');
+    if (btn) btn.textContent = next === 'dark' ? '切換淺紙面' : '切換深紙面';
+  }
+
+  const tabs = document.querySelectorAll('#tabNav a[data-tab]');
+  const panels = document.querySelectorAll('main > .panel');
+  const toggleAllBtn = document.getElementById('toggleAllBtn');
+  let showAll = false;
+
+  function showTab(scrollTop = false) {
+    if (showAll) return;
+    let id = (location.hash || '#overview').replace('#', '');
+    if (!document.getElementById(id) || !document.getElementById(id).classList.contains('panel')) {
+      id = 'overview';
+    }
+    panels.forEach((p) => p.classList.toggle('on', p.id === id));
+    tabs.forEach((a) => a.classList.toggle('on', a.dataset.tab === id));
+    if (scrollTop) window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function setShowAll(next) {
+    showAll = !!next;
+    document.body.classList.toggle('show-all', showAll);
+    if (toggleAllBtn) {
+      toggleAllBtn.textContent = showAll ? '返回單科分頁' : '全部展開檢視';
+    }
+    if (showAll) {
+      tabs.forEach((a) => a.classList.remove('on'));
+    } else {
+      showTab(false);
+    }
+  }
+
+  // Sub-discipline filter (Social & Science)
+  document.querySelectorAll('.sub-filter-group').forEach((grp) => {
+    const tblId = grp.getAttribute('data-filter-target');
+    const tbl = document.getElementById(tblId);
+    if (!tbl) return;
+    grp.querySelectorAll('.fbtn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const sub = btn.getAttribute('data-sub');
+        grp.querySelectorAll('.fbtn').forEach((b) => b.classList.toggle('on', b === btn));
+        tbl.querySelectorAll('tbody tr').forEach((tr) => {
+          const hit = sub === 'all' || tr.getAttribute('data-sub') === sub;
+          tr.classList.toggle('is-hidden-row', !hit);
+        });
+      });
+    });
+  });
+
+  document.addEventListener('DOMContentLoaded', () => {
+    applyTheme(portalState.theme || 'light');
+    document.getElementById('themeBtn')?.addEventListener('click', () => {
+      applyTheme(portalState.theme === 'dark' ? 'light' : 'dark');
+    });
+
+    if (toggleAllBtn) {
+      toggleAllBtn.addEventListener('click', () => setShowAll(!showAll));
+    }
+
+    window.addEventListener('hashchange', () => {
+      if (showAll) {
+        const target = document.getElementById((location.hash || '').slice(1));
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      } else {
+        showTab(true);
+      }
+    });
+
+    tabs.forEach((a) => {
+      a.addEventListener('click', () => {
+        if (showAll) setShowAll(false);
+      });
+    });
+
+    showTab(false);
+  });
+})();
+</script>
+</body>
+</html>

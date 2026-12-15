@@ -1,0 +1,234 @@
+<section class="view" id="v-u8">
+  <!-- Type C：視覺實驗室先行版式 -->
+  <div class="ed-header">
+    <div class="kicker">UNIT 08 ・ 地球科學・大氣、海洋與永續（108 課綱必修 ・ 四年合計 14.5% ・ 每年皆出圖表大題）</div>
+    <h1>飽和水氣、颱風、潮汐與氣候變遷</h1>
+    <p class="lead">本單元先以飽和水氣壓實驗室直觀呈現「降溫撞曲線（結露）」與「升溫遠離曲線（乾燥）」，再依「核心觀念 → 迷思與打底 → 真題與測驗」三階段完整打通氣塊成雲、颱風風向氣壓、海洋聖嬰潮汐與古氣候指標。</p>
+  </div>
+
+  <div class="lab" id="lab-dewpoint" style="margin-top:0">
+    <div class="lab-head">
+      <h4>視覺先行實驗室：飽和水氣壓曲線與露點凝結（對應 115 #4）</h4>
+      <div class="preset-row">
+        <button type="button" data-preset="32,20">甲點 (32°C, 20 hPa)</button>
+        <button type="button" data-preset="25,20">乙點 (25°C, 20 hPa)</button>
+        <button type="button" data-preset="18,20">丙點 飽和露點 (18°C, 20 hPa)</button>
+        <button type="button" data-preset="32,40">丁點 暖濕 (32°C, 40 hPa)</button>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>空氣溫度 \(T\)</span><span data-v="temp">25.0 °C</span></label><input type="range" min="5" max="40" step="1" value="25" data-k="temp"></div>
+        <div class="ctrl-row"><label><span>實際水氣壓 \(e\)</span><span data-v="vp">20.0 hPa</span></label><input type="range" min="5" max="60" step="1" value="20" data-k="vp"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u8-sec-1" data-stage="concepts" data-toc="大氣水氣、成雲與颱風系統">一、大氣水氣、氣塊舉升成雲與颱風過境</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">HUMIDITY 8.1</span>飽和水氣壓、相對濕度與露點</div>
+      <div class="concept-desc">
+        飽和水氣壓 \(e_s\) 僅取決於溫度且隨溫度上升急劇增加；乾濕球無溫差即相對濕度 \(100\%\)：
+        <div class="eq-line">\[\text{RH} = \frac{e}{e_s(T)}\times 100\%\]</div>
+        <div class="note-line">在圖上，固定水氣壓降溫（水平向左移動）碰觸飽和曲線時的溫度即為<strong>露點 \(T_d\)</strong>；若水氣壓不變僅升溫（向右移動），則 \(e_s\) 增大導致相對濕度下降。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">CLOUD 8.2</span>氣塊舉升成雲高度與焚風</div>
+      <div class="concept-desc">
+        未飽和空氣塊絕熱舉升時，每上升 \(1\;\text{km}\) 氣溫下降 \(10{}^\circ\text{C}\)、露點下降 \(2{}^\circ\text{C}\)，當兩者相等即達飽和開始成雲：
+        <div class="eq-line">\[h = \frac{T_0 - T_{d0}}{10 - 2}\;\text{km}\]</div>
+        <div class="note-line">濕潤氣流於迎風坡攀升凝結降水並釋出潛熱，翻越山脊（如中央山脈）於背風面（如臺東）絕熱下沉壓縮增溫，形成高溫低濕的<strong>焚風</strong>。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">TYPHOON 8.3</span>北半球颱風風向與氣壓圖</div>
+      <div class="concept-desc">
+        北半球地面氣旋呈<strong>逆時針向內旋入</strong>。當颱風自東方往西登陸花蓮再由臺中出海時：
+        <div class="note-line">① 花蓮在中心抵達前位於暴風圈西側，吹<strong>偏北風</strong>；中心通過西移後改吹<strong>偏南風</strong>。② 中心通過測站時氣壓呈現先急降再急升的 <strong>V 形尖谷</strong>（颱風眼風微晴空、眼牆風雨最強）。③ 西南氣流引進配合地形抬升常致西南部連日豪雨。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u8-sec-2" data-stage="concepts" data-toc="海洋潮汐、聖嬰與氣候變遷">二、海洋鹽度、聖嬰潮汐與古氣候變遷</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">OCEAN 8.4</span>海水鹽度、溫鹽環流與聖嬰</div>
+      <div class="concept-desc">
+        表層海水鹽度取決於「蒸發與降水之差」：<strong>副熱帶海域</strong>受下沉高壓控場（蒸發\(&gt;\)降水）鹽度最高；赤道受強對流降雨、高緯受融冰稀釋均使鹽度較低。
+        <div class="note-line"><strong>聖嬰 vs 反聖嬰</strong>：正常年與反聖嬰年東南信風強盛，驅動南美秘魯外海<strong>湧升流</strong>（冷且富含營養鹽，表層葉綠素與漁獲量高）；聖嬰年信風轉弱，東太平洋暖水滯留、斜溫層加深、湧升流減弱。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">TIDE 8.5</span>潮汐推報、潮差與潮汐位能</div>
+      <div class="concept-desc">
+        月球公轉與地球自轉同向，造成每日滿／乾潮平均延遲約 <strong>\(50\) 分鐘</strong>；初一朔與十五望日地月共線產生大潮。潮差與放水發電位能關係：
+        <div class="eq-line">\[\text{潮差 } H = \text{滿潮水位} - \text{乾潮水位},\qquad \Delta U = \rho V g \left(\frac{H}{2}\right)\;\text{（質心平均落差取 }H/2\text{）}\]</div>
+        <div class="note-line">計算潮差務必留意乾潮負號！臺灣西岸臺中、馬祖因海峽地形匯聚潮差最大；基隆、高雄與花東因水深開闊潮差較小。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">CLIMATE 8.6</span>溫室效應、\(\delta^{18}\text{O}\) 與海平面</div>
+      <div class="concept-desc">
+        太陽短波可見光穿透大氣加熱地表，地表輻射出的<strong>長波紅外線</strong>則被對流層溫室氣體（\(\text{H}_2\text{O}, \text{CO}_2, \text{CH}_4\)）吸收保溫。
+        <div class="note-line"><strong>古氣候與海平面指標</strong>：① 冰期／間冰期海平面升降逾百公尺主因是<strong>陸地大陸冰蓋（南極、格陵蘭冰原）</strong>消融或累積（漂浮海冰融化不改變海平面）。② 冰期時輕水分子 \(\text{H}_2^{16}\text{O}\) 優先蒸發鎖定在大陸冰蓋中，使海洋殘留之 \(^{18}\text{O}/^{16}\text{O}\)（\(\delta^{18}\text{O}\)）偏重。③ 沉積物岩芯越深年代越老，花粉／孢粉（如鐵杉喜冷涼）可重建古氣溫變化。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u8-sec-3" data-stage="practice" data-toc="易錯迷思辨析">三、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>判斷</th>
+          <th>常見錯誤寫法／直覺迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>北極浮冰（海冰）全部融化，就會造成全球海平面大幅上升數十公尺。</td>
+          <td><strong>[修正]</strong> 漂浮海冰依阿基米德原理早已排開等重海水，融化幾乎不升海平面；真正推升海平面的是<strong>陸地大陸冰蓋</strong>融水與海水熱膨脹。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>潮差 \(H = 4\;\text{m}\) 的蓄水庫從滿潮放水至乾潮，所有海水重力位能皆下降 \(mgH\)。</td>
+          <td><strong>[修正]</strong> 水柱從頂部到底部整體排空，整體水體的<strong>質心平均落差僅為 \(H/2\)</strong>，因此位能釋放為 \(\rho A H \cdot g(H/2)\)。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>火星大氣高達 \(95\%\) 是 \(\text{CO}_2\)，所以火星表面的溫室效應比金星和地球都更強烈。</td>
+          <td><strong>[修正]</strong> 火星大氣總壓力僅地球的 \(0.6\%\)（約 \(0.006\;\text{atm}\)），氣體總量極度稀薄，無法形成強烈溫室效應。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>在湖泊沉積物岩芯中，深度越淺的層位越老，且開電暖氣會讓空氣水氣壓一路上升飽和。</td>
+          <td><strong>[修正]</strong> 正常地層「深老淺新」；室內開電暖氣是定水氣壓向右升溫，反而使相對濕度下降更乾燥！</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u8-sec-4" data-stage="practice" data-toc="基礎打底例題">四、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u8-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 8.1</div>
+      <span>大氣與濕度</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>氣塊舉升成雲高度與相對濕度、露點凝結判斷</h4>
+      <div class="prob">
+        <div class="subq">(1) 未飽和空氣塊在地表（\(0\;\text{km}\)）氣溫為 \(30{}^\circ\text{C}\)、露點為 \(18{}^\circ\text{C}\)。依乾絕熱降溫 \(10{}^\circ\text{C/km}\) 與露點直減 \(2{}^\circ\text{C/km}\)，求該空氣塊開始成雲的高度及雲底溫度。</div>
+        <div class="subq">(2) 某日氣溫 \(25{}^\circ\text{C}\) 時飽和水氣壓為 \(32\;\text{hPa}\)，測得空氣實際水氣壓為 \(24\;\text{hPa}\)。求此刻相對濕度；若維持水氣含量不變降溫至飽和（\(20{}^\circ\text{C}\) 時飽和水氣壓約為 \(24\;\text{hPa}\)），會出現何種現象？</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 追趕縮小溫露差</div>每上升 \(1\;\text{km}\) 溫度與露點差縮小 \(10 - 2 = 8{}^\circ\text{C}\)。地面差距 \(30 - 18 = 12{}^\circ\text{C}\)，故成雲高度 \(h = \frac{12}{8} = \mathbf{1.5\;\text{km}}\)；此時雲底溫度 \(= 30 - 10\times 1.5 = \mathbf{15{}^\circ\text{C}}\)（與露點 \(18 - 2\times 1.5 = 15{}^\circ\text{C}\) 吻合）。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 相對濕度與露點</div>\(\text{RH} = \frac{24}{32}\times 100\% = \mathbf{75\%}\)。定壓冷卻至 \(20{}^\circ\text{C}\) 時即碰觸飽和曲線（達露點），相對濕度升至 \(100\%\)，水氣開始<strong>凝結成霧或露水</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u8-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 8.2</div>
+      <span>潮汐與位能</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>潮位差計算、每日延遲推報與海灣水庫重力位能</h4>
+      <div class="prob">
+        <div class="subq">(1) 某海港星期二測得乾潮水位 \(-1.20\;\text{m}\)（發生於 \(14:20\)）、滿潮水位 \(+2.40\;\text{m}\)。求當日潮差，並依每日平均延遲 \(50\) 分鐘推算同一週星期五下午乾潮約在何時？</div>
+        <div class="subq">(2) 面積 \(A = 2.0\times 10^6\;\text{m}^2\) 之潮汐發電海灣，滿潮與低潮水位差 \(H = 5.0\;\text{m}\)。滿潮關閘蓄水後一次全數放水至低潮，求釋出的重力位能總量（\(\rho = 1000\;\text{kg/m}^3, g = 10\;\text{m/s}^2\)）。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 潮差負號與延遲</div>潮差 \(= 2.40 - (-1.20) = \mathbf{3.60\;\text{m}}\)。星期二至星期五經過 \(3\) 天，總延遲 \(3\times 50 = 150\;\text{分鐘} = 2\;\text{小時}\;30\;\text{分}\)，故乾潮時間約在 \(14:20 + 2\;\text{h}\;30\;\text{m} = \mathbf{16:50}\)。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 水體質心高度落差</div>水體總質量 \(M = \rho A H = 1000\times 2.0\times 10^6\times 5.0 = 1.0\times 10^{10}\;\text{kg}\)，水柱質心平均落差為 \(H/2 = 2.5\;\text{m}\)，故釋放重力位能 \(\Delta U = M g (H/2) = 1.0\times 10^{10}\times 10\times 2.5 = \mathbf{2.5\times 10^{11}\;\text{J}}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u8-sec-5" data-stage="exams" data-toc="歷屆真題拆解">五、精選歷屆真題步進拆解</h2>
+
+  <div class="ledger-item" id="ex-u8-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 8.1</div>
+      <span>115 學測 #4, #6</span>
+      <span class="ledger-tag accent">大氣必拿</span>
+    </div>
+    <div class="ledger-body">
+      <h4>飽和水氣壓移動路徑與颱風侵臺路徑現象判別</h4>
+      <div class="prob">(1) #4：圖 1 中甲 \((32{}^\circ\text{C}, 20)\)、乙 \((25{}^\circ\text{C}, 20)\)、丙 \((18{}^\circ\text{C}, 20, \text{飽和})\)、丁 \((32{}^\circ\text{C}, 40)\)。判別生活實例對應的狀態移動。(2) #6：颱風正西前進，8/18 14:00 花蓮登陸、8/19 05:00 臺中出海，何者最不可能？</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · #4 正解 (A)</div>從冰箱取出冷飲時，冷罐表面冷卻周圍空氣（水氣壓暫不變、溫度下降），即對應 <strong>乙 → 丙（等壓降溫達飽和結露）</strong>，選 <strong>(A)</strong>！（開電暖氣應是升溫向右走，非乙→丁；地形舉升應降溫向左走）。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · #6 正解 (A)</div>颱風眼（中心）是極端低壓中心，隨颱風眼接近時氣壓必<strong>持續下降</strong>，不可能「急遽上升後持續下降」，故 <strong>(A)</strong> 最不可能！</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u8-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 8.2</div>
+      <span>115 學測 #50–52</span>
+      <span class="ledger-tag accent">潮汐與位能</span>
+    </div>
+    <div class="ledger-body">
+      <h4>潮位折線圖、潮差計算與潮汐發電機年發電度數</h4>
+      <div class="prob">#50：標示 13, 15, 17, 19, 21, 23, 次日 1 時相對潮位並連線，算出潮差（最高 +1.75 m、最低 -1.5 m）。#52：每日 2 次漲潮，每次流入海水體積 \(V = 2.5\times 10^6\;\text{m}^3\)、抬升 \(h = 4\;\text{m}\)，效率 \(25\%\)（\(\rho=10^3\;\text{kg/m}^3, g=10\;\text{m/s}^2\)），求年發電度數。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · #50 潮位與潮差（4 分）</div>描繪 7 點並依序連線（2 分，漏連線零分！）；潮差 \(= 1.75 - (-1.5) = \mathbf{3.25\;\text{m}}\)（2 分，負號別搞反）。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · #52 數量級估算（選 DE）</div>單次漲潮位能 \(\Delta U = \rho V g h = 10^3\times 2.5\times 10^6\times 10\times 4 = 1.0\times 10^{11}\;\text{J}\)。每日兩次漲潮兩次退潮（題設漲退發電相同，每次轉電 \(0.25\times 10^{11}\;\text{J}\)），每日 4 次發電 \(= 1.0\times 10^{11}\;\text{J}\)，全年 \(365\times 10^{11} \approx 3.65\times 10^{13}\;\text{J}\)，換度數除以 \(3.6\times 10^6\;\text{J/度} \approx \mathbf{10^7\;\text{度}}\)（(D)(E) 對）。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u8-3">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 8.3</div>
+      <span>115 學測 #9</span>
+      <span class="ledger-tag">古氣候岩芯</span>
+    </div>
+    <div class="ledger-body">
+      <h4>臺灣平原與高山湖泊沉積物孢粉重建古氣候</h4>
+      <div class="prob">蕨類喜潮濕、鐵杉喜冷涼。圖 3 顯示高山湖泊整段岩芯的鐵杉花粉比例遠高於平原湖泊；且在深度 4–5 m（越深越古老）往淺處走時，兩者比例各有升降變化。判斷正確推論。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 判讀高度與氣候指標</div>鐵杉喜冷涼 \(\implies\) 鐵杉花粉比例越高代表當地當時越冷涼（(A) 對）；高山氣溫本就低於平原，故高山整段鐵杉比例高於平原（(C) 對）。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (A)(C)</div>注意深度越深年代越老，由深往淺（4→5 m 反向或順看）比例降低反而代表變暖或不冷涼（(D) 方向錯）。選 <strong>(A)(C)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u8-sec-6" data-stage="exams" data-toc="隨堂自我檢測">六、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u8-1" data-unit="大氣與天氣" data-subj="地球科學">
+    <div class="quiz-tag">QUIZ 8.1 ・ 空氣塊上升與雲底高度（仿 113 #34）</div>
+    <p class="q">未飽和空氣塊每上升 \(1\;\text{km}\) 氣溫下降 \(10{}^\circ\text{C}\)、露點下降 \(2{}^\circ\text{C}\)。若地面（\(0\;\text{km}\)）氣溫為 \(26{}^\circ\text{C}\)、露點為 \(14{}^\circ\text{C}\)，試問該空氣塊上升至多少公里高度時恰好達到飽和開始成雲？</p>
+    <ol class="opts">
+      <li>\(1.0\;\text{km}\)</li>
+      <li data-ok>\(1.5\;\text{km}\)</li>
+      <li>\(2.0\;\text{km}\)</li>
+      <li>\(2.5\;\text{km}\)</li>
+    </ol>
+    <div class="why">氣溫與露點每上升 \(1\;\text{km}\) 差距縮小 \(10 - 2 = 8{}^\circ\text{C}\)。地面差距為 \(26 - 14 = 12{}^\circ\text{C}\)，故成雲高度 \(h = \frac{12}{8} = 1.5\;\text{km}\)（此時溫度與露點皆降為 \(11{}^\circ\text{C}\)）。</div>
+  </div>
+
+  <div class="quiz" id="q-u8-2" data-unit="海洋" data-subj="地球科學">
+    <div class="quiz-tag">QUIZ 8.2 ・ 潮汐時間推報與潮差計算（仿 115 #50–51）</div>
+    <p class="q">某港灣某星期一觀測到滿潮水位為 \(+2.10\;\text{m}\)（發生於 \(09:00\)）、乾潮水位為 \(-1.40\;\text{m}\)（發生於 \(15:15\)）。試問此處當日的「潮差」為多少公尺？且依每日滿乾潮平均延遲約 \(50\) 分鐘推算，同一週的星期三下午乾潮最可能接近何時？</p>
+    <ol class="opts">
+      <li>潮差 \(0.70\;\text{m}\)，約 \(16:55\)</li>
+      <li>潮差 \(3.50\;\text{m}\)，約 \(14:15\)</li>
+      <li data-ok>潮差 \(3.50\;\text{m}\)，約 \(16:55\)</li>
+      <li>潮差 \(3.50\;\text{m}\)，約 \(18:15\)</li>
+    </ol>
+    <div class="why">潮差 \(= 2.10 - (-1.40) = 3.50\;\text{m}\)；星期一至星期三經過 2 天，延遲 \(2\times 50 = 100\) 分鐘（\(1\) 小時 \(40\) 分），\(15:15 + 1\;\text{h}\;40\;\text{m} = 16:55\)。</div>
+  </div>
+</section>

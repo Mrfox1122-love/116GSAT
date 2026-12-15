@@ -1,0 +1,207 @@
+<section class="view" id="v-u1">
+  <!-- Type A：Folio 章號開篇 -->
+  <div class="folio-head">
+    <div class="folio-num">01</div>
+    <div>
+      <div class="kicker">UNIT 01 ・ 國寫知性題（占國文總分 25.0% ・ 固定度 4/4）</div>
+      <h1>國寫知性題：80 字摘要與 400 字思辨短文</h1>
+      <p class="lead">國寫第一大題固定由「問題（一）（4 分，限 80 字／4 行）」與「問題（二）（21 分，限 400 字／19 行）」組成，獨占整科 <strong>25%</strong> 總分。本單元依「核心觀念 → 迷思與打底 → 真題與測驗」三階段，完整建立訊息擷取、立場論證與正反辯證體系。</p>
+    </div>
+  </div>
+
+  <h2 id="u1-sec-1" data-stage="concepts" data-toc="知性寫作核心體系">一、108 課綱知性寫作：題型規格、摘要法則與思辨架構</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">SPEC 1.1</span>雙題配分與作答區鐵律</div>
+      <div class="concept-desc">
+        國寫知性題須全部書寫於答案卷<strong>正面</strong>（寫錯面直接扣 1 分），兩小題各有嚴格字數與行數紅線：
+        <div class="eq-line"><strong>知性題總分 25 分</strong> ＝ 問題（一）4 分（限 80 字／4 行） ＋ 問題（二）21 分（限 400 字／19 行）</div>
+        <div class="note-line">實戰配速：審題畫重點 8 分鐘 → 問題（一）10 分鐘（壓在 60–75 字） → 問題（二）20 分鐘（寫滿 17–18 行，約 360–390 字留一行餘裕）。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">SUMMARY 1.2</span>問題（一）80 字摘要四步法</div>
+      <div class="concept-desc">
+        問題（一）專考「訊息檢索與歸納轉譯」，滿分（A 等 3–4 分）只看是否<strong>精確涵蓋所有提問要素且無冗詞</strong>：
+        <div class="eq-line">定位題幹動詞（原因／差異／正反作用） \(\longrightarrow\) 圈出文本雙要素 \(\longrightarrow\) 並列句式壓縮 \(\longrightarrow\) 檢核字數</div>
+        <div class="note-line">標準句式：遇兩項原因或比較，直接寫「<strong>第一，……；第二，……。</strong>」或「<strong>甲認為……；乙則指出……。</strong>」。嚴禁整句照抄題幹或加入個人感想。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">ESSAY 1.3</span>問題（二）400 字四段思辨架構</div>
+      <div class="concept-desc">
+        從 B+（14 分）跨進 A（15–18 分）與 A+（19–21 分），取決於<strong>「明確立場 ＋ 具體實例 ＋ 條件／正反辯證」</strong>三層推進：
+        <div class="eq-line">第 1 段破題立場（65 字） \(\longrightarrow\) 第 2 段生活實例（135 字） \(\longrightarrow\) 第 3 段辯證界線（125 字） \(\longrightarrow\) 第 4 段行動收束（55 字）</div>
+        <div class="note-line">第 3 段是決定 A+ 的關鍵引擎：提出主張後，主動指出可能產生的副作用、盲點或適用邊界（讓步＋條件限定），展現高階理性思辨。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">RUBRIC 1.4</span>官方六等第閱卷分水嶺</div>
+      <div class="concept-desc">
+        大考中心採兩位教授獨立分級（A+ / A / B+ / B / C+ / C），核心分水嶺如下：
+        <div class="note-line">① <strong>A+ / A 級（15–21 分）</strong>：立場明確、實例具體切題、具備「為什麼」與「條件邊界」之深層分析，結構嚴謹流暢。<br>② <strong>B+ / B 級（8–14 分）</strong>：僅單邊表態或空談大道理、實例泛泛帶過、未觸及題幹指定的正反辯證維度。<br>③ <strong>C+ 以下（7 分以下）</strong>：未依題幹要求舉例、偏離文本核心概念、或字數過少與錯別字過多。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lab" id="lab-intel">
+    <div class="lab-head">
+      <h4>互動實驗室：知性題 400 字四段配比與閱卷等級模擬器</h4>
+      <div class="preset-row">
+        <button type="button" data-preset="65,135,125,55,1">A+ 黃金均衡架構</button>
+        <button type="button" data-preset="150,180,0,50,0">常見失分：缺辯證層次</button>
+        <button type="button" data-preset="110,90,140,110,1">警告：超逾 400 字上限</button>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>第 1 段・破題立場</span><span data-v="p1">65 字</span></label><input type="range" min="30" max="160" step="5" value="65" data-k="p1"></div>
+        <div class="ctrl-row"><label><span>第 2 段・生活實例</span><span data-v="p2">135 字</span></label><input type="range" min="0" max="220" step="5" value="135" data-k="p2"></div>
+        <div class="ctrl-row"><label><span>第 3 段・正反辯證</span><span data-v="p3">125 字</span></label><input type="range" min="0" max="200" step="5" value="125" data-k="p3"></div>
+        <div class="ctrl-row"><label><span>第 4 段・省思收束</span><span data-v="p4">55 字</span></label><input type="range" min="20" max="140" step="5" value="55" data-k="p4"></div>
+        <div class="ctrl-row"><label><span>問題一雙要素完整</span><span data-v="q1">是 (4分)</span></label><input type="range" min="0" max="1" step="1" value="1" data-k="q1"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u1-sec-2" data-stage="concepts" data-toc="近四年命題光譜">二、112–115 歷屆知性題命題光譜與核心對照</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead><tr><th>學年度</th><th>材料來源</th><th>問題（一）4 分採分重點（80 字）</th><th>問題（二）21 分 A+ 核心思辨（400 字）</th></tr></thead>
+      <tbody>
+        <tr><td><strong>112</strong></td><td>《數字的陷阱》福爾摩斯與華生</td><td>① 總支出 16 便士比北邊 14 便士多花 2 便士；② 未買 1 便士更好吃的米莉剩餘三明治，反而多花錢與時間又幫不到非洲饑民。</td><td>比較華生「憑直覺惜物／重視過程樂趣」與福爾摩斯「理性算計沉沒成本／機會成本」的差異，並說明個人傾向與調適之道。</td></tr>
+        <tr><td><strong>113</strong></td><td>《標籤》叔本華甲文 ＋ 貝克乙文</td><td>正面：賦予人正向期待與自我認同，激勵往標籤展現價值發展；負面：簡化個人素質，易形成刻板印象或商品式對待。</td><td>舉具體「貼／被貼標籤」實例（如家族期望、星座性別或自我設定標籤），分析標籤如何變成自我實現預言，主張審慎識破或轉化應用。</td></tr>
+        <tr><td><strong>114</strong></td><td>〈「擬社會互動」的本質與社會問題〉</td><td>建立於單方面想像與不對等訊息的虛構互動，使受眾對公眾人物產生親友般的親密感、信任感或認同錯覺，易左右其觀點。</td><td>結合 IG／YT／粉專實例，平衡分析正效（孤獨陪伴、榜樣激勵）與負效（人設濾鏡、濾除瑕疵、脫離現實），提出媒體識讀原則。</td></tr>
+        <tr><td><strong>115</strong></td><td>黃宗慧、黃宗潔《就算牠沒有臉》</td><td>女主角與同行小豬多次「對視」喚起情感連結與共感，不忍殺食；相較之下，魚不會與人對視（「無臉」），得以迴避倫理愧疚。</td><td>引用列維納斯「臉＝召喚倫理責任」，舉出生活中對移工、街友、小販或動物「選擇迴避無臉」或「直視回應」的事例並省思。</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u1-sec-3" data-stage="practice" data-toc="易錯迷思辨析">三、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th style="width:76px;white-space:nowrap">判斷</th>
+          <th>常見錯誤寫法／考場迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>問題（一）為了寫滿 4 行，先抄一段題幹背景再用半行回答，甚至順手寫出「我認為這樣不對」。</td>
+          <td><strong>[修正]</strong> 問題（一）只有 80 字，首字即直入核心要素！不可抄錄原文大段背景，更不可加入「個人感想或呼籲」，以免排擠採分關鍵詞。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>問題（二）認為「各打五十大板、兩邊都好」最安全，全文缺乏立場又沒舉出具體生活實例。</td>
+          <td><strong>[修正]</strong> 「假中立」與「無實例」是大考 B 級以下最大元兇！必須在首段明確亮牌，第 2 段給出具體人事時地實例，第 3 段再以條件限定深化立場。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u1-sec-4" data-stage="practice" data-toc="基礎打底例題">四、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u1-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 1.1</div>
+      <span>80 字摘要訓練</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>雙要素限字壓縮：如何把 180 字材料精煉進 70 字以內？</h4>
+      <div class="prob">
+        <div class="subq">(1) 面對「請說明甲、乙二文對『演算法推薦』的共同憂慮與解決對策（限 80 字）」時，應如何分配句型結構？</div>
+        <div class="subq">(2) 若原文寫「演算法投其所好，使人只見同溫層言論；建議使用者主動訂閱異質媒體並關閉自動推播」，試壓縮為不超字的滿分作答。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 句型骨架</div>題幹明問「共同憂慮」與「解決對策」兩項，80 字內最穩配置為 35 字憂慮 ＋ 35 字對策，以「憂慮方面……；對策方面……。」或分號一刀切清，避免空話前綴。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 精煉示範（54 字）</div>共同憂慮在於演算法迎合偏好，使受眾深陷單一立場的同溫層；解決對策則是主動追蹤多元異質媒體，並適度關閉自動推播以打破資訊繭房。（計 63 字含標點，雙要素齊備）</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u1-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 1.2</div>
+      <span>400 字思辨訓練</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>立場亮牌與「讓步＋條件界線」推進演練</h4>
+      <div class="prob">
+        <div class="subq">(1) 題目問「社群時代的『慢讀』是否仍有必要？請舉例說明（限 400 字）」。若只寫「慢讀可以靜心、提升專注力、使人有氣質」屬於哪一等第？</div>
+        <div class="subq">(2) 如何為此題加上「讓步＋條件限定」的第 3 段辯證，跨入 A+ 級？</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 診斷盲點</div>只列舉優點、用空泛形容詞堆砌，缺乏與「快讀／資訊檢索」的對比分析與生活場景實例，僅能落入 B 級（10–13 分）。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 辯證推進示範</div>第 3 段切入讓步與邊界：「誠然，快讀在查證數據與日常篩選資訊時效率極高，不必事事強求慢讀；然而涉及價值判斷與深層共情時，唯有保留反覆咀嚼的留白，才不致淪為演算法牽引的被動讀者。」</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u1-sec-5" data-stage="exams" data-toc="歷屆真題拆解">五、精選歷屆知性題高分作答範式</h2>
+
+  <div class="ledger-item" id="ex-u1-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 1.1</div>
+      <span>115 國寫知性</span>
+      <span class="ledger-tag accent">4＋21 分實例</span>
+    </div>
+    <div class="ledger-body">
+      <h4>列維納斯的「臉」：如何將 80 字摘要與 400 字實例寫進 A+ 級？</h4>
+      <div class="prob">題幹摘要：《愛的迫降》女主角拒吃同行小豬卻樂意吃河裡捕來的魚；問題（一）限 80 字說明理由，問題（二）限 400 字舉生活見聞中選擇逃避或積極承擔的事例表達省思。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">題一滿分示範（68 字）</div>女主角與同行小豬多次對視，動物的眼神與「臉」喚起她的同情共感，故不忍食豬；相較之下，魚不會與人對視且形貌「無臉」，使她得以減輕愧疚感而放心食用。</div>
+        <div class="step ans"><div class="step-kicker">題二 A+ 骨幹（約 375 字）</div><strong>1. 破題定錨：</strong>「臉」並非視覺形態，而是逼使我們直面他人脆弱的倫理界線。我們常以「沒看見」為藉口逃避責任，但真正的善意始於主動轉過頭去。<br><strong>2. 生活事例：</strong>高二冬夜在車站出口，曾看見穿著單薄的視障小販低聲兜售口香糖。身旁旅客多加速低頭滑手機，我也曾佯裝戴上耳機快步走過——那是利用「不對視」把對方化約成「無臉」的群體。然而某次停步買下一條口香糖，聽見他顫抖地道謝，觸覺與聲音使他不再只是模糊的背影，而成為具體存在的人。<br><strong>3. 思辨邊界：</strong>個人力量雖有限，無法為所有困境負責，積極承擔也不必等同盲目負擔全部；關鍵在於拒絕讓麻木成為習慣。<br><strong>4. 結語：</strong>當我們願意在匆忙中為他人的「臉」停留一秒，哪怕只是一句問候或微小的援手，便守住了倫理最珍貴的起點。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u1-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 1.2</div>
+      <span>114 國寫知性</span>
+      <span class="ledger-tag">社群雙面辯證</span>
+    </div>
+    <div class="ledger-body">
+      <h4>「擬社會互動」為什麼不能只寫「盲目追星很危險」？</h4>
+      <div class="prob">題目明確要求「闡述擬社會互動的<strong>正、負面影響</strong>」。閱卷原則明載：只寫負面或正負比重極度失衡，最高僅得 B 級（8–11 分）。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">題一核心要素（4 分）</div>① 建立於單向傳播與受眾的單方面想像，缺乏真實互動；② 依賴「人物設定」營造親密感與信任錯覺；③ 影響受眾的價值認同與消費判斷。</div>
+        <div class="step ans"><div class="step-kicker">題二高分關鍵</div><strong>正面舉證：</strong>讀書帳、運動員限時動態能為備考孤立的學生提供心理支撐與榜樣動力。<strong>負面舉證：</strong>經紀團隊以「會員訂閱、專屬暱稱」強化家人錯覺，易使粉絲盲從消費甚至容忍失格言行。<strong>結論：</strong>「認知邊界」——把螢幕裡的陪伴視為自我成長的鏡子，而非現實親密關係的替代品。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u1-sec-6" data-stage="exams" data-toc="隨堂自我檢測">六、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u1-1" data-unit="國寫知性題" data-subj="國寫實作">
+    <div class="quiz-tag">QUIZ 1.1 ・ 國寫作答規範與配分檢核</div>
+    <p class="q">依據 113–115 學測國寫閱卷評分原則說明，下列關於知性題（第一大題）的作答與給分敘述，何者正確？</p>
+    <ol class="opts">
+      <li>問題（一）占 6 分，建議寫到 150 字以充分闡釋個人看法</li>
+      <li data-ok>問題（一）占 4 分、限 80 字內；問題（二）占 21 分、限 400 字內；未依規定在正面作答區作答直接扣 1 分</li>
+      <li>問題（二）只要文辭優美，即使沒有舉出題目要求的生活實例仍可穩獲 A+ 級</li>
+      <li>問題（一）直接整段抄錄題幹原句即可確保獲得 A 等 4 分</li>
+    </ol>
+    <div class="why">依據 115 官方評分原則：第一大題須寫於正面作答區（寫錯區扣 1 分）；題一限 80 字內（4 行）占 4 分，僅抄錄題幹得 0 分；題二限 400 字內（19 行）占 21 分，未舉例或不符題旨直接落入 C+ 以下。</div>
+  </div>
+
+  <div class="quiz" id="q-u1-2" data-unit="國寫知性題" data-subj="國寫實作">
+    <div class="quiz-tag">QUIZ 1.2 ・ 80 字摘要雙要素抓取（112 國寫實戰）</div>
+    <p class="q">在 112 學測國寫第一大題中，要求「根據上文，說明福爾摩斯認為華生犯了哪兩個『錯誤』（限 80 字內）」。下列哪一組作答最精準且可拿滿 4 分？</p>
+    <ol class="opts">
+      <li>華生不該吃火腿三明治，而且太晚回家讓福爾摩斯挨餓</li>
+      <li>華生不該同情非洲饑民，且忘記貝克街南邊商店的營業時間</li>
+      <li data-ok>① 南邊買麵包與火腿共花 16 便士，反較北邊 14 便士多花 2 便士；② 未買 1 便士更美味的米莉剩餘三明治，既浪費金錢與做菜時間，也無助於非洲饑民</li>
+      <li>華生對價格精打細算的精神值得肯定，只是計算時偶爾出現誤差，建議改買素食三明治</li>
+    </ol>
+    <div class="why">原文福爾摩斯兩次明言「華生，你犯了一個錯誤」：第一次指「分買廉價麵包與昂貴火腿，總支出 16 便士反貴於北邊 14 便士」；第二次指「拘泥於已買麵包的沉沒成本而不買 1 便士的米莉三明治，對非洲饑民並無實質幫助」。</div>
+  </div>
+</section>

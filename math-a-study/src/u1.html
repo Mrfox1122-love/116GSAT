@@ -1,0 +1,371 @@
+<section class="view" id="v-u1">
+  <!-- Type A：章號開篇 -->
+  <div class="folio-head">
+    <div class="folio-num">01</div>
+    <div>
+      <div class="kicker">UNIT 01 ・ 數與代數核心（高一共同＋高二函數 ・ 四年平均占比 13.8%）</div>
+      <h1>數與式、數列級數、多項式與函數</h1>
+      <p class="lead">本單元統整 108 課綱學測數學 A 的全部代數基石：依「核心觀念 → 易錯辨析與打底 → 歷屆實戰與測驗」三階段循序展開，把公式、成立前提與幾何意義一次拆清。</p>
+    </div>
+  </div>
+
+  <h2 id="u1-sec-1" data-stage="concepts" data-toc="實數與不等式">一、實數系、雙重根號與絕對值不等式</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">REAL 1.1</span>無理數係數相等與取整記號</div>
+      <div class="concept-desc">
+        若 \(a,b,c,d\in\mathbb{Q}\) 且 \(\sqrt{k}\) 為無理數：
+        <div class="eq-line">\[a + b\sqrt{k} = c + d\sqrt{k} \iff a = c \text{ 且 } b = d\]</div>
+        <div class="note-line">補充：無理數相加或相乘可能變回有理數（如 \(\sqrt{2}\times\sqrt{2}=2\)）。題目若臨時定義取整符號 \([x]\)（如 115 #2），滿足 \([x]\le x &lt; [x]+1\)，負數務必向左取整（\([-3.2]=-4\)）。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">ROOT &amp; RATIO 1.2</span>雙重根號與數線分點公式</div>
+      <div class="concept-desc">
+        化簡雙重根號前，必須先把內層根號前係數調成 \(2\)（\(a &gt; b &gt; 0\)）：
+        <div class="eq-line">\[\sqrt{(a+b)\pm 2\sqrt{ab}} = \sqrt{a}\pm\sqrt{b}\]</div>
+        <div class="note-line">數線分點：\(P(x)\) 在 \(A(a), B(b)\) 之間且 \(\overline{AP}:\overline{PB}=m:n\)，則交叉相乘 \(x = \frac{na+mb}{m+n}\)。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">INEQUALITY 1.3</span>算幾不等式（極值三前提）</div>
+      <div class="concept-desc">
+        對任意兩正實數 \(a, b &gt; 0\)（和定求積最大，積定求和最小）：
+        <div class="eq-line">\[\frac{a+b}{2} \ge \sqrt{ab} \qquad (\text{等號成立} \iff a = b)\]</div>
+        <div class="note-line">必查三條件：① \(a&gt;0, b&gt;0\) 正數前提；② 加項或乘項為定值；③ <strong>\(a=b\) 是否在題目允許的範圍內</strong>。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">ABS 1.4</span>絕對值幾何與三角不等式</div>
+      <div class="concept-desc">
+        將 \(|x-a|\) 視為數線上「\(x\) 到 \(a\) 的距離」直接畫圖判讀：
+        <div class="eq-line">\(|x-a|\le r \iff a-r \le x \le a+r\)<br>\(|a+b| \le |a|+|b| \quad (\text{等號}\iff ab\ge 0)\)</div>
+        <div class="note-line">折線極值：\(|x-a|+|x-b|\) 最小值出現在 \([a,b]\) 之間；奇數項 \(|x-x_1|+\cdots+|x-x_{2k+1}|\) 最小值在中位數 \(x_{k+1}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u1-sec-2" data-stage="concepts" data-toc="數列級數與遞迴">二、等差等比數列級數、遞迴關係與數學歸納法</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>類型</th>
+          <th>一般項</th>
+          <th>前 \(n\) 項和 \(S_n\) 與中項</th>
+          <th>關鍵考點</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>等差數列</strong></td>
+          <td>\(a_n = a_1 + (n-1)d\)</td>
+          <td>\(S_n = \frac{n(a_1+a_n)}{2}\)<br>\(S_n = \frac{n[2a_1+(n-1)d]}{2}\)<br>中項：\(2b = a+c\)</td>
+          <td>若 \(p+q=r+s\) 則 \(a_p+a_q=a_r+a_s\)；<br>奇數項總和＝項數 × 正中間項；<br>等差 \(S_n = An^2+Bn\) 常數項必為 \(0\)。</td>
+        </tr>
+        <tr>
+          <td><strong>等比數列</strong></td>
+          <td>\(a_n = a_1 r^{n-1}\)</td>
+          <td>\(r\neq 1:\; S_n = \frac{a_1(1-r^n)}{1-r}\)<br>\(r=1:\; S_n = na_1\)<br>中項：\(b^2 = ac\)</td>
+          <td>題目未說明公比時切記討論 \(r=1\)；<br>複利本利和 \(P(1+i)^n\)；<br>循環小數 \(0.\overline{36}\) 設 \(x\) 計 \(100x-x\) 化分數。</td>
+        </tr>
+        <tr>
+          <td><strong>由 \(S_n\) 反求 \(a_n\)</strong></td>
+          <td>\(a_1 = S_1\)<br>\(n\ge 2:\; a_n = S_n - S_{n-1}\)</td>
+          <td>若 \(S_n\) 含非零常數項，<br>\(a_1\) 不適用 \(n\ge 2\) 通式</td>
+          <td>務必分別算出 \(a_1\) 與 \(n\ge 2\) 式子，再代 \(n=1\) 檢驗是否吻合，不可直接合併！</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">SERIES 1.5</span>分項對消與階差累加</div>
+      <div class="concept-desc">
+        遇分母相乘或雙根式級數，先拆成前後差再展開寫開互消（僅剩頭尾項）：
+        <div class="eq-line">\[\frac{1}{k(k+d)} = \frac{1}{d}\left(\frac{1}{k}-\frac{1}{k+d}\right)\]\[\frac{1}{\sqrt{k+1}+\sqrt{k}} = \sqrt{k+1}-\sqrt{k}\]</div>
+        <div class="note-line">階差型遞迴 \(a_{n+1}-a_n=f(n)\)：將 \(n=1\sim k-1\) 條式子直接相加對消，得 \(a_k = a_1 + f(1)+\cdots+f(k-1)\)。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">RECURRENCE 1.6</span>一階遞迴與數學歸納法</div>
+      <div class="concept-desc">
+        線性遞迴 \(a_{n+1}=pa_n+q\)（\(p\neq 1\)），解平衡點 \(c=pc+q \implies c=\frac{q}{1-p}\)：
+        <div class="eq-line">\[a_{n+1} - c = p(a_n - c) \implies \text{公比為 } p \text{ 的等比數列}\]</div>
+        <div class="note-line">若只求前幾項（如 \(a_5\)）直接逐項計算最快。數學歸納法必含兩步：① 驗證 \(n=1\)；② 假設 \(n=k\) 成立推導出 \(n=k+1\) 亦成立。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u1-sec-3" data-stage="concepts" data-toc="多項式除法與一次近似">三、多項式除法原理、餘因式定理與連續綜合除法</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">POLY 1.7</span>除法原理與餘因式定理</div>
+      <div class="concept-desc">
+        善用恆等式代換而非硬展開硬除（\(r(x)=0\) 或 \(\operatorname{deg} r &lt; \operatorname{deg} g\)）：
+        <div class="eq-line">\[f(x) = g(x)q(x) + r(x)\]</div>
+        <div class="note-line">除以 \((ax-b)\) 的餘式為 \(f\!\left(\frac{b}{a}\right)\)；\(f(\alpha)=0 \iff (x-\alpha)\) 為 \(f(x)\) 之因式。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">REDUCE 1.8</span>二次除式降次與交點設法</div>
+      <div class="concept-desc">
+        除式為 \(x^2-mx-n\) 時，遇 \(xf(x)\) 不必重除，直接將餘式乘 \(x\) 後把 \(x^2 \to mx+n\) 降次。
+        <div class="note-line">圖形交點反設：若三次函數與直線 \(y=mx+k\) 交於三點橫坐標 \(\alpha,\beta,\gamma\)，直接設 \(f(x)=a(x-\alpha)(x-\beta)(x-\gamma)+(mx+k)\)。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">LINEAR APPROX 1.9</span>連續綜合除法與局部一次近似</div>
+      <div class="concept-desc">
+        對 \((x-c)\) 連續作綜合除法改寫為 \(f(x)=a_n(x-c)^n+\cdots+a_1(x-c)+a_0\)：
+        <div class="eq-line">\[\text{在 } x=c \text{ 附近的一次近似直線：}\quad y = a_1(x-c) + a_0\]</div>
+        <div class="note-line">當 \(x\) 極接近 \(c\) 時，二次以上高次項極小可略，\(a_0=f(c)\)、\(a_1\) 即局部近似斜率。108 課綱必修聚焦實數（二次 \(\Delta&lt;0\) 無實根，不討論複數 \(i\)）。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u1-sec-4" data-stage="concepts" data-toc="二三次函數與不等式">四、二／三次函數圖形、對稱中心與多項式不等式</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">QUADRATIC 1.10</span>二次函數與恆正條件</div>
+      <div class="concept-desc">
+        設 \(f(x)=ax^2+bx+c\)（\(a\neq 0\)），對稱軸 \(x=-\frac{b}{2a}\)。閉區間極值先看頂點是否在區間內。
+        <div class="eq-line">\[\text{對所有實數 } x \text{ 恆 } f(x)&gt;0 \iff a&gt;0 \text{ 且 } \Delta = b^2-4ac &lt; 0\]</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">CUBIC 1.11</span>三次函數標準式與對稱中心</div>
+      <div class="concept-desc">
+        對稱中心橫坐標 \(h=-\frac{b}{3a}\)、\(k=f(h)\)，可唯一改寫為：
+        <div class="eq-line">\[f(x) = a(x-h)^3 + p(x-h) + k\]</div>
+        <div class="note-line">廣域看領導項 \(ax^3\)；中心一次近似 \(y=p(x-h)+k\)；\(a, p\) 同號單調無極值，異號有兩極值（位於 \(h\pm\sqrt{-p/(3a)}\)）。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">SIGN LINE 1.12</span>高次與分式不等式穿針引線</div>
+      <div class="concept-desc">
+        因式分解並令各首項係數為正 \(\to\) 恆正二次式直接約去 \(\to\) 偶次方因子「穿不過不變號」（單獨驗等號！）。
+        <div class="eq-line">\[\frac{A(x)}{B(x)} \ge 0 \iff A(x)B(x) \ge 0 \;\text{ 且 }\; B(x) \neq 0\]</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lab" id="lab-cubic">
+    <div class="lab-head">
+      <h4>互動實驗室：三次函數對稱中心、極值與一次近似線</h4>
+      <div class="preset-row">
+        <button type="button" data-preset="0.5,-2,1,1">異號有極值</button>
+        <button type="button" data-preset="0.5,1.5,0,0">同號單調</button>
+        <button type="button" data-preset="-0.4,1.8,-1,1">負領導係數</button>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>領導係數 \(a\)</span><span data-v="a">0.5</span></label><input type="range" min="-1.5" max="1.5" step="0.1" value="0.5" data-k="a"></div>
+        <div class="ctrl-row"><label><span>一次斜率 \(p\)</span><span data-v="p">-2.0</span></label><input type="range" min="-4" max="4" step="0.2" value="-2" data-k="p"></div>
+        <div class="ctrl-row"><label><span>對稱中心 \(h\)</span><span data-v="h">1.0</span></label><input type="range" min="-3" max="3" step="0.5" value="1" data-k="h"></div>
+        <div class="ctrl-row"><label><span>對稱中心 \(k\)</span><span data-v="k">1.0</span></label><input type="range" min="-3" max="3" step="0.5" value="1" data-k="k"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u1-sec-5" data-stage="practice" data-toc="易錯迷思辨析">五、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>判斷</th>
+          <th>常見錯誤寫法／直覺迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>求 \(f(x)=2(x-1)^3+5(x-1)-4\) 在 \(x=1\) 附近的一次近似，只寫常數 \(-4\)。</td>
+          <td><strong>[修正]</strong> 一次近似是捨去二次以上高次項，須<strong>保留常數與一次項</strong>得直線 \(y = 5(x-1)-4 = 5x-9\)，不能只留常數！</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>已知 \(S_n = n^2 + 3n + 1\)，直接寫成 \(a_n = S_n - S_{n-1} = 2n+2\)（對所有 \(n\ge 1\) 成立）。</td>
+          <td><strong>[修正]</strong> 必檢查首項 \(a_1 = S_1 = 5\)！而 \(2(1)+2 = 4 \neq 5\)，故僅 \(n\ge 2\) 適用（唯常數項為 \(0\) 時首項才吻合）。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>兩次套用算幾不等式求 \((a+b)\left(\frac{1}{a}+\frac{4}{b}\right)\)，各自取最小再相乘。</td>
+          <td><strong>[修正]</strong> 多重算幾相乘時，兩組等號成立條件（\(a=b\) 與 \(b=4a\)）無法同時滿足！應先展開化簡再套用單次算幾。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>解分式不等式 \(\frac{x-1}{x-3}\ge 0\)，兩邊直接同乘 \((x-3)\)。</td>
+          <td><strong>[修正]</strong> \((x-3)\) 正負未定不可直接同乘！應同乘 \((x-3)^2\) 化為 \((x-1)(x-3)\ge 0\) 且強制 <strong>\(x\neq 3\)</strong>。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u1-sec-6" data-stage="practice" data-toc="基礎打底例題">六、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u1-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 1.1</div>
+      <span>數列與不等式</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>算幾不等式檢驗與由 \(S_n\) 反求數列通式</h4>
+      <div class="prob">
+        <div class="subq">(1) 設實數 \(x &gt; 2\)，求 \(x + \frac{9}{x-2}\) 的最小值及此時 \(x\) 值。</div>
+        <div class="subq">(2) 已知數列 \(\langle a_n\rangle\) 前 \(n\) 項和 \(S_n = n^2 + 2n + 3\)，求 \(a_1\) 與 \(a_4\)。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 配項算幾</div>因 \(x&gt;2\)，將原式改寫為 \((x-2) + \frac{9}{x-2} + 2\)，由算幾不等式：\[(x-2) + \frac{9}{x-2} \ge 2\sqrt{(x-2)\cdot\frac{9}{x-2}} = 6\]當 \(x-2 = \frac{9}{x-2} \implies x=5\)（符合 \(x&gt;2\)）時等號成立，故最小值為 \(6+2 = \mathbf{8}\)。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 由和求項</div>\(a_1 = S_1 = 1^2 + 2(1) + 3 = \mathbf{6}\)。當 \(n\ge 2\) 時，\(a_n = S_n - S_{n-1} = (n^2+2n+3) - [(n-1)^2+2(n-1)+3] = 2n+1\)。故 \(a_4 = 2(4)+1 = \mathbf{9}\)（\(n=1\) 代入 \(2n+1\) 得 \(3\neq 6\)，不可合併）。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u1-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 1.2</div>
+      <span>多項式基礎</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>三次函數連續綜合除法、一次近似與穿針引線不等式</h4>
+      <div class="prob">
+        <div class="subq">(1) 設三次多項式 \(f(x) = x^3 - 6x^2 + 14x - 5\)，試將 \(f(x)\) 改寫為 \((x-h)^3 + p(x-h) + k\)，求對稱中心、在 \(x=2\) 附近的一次近似直線，並估算 \(f(2.01)\)。</div>
+        <div class="subq">(2) 解多項式不等式 \((x-1)^2(x+2)(x^2+x+1)(x-4) \le 0\)。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 配立方與一次近似</div>由對稱中心 \(h = -\frac{-6}{3(1)} = 2\)，展開 \((x-2)^3 = x^3-6x^2+12x-8\)，得 \(f(x) = (x-2)^3 + 2(x-2) + 7\)。對稱中心為 <strong>\((2, 7)\)</strong>；捨去三次項後得一次近似直線 <strong>\(y = 2(x-2)+7 = 2x+3\)</strong>，代入 \(x=2.01\) 得 \(f(2.01) \approx 2(0.01) + 7 = \mathbf{7.02}\)。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 穿針引線不等式</div>\(x^2+x+1 &gt; 0\) 恆正可直接約去；\((x-1)^2 \ge 0\) 偶次方在 \(x=1\) 處成立且穿過不變號。剩下 \((x+2)(x-4) \le 0\) 得 \(-2 \le x \le 4\)（已含 \(x=1\)），故解為 <strong>\(-2 \le x \le 4\)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u1-sec-7" data-stage="exams" data-toc="歷屆真題拆解">七、精選歷屆真題步進拆解</h2>
+
+  <div class="ledger-item" id="ex-u1-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 1.1</div>
+      <span>114 學測 #13</span>
+      <span class="ledger-tag accent">必拿轉換</span>
+    </div>
+    <div class="ledger-body">
+      <h4>商式極值反推三次函數對稱中心</h4>
+      <div class="prob">已知實係數三次多項式 \(f(x)\) 除以 \(x+6\) 得商式 \(q(x)\) 和餘式 \(3\)。若 \(q(x)\) 在 \(x=-6\) 有最大值 \(8\)，則 \(y=f(x)\) 圖形的對稱中心坐標為何？</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>\(f(x)\) 為三次式，除以一次式 \(x+6\) 得二次商式 \(q(x)\)。因 \(q(x)\) 在 \(x=-6\) 有最大值 \(8\)，設 \(q(x) = a(x+6)^2 + 8\)（\(a&lt;0\)）。</div>
+        <div class="step"><div class="step-kicker">Step 02</div>由除法原理拚回 \(f(x)\)：\[f(x) = (x+6)\bigl(a(x+6)^2 + 8\bigr) + 3 = a(x+6)^3 + 8(x+6) + 3\]</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>已經完全沒有 \((x+6)^2\) 項，故對稱中心坐標為 <strong>\((-6, 3)\)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u1-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 1.2</div>
+      <span>113 學測 #14</span>
+      <span class="ledger-tag">穩均核心</span>
+    </div>
+    <div class="ledger-body">
+      <h4>餘式乘法與係數比較</h4>
+      <div class="prob">已知 \(f(x)\)、\(g(x)\)、\(h(x)\) 皆為實係數三次多項式，且除以 \(x^2-2x+3\) 的餘式分別為 \(x+1\)、\(x-3\)、\(-2\)。若 \(xf(x)+ag(x)+bh(x)\) 可以被 \(x^2-2x+3\) 整除，求實數 \(a, b\)。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>只取餘式代換：\(xf(x) \equiv x(x+1) = x^2 + x \pmod{x^2-2x+3}\)。</div>
+        <div class="step"><div class="step-kicker">Step 02</div>利用 \(x^2 \equiv 2x-3\) 降次得 \(xf(x) \equiv (2x-3) + x = 3x - 3\)。</div>
+        <div class="step"><div class="step-kicker">Step 03</div>合計餘式為 \((3x-3) + a(x-3) + b(-2) = (3+a)x + (-3 - 3a - 2b) \equiv 0\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>比較係數：\(3+a=0 \Rightarrow a=-3\)；\(-3 - 3(-3) - 2b = 0 \Rightarrow b=3\)。故 <strong>\(a=-3,\; b=3\)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u1-3">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 1.3</div>
+      <span>115 學測 #2</span>
+      <span class="ledger-tag accent">觀念防呆</span>
+    </div>
+    <div class="ledger-body">
+      <h4>取整符號與不等式大小比較</h4>
+      <div class="prob">對任一實數 \(a\)，令 \([a]\) 代表滿足 \([a]\le a &lt; [a]+1\) 的整數。關於函數 \(f(x)=[\sqrt{99-x}]+[\sqrt{99+x}]\)（\(-99\le x\le 99\)），試比較 \(f(-20)\)、\(f(0)\)、\(f(1)\) 的大小。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>分別將 \(x = -20,\; 0,\; 1\) 代入根號內：
+          <ul>
+            <li>\(x=-20\)：\(\sqrt{119}\) 與 \(\sqrt{79}\)。</li>
+            <li>\(x=0\)：\(\sqrt{99}\) 與 \(\sqrt{99}\)。</li>
+            <li>\(x=1\)：\(\sqrt{98}\) 與 \(\sqrt{100} = 10\)（恰為完全平方數進位）。</li>
+          </ul>
+        </div>
+        <div class="step"><div class="step-kicker">Step 02</div>逐一計算取整值：
+          <ul>
+            <li>\(f(-20) = [\sqrt{119}]+[\sqrt{79}] = 10 + 8 = 18\)。</li>
+            <li>\(f(0) = [\sqrt{99}]+[\sqrt{99}] = 9 + 9 = 18\)。</li>
+            <li>\(f(1) = [\sqrt{98}]+[\sqrt{100}] = 9 + 10 = 19\)。</li>
+          </ul>
+        </div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>\(f(-20)=18\)、\(f(0)=18\)、\(f(1)=19\)，故 \(f(-20)\le f(0)&lt;f(1)\)，選 <strong>(1)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u1-sec-8" data-stage="exams" data-toc="隨堂自我檢測">八、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u1-1" data-unit="多項式與函數">
+    <div class="quiz-tag">QUIZ 1.1 ・ 多項式與函數</div>
+    <p class="q">試問三次多項式 \(f(x) = x^3 + 3x^2 - 9x + 5\) 的圖形對稱中心坐標為何？</p>
+    <ol class="opts">
+      <li>\((1, 0)\)</li>
+      <li data-ok>\((-1, 16)\)</li>
+      <li>\((-1, 12)\)</li>
+      <li>\((-3, 32)\)</li>
+    </ol>
+    <div class="why">由 \(h = -\frac{b}{3a} = -\frac{3}{3} = -1\)，代回 \(f(-1) = -1 + 3 + 9 + 5 = 16\)，得 \((-1, 16)\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u1-2" data-unit="數列級數">
+    <div class="quiz-tag">QUIZ 1.2 ・ 遞迴數列</div>
+    <p class="q">已知數列 \(\langle a_n\rangle\) 滿足 \(a_1 = 1\)，且對所有正整數 \(n\) 皆有 \(a_{n+1} = 2a_n + 3\)，試問 \(a_5\) 之值為何？</p>
+    <ol class="opts">
+      <li>\(29\)</li>
+      <li>\(45\)</li>
+      <li data-ok>\(61\)</li>
+      <li>\(125\)</li>
+    </ol>
+    <div class="why">逐項推算：\(a_1=1,\; a_2=5,\; a_3=13,\; a_4=29,\; a_5=61\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u1-3" data-unit="數與式">
+    <div class="quiz-tag">QUIZ 1.3 ・ 雙重根號與算幾不等式</div>
+    <p class="q">試問 \(\sqrt{7 - 2\sqrt{10}}\) 的化簡結果，與「已知 \(a,b&gt;0\) 且 \(a+b=10\)，\(ab\) 的最大值」依序為何？</p>
+    <ol class="opts">
+      <li>\(\sqrt{2}-\sqrt{5}\)；\(20\)</li>
+      <li data-ok>\(\sqrt{5}-\sqrt{2}\)；\(25\)</li>
+      <li>\(\sqrt{5}+\sqrt{2}\)；\(25\)</li>
+      <li>\(\sqrt{5}-\sqrt{2}\)；\(50\)</li>
+    </ol>
+    <div class="why">\(5+2=7,\; 5\times 2=10\)，且必為大減小，故 \(\sqrt{7-2\sqrt{10}}=\sqrt{5}-\sqrt{2}\)。由算幾不等式 \(\frac{a+b}{2}\ge\sqrt{ab} \implies ab\le 25\)，當 \(a=b=5\) 取最大值 \(25\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u1-4" data-unit="數列級數">
+    <div class="quiz-tag">QUIZ 1.4 ・ 有限級數分項對消</div>
+    <p class="q">試計算有限級數 \(\frac{1}{1\times 2} + \frac{1}{2\times 3} + \frac{1}{3\times 4} + \cdots + \frac{1}{9\times 10}\) 之值為何？</p>
+    <ol class="opts">
+      <li>\(\frac{8}{9}\)</li>
+      <li data-ok>\(\frac{9}{10}\)</li>
+      <li>\(\frac{10}{11}\)</li>
+      <li>\(1\)</li>
+    </ol>
+    <div class="why">裂項拆開 \(\frac{1}{k(k+1)} = \frac{1}{k} - \frac{1}{k+1}\)，前後相消後僅剩首尾兩項：\(1 - \frac{1}{10} = \frac{9}{10}\)。</div>
+  </div>
+</section>

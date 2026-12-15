@@ -1,0 +1,197 @@
+<section class="view" id="v-u6">
+  <!-- Type C：幾何與科學實驗室先行 -->
+  <div class="ed-header">
+    <div class="kicker">UNIT 06 ・ 國綜第一大支柱（占國文總分 13.0% ・ 白話知性 11.2% + 圖表判讀 1.8%）</div>
+    <h1>白話知性閱讀與圖表資料：推論邊界與科學實證</h1>
+    <p class="lead">學測國綜白話知性閱讀占比高達國綜選擇題三分之一以上，橫跨科學天文（112 木星合土星）、生態基因（115 臺灣杉）、性格分類與統計雙表。拿分關鍵不在背學科常識，而在嚴格鎖定「<strong>符合／不符合／無法判斷</strong>」的文本推論邊界。</p>
+  </div>
+
+  <h2 id="u6-sec-1" data-stage="concepts" data-toc="邏輯推論與圖表規範">一、108 課綱資訊閱讀：三元邏輯邊界、統計圖表與文本體例</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">LOGIC 6.1</span>「符合／不符合／無法判斷」三元切割</div>
+      <div class="concept-desc">
+        研判 ①、② 組合題是國綜高失分區，切勿以生活直覺腦補，須嚴守三條判準：
+        <div class="eq-line"><strong>符合</strong> \(\iff\) 原文直接推出<br><strong>不符合</strong> \(\iff\) 與原文衝突<br><strong>無法判斷</strong> \(\iff\) 未曾比較或未提及</div>
+        <div class="note-line"><strong>高頻誤區</strong>：例如 115 #7 ② 原文已說「臺灣特有屬的位階不再」，選項主張應列臺灣特有屬，屬於明確衝突的「<strong>不符合</strong>」；115 #36 ②「自我敘說比受訪更直擊人心」，全文從未比較兩者優劣，屬「<strong>無法判斷</strong>」。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">FALLACY 6.2</span>四大選項論證偷換陷阱</div>
+      <div class="concept-desc">
+        知性文章常考科學推論嚴謹度，錯誤選項多犯下四類邏輯偷換：
+        <div class="note-line">① <strong>因果倒置或唯一化</strong>：把「可能原因之一」寫成「唯一決定因素」。<br>② <strong>程度與範圍放大</strong>：將「多數／部分樣本」置換為「所有／必然」。<br>③ <strong>常識覆蓋文本</strong>：寫出「聽起來很正確的學科常識」（如遺傳多樣性高），卻與文章實證結果相反。<br>④ <strong>時序混淆</strong>：把未證實的研究假說當作已確立之歷史事實。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">TABLES 6.3</span>統計雙表與圖表判讀三步</div>
+      <div class="concept-desc">
+        遇到統計數據表、MBTI 對照或幾何軌道圖（如 112 #4、#10–12），讀表順序不可顛倒：
+        <div class="note-line">① <strong>先看單位與主受詞</strong>：確認橫列與縱欄誰是「發出者」、誰是「對象」，區分「絕對次數」與「比率／平均值」。<br>② <strong>平均值不等於個體全貌</strong>：總量除以人數較低，不代表每人次數皆低（可能高度集中於少數個體）。<br>③ <strong>數據為 0 不等於事實不存在</strong>：例如現存詩集未見寫給某人的詩（數據 0），不能推論兩人「一生毫無交集」。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">GENRE 6.4</span>學術論文摘要 vs 科普寫作口吻</div>
+      <div class="concept-desc">
+        大考常並置「第一手論文方框摘要」與「科普散文段落」要求比較寫法（如 115 #8）：前者為<strong>研究者自述研究材料、樣本片段與實驗結果</strong>；後者為<strong>寫作者綜述既定科學成果並銜接時空脈絡</strong>，兩者皆可維持客觀平實，切忌看到「科普」就誤選「加入濃厚個人感懷」。
+      </div>
+    </div>
+  </div>
+
+  <div class="lab" id="lab-retro">
+    <div class="lab-head">
+      <h4>互動實驗室：從地球 (E) 觀察外行星 (V) 的視運動軌跡（1:1 等比歐氏軌道幾何）</h4>
+      <div class="preset-row">
+        <button type="button" data-preset="15">A1→A2 順行前段</button>
+        <button type="button" data-preset="95">A2→A3 追越「留／逆行」</button>
+        <button type="button" data-preset="165">A4→A5 恢復順行</button>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>地球公轉相位 \(\theta_E\)</span><span data-v="phase">95°</span></label><input type="range" min="0" max="200" step="2" value="95" data-k="phase"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u6-sec-2" data-stage="concepts" data-toc="真題雙軸歸納對照">二、112–115 白話知性與圖表題高頻考點一覽</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead><tr><th>年份與文本</th><th>核心題型</th><th>決策關鍵與防呆檢核</th></tr></thead>
+      <tbody>
+        <tr><td><strong>112 #4《全唐詩》</strong></td><td>雙表統計判讀</td><td>分清表一「發出親友詩人數」與表二「述及對象詩數」，數據為 0 不等於不認識。</td></tr>
+        <tr><td><strong>112 #10–12 星象</strong></td><td>科學原理＋圖解</td><td>內軌道地球追越外行星造成視覺投影倒退（「留→逆行」），非行星物理停頓。</td></tr>
+        <tr><td><strong>114 #13–14 MBTI</strong></td><td>人文社科思辨</td><td>人格分類工具雖能提高古人識別度，但過度套用亦會遮蔽歷史人物的複雜面向。</td></tr>
+        <tr><td><strong>115 #6–8 臺灣杉</strong></td><td>科普 vs 論文摘要</td><td>「非特有屬」明確違背特有屬選項（不符合）；兩文段皆保持客觀實證語調。</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u6-sec-3" data-stage="practice" data-toc="易錯迷思辨析">三、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th style="width:76px;white-space:nowrap">判斷</th>
+          <th>常見錯誤寫法／考場迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>在「符合／不符合／無法判斷」題型中，把「原文沒有提到的正面敘述」一律勾選成「不符合」。</td>
+          <td><strong>[修正]</strong> 必須嚴格區分「未提及（無法判斷）」與「明確反對或矛盾（不符合）」！只有在選項主張與文本事實<strong>互斥</strong>時才選不符合。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>統計表格題看到「甲群平均每項 1.09 次」，就斷定「甲群每一個個體最多出現 1–2 次」。</td>
+          <td><strong>[修正]</strong> 平均值無法反映離散分布！如表一 104 人共 114 首（平均 1.1 首），完全可能出現 1 人寫 20 首、其餘多數人僅 1 首的情況。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u6-sec-4" data-stage="practice" data-toc="基礎打底例題">四、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u6-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 6.1</div>
+      <span>三元邏輯判別</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>「不符合」vs「無法判斷」精準邊界實戰演練</h4>
+      <div class="prob">
+        <div class="subq">(1) 文本陳述：「該樹種遠古曾廣布北半球，因冰河時期退縮至東亞少數避難所，現已證實並非臺灣單一特有種，且整體遺傳多樣性偏低。」請判斷敘述甲「該樹種目前僅分布於臺灣且遺傳多樣性極高」屬何者？</div>
+        <div class="subq">(2) 請判斷敘述乙「該樹種的木材抗腐蝕性遠優於同區域其他針葉樹」屬何者？</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 檢核敘述甲</div>原文明確指出「並非臺灣單一特有種」且「遺傳多樣性偏低」，敘述甲與原文兩處事實正面衝突，故為「<strong>不符合</strong>」。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 檢核敘述乙</div>原文僅討論地理分布史與遺傳多樣性，完全未提及其木材抗腐蝕性或與其他針葉樹的比較，無從驗證真偽，故為「<strong>無法判斷</strong>」。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u6-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 6.2</div>
+      <span>統計表格判讀</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>表格主受詞與比率陷阱檢查</h4>
+      <div class="prob">
+        <div class="subq">(1) 某表統計 A、B 兩位作家散文中提及植物次數：A 共 10 篇提及 50 次（占比 40%）；B 共 4 篇提及 30 次（占比 75%）。請問「B 提及植物的總次數多於 A」是否正確？</div>
+        <div class="subq">(2) 若表格顯示 A 對「樟樹」的提及次數為 0，能否推論「A 一生從未見過樟樹」？</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 絕對數 vs 比率</div>B 的「占比（75%）」雖高於 A（40%），但題幹問的是「總次數」，實際上 A（50 次）大於 B（30 次），故該敘述<strong>錯誤</strong>（混淆比率與絕對值）。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 零值推論限制</div><strong>不能</strong>。作品統計表中未出現特定詞彙，只能說明「收錄樣本的書寫題材未提及」，無法邏輯外推至作家真實生命經驗。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u6-sec-5" data-stage="exams" data-toc="歷屆真題拆解">五、精選歷屆白話知性與圖表真題步進拆解</h2>
+
+  <div class="ledger-item" id="ex-u6-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 6.1</div>
+      <span>112 學測 #4</span>
+      <span class="ledger-tag accent">雙表陷阱</span>
+    </div>
+    <div class="ledger-body">
+      <h4>《全唐詩》五位詩人親友詩雙表解讀（極高失分率真題）</h4>
+      <div class="prob">【表一】列出五位詩人所寫親友詩「人數 / 詩數 / 比率」（如王維人數 159、李白親友詩 460 首）。【表二】列出五人（橫軸）述及其他四人的詩數（如李白橫軸下對應王維為 0、對應杜甫為 13）。何者正確？</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 逐一踢除統計誤讀</div>(A) 表一數字 159 是「王維寫詩問候的對象人數」，不是「寫給王維的人數」；(B) 王昌齡 104 人共 114 首（平均少不代表每位最多兩首，可能集中一人寫 10 首！）；(C) 表二橫軸是「述及對象」欄，杜甫對孟浩然 0 首、王維 3 首，且只看詩數不能推「熟識度高」。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 (D)</div>表一李白有 460 首親友詩（不少），表二「李白（橫列）」寫給／述及王維的詩數為 <strong>0</strong>（不包含王維），完全由雙表事實可推知，選 <strong>(D)</strong>！</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u6-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 6.2</div>
+      <span>115 學測 #6–8</span>
+      <span class="ledger-tag">科普綜述比較</span>
+    </div>
+    <div class="ledger-body">
+      <h4>《臺灣杉》冰河避難所與論文摘要 vs 科普作品寫法比較</h4>
+      <div class="prob">比較科普書〈通往世界的植物〉第三段（綜述 DNA 取樣顯示整體多樣性低、但海峽兩岸分化大，推測冰河期避難所）與論文摘要（使用五個 cpDNA 序列片段、發現 8 個突變步驟差異）。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 檢核 #6 與 #7</div>#6 (A) 錯（非講繁殖）；(B) 錯（早田文藏沒拿到化石）；(C) 錯（遠古曾廣布北半球，非由亞洲南部擴散出去）→ <strong>(D)</strong>。#7：① 符合（億萬年外貌幾無差別、基因分化）；② 不符合（非特有屬）。</div>
+        <div class="step ans"><div class="step-kicker">官方答案 #6 D｜#7 C｜#8 D</div>#8 兩者立場皆客觀：方框摘要為<strong>研究者自述第一手實驗方法與成果</strong>，科普底線處為<strong>寫作者綜述並銜接既有研究脈絡</strong>，選 <strong>(D)</strong>！（切勿誤選 (A)「溫婉淺近加入個人感受」——該科普段仍保持客觀平實！）。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u6-sec-6" data-stage="exams" data-toc="隨堂自我檢測">六、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u6-1" data-unit="白話知性閱讀" data-subj="白話知性">
+    <div class="quiz-tag">QUIZ 6.1 ・ 行星順逆留視運動幾何（112 #10–12 原型）</div>
+    <p class="q">如上方等比軌道實驗室所示：地球在太陽內側軌道、公轉速度高於外側行星 V（如木星、土星）。當地球由內側追越外側行星時，從地球觀察外行星的視運動會產生何種現象？</p>
+    <ol class="opts">
+      <li>因外行星公轉速率較地球快，故永遠順行加速遠離</li>
+      <li data-ok>視覺上外行星會在順行一段後出現短暫「留」，接著反方向移動呈現「逆行」，隨後再恢復順行</li>
+      <li>地球與外行星會實際停下公轉軌道運動，產生古人所稱「留」的物理靜止</li>
+      <li>西元 828 年史書記錄木星與土星相合，皆完全精確無誤差地反映真實角距離</li>
+    </ol>
+    <div class="why">外行星實際仍維持同向公轉，但當地球在內道快速超越外行星時，視線投影方向會短暫倒退（逆行），在順逆切換點看似不動（「留」）。</div>
+  </div>
+
+  <div class="quiz" id="q-u6-2" data-unit="圖表與資料判讀" data-subj="白話知性">
+    <div class="quiz-tag">QUIZ 6.2 ・ 統計數據與邏輯推論邊界檢測</div>
+    <p class="q">在判讀統計圖表或雙文本數據比較題（如 112 #4《全唐詩》統計表或 114 MBTI 性格分析）時，下列哪一項敘述屬於最典型的「無端過度推論」錯誤？</p>
+    <ol class="opts">
+      <li>依據【表一】數據，孟浩然親友詩占現存詩總量比率高達 92.73%</li>
+      <li>依據【表二】數據，李白述及杜甫的詩數（13 首）多於述及王昌齡的詩數（1 首）</li>
+      <li data-ok>因【表二】顯示李白述及王維的詩數為 0 首，故可確證李白生平完全未曾與王維有過任何認識</li>
+      <li>MBTI 性格框架雖可快速提高古人識別度，但亦可能遮蔽人物原有的多元面向</li>
+    </ol>
+    <div class="why">「現存詩集中沒有留下述及某人的詩」並不能邏輯推導出「兩人一生完全不認識」（可能詩作佚失、或未以詩酬答）。</div>
+  </div>
+</section>

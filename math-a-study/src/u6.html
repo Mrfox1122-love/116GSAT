@@ -1,0 +1,309 @@
+<section class="view" id="v-u6">
+  <!-- Type A：章號開篇 -->
+  <div class="folio-head">
+    <div class="folio-num">06</div>
+    <div>
+      <div class="kicker">UNIT 06 ・ 矩陣與方程組 ・ 高二 A 類核心（四年平均占比 11.2%）</div>
+      <h1>矩陣運算、方程組與線性變換</h1>
+      <p class="lead">矩陣連結「線性方程組解結構」、「馬可夫轉移機率穩態」與「平面線性變換」。本單元依三階段整理：矩陣代數與五大變換、易錯陷阱與打底、歷屆實戰與檢測。</p>
+    </div>
+  </div>
+
+  <h2 id="u6-sec-1" data-stage="concepts" data-toc="矩陣乘法與五大陷阱">一、矩陣加減乘運算與代數定律陷阱</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">ALGEBRA 6.1</span>矩陣乘法五大不成立</div>
+      <div class="concept-desc">
+        矩陣尺寸須滿足 \((m\times n)(n\times p)=(m\times p)\)。切忌把實數律誤套至矩陣：
+        <ul>
+          <li><strong>無交換律</strong>：一般情況下 <strong>\(AB \neq BA\)</strong>。</li>
+          <li><strong>有零因子</strong>：\(AB = O\)（零矩陣）<strong>不能推得</strong> \(A=O\) 或 \(B=O\)。</li>
+          <li><strong>無消去律</strong>：\(AB = AC\)（且 \(A\neq O\)）不能消去 \(A\)，除非確定 \(A\) 可逆（\(\det A\neq 0\)）。</li>
+          <li><strong>乘法公式須展開</strong>：\((A+B)^2 = A^2 + AB + BA + B^2 \neq A^2+2AB+B^2\)。</li>
+          <li><strong>成立定律</strong>：結合律 \((AB)C=A(BC)\)、分配律、轉置穿脫 \((AB)^T = B^T A^T\)。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u6-sec-2" data-stage="concepts" data-toc="方程組解結構">二、高斯消去法、列運算與線性方程組幾何結構</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">SYSTEM 6.2</span>二元一次（二階判定）</div>
+      <div class="concept-desc">
+        二階係數行列式 \(\Delta \neq 0\) 時恰一解（\(x=\frac{\Delta_x}{\Delta},\; y=\frac{\Delta_y}{\Delta}\)）；若 \(\Delta=0\) 且 \(\Delta_x=\Delta_y=0\) 為兩線重合（無窮多解），否則兩線平行（無解）。
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">SYSTEM 6.3</span>三元一次（增廣矩陣列運算）</div>
+      <div class="concept-desc">
+        三種基本列運算不改方程組的解，將增廣矩陣 \([A\mid b]\) 化為階梯形判別三平面位置（108 課綱採列運算判別）：
+        <ul>
+          <li><strong>恰一解</strong>：無全零列與矛盾列，三面交於一點。</li>
+          <li><strong>無窮多解</strong>：出現全零列 \([0\;0\;0\mid 0]\) 且無矛盾，三面交於一線或重合。</li>
+          <li><strong>無解（矛盾列）</strong>：出現 \([0\;0\;0\mid d]\)（\(d\neq 0\)），代表平行或形成<strong>三稜柱</strong>。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u6-sec-3" data-stage="concepts" data-toc="反矩陣與轉移矩陣">三、二階反矩陣與馬可夫轉移矩陣</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">INVERSE 6.4</span>二階反矩陣公式與性質</div>
+      <div class="concept-desc">
+        設 \(A=\begin{bmatrix}a &amp; b\\ c &amp; d\end{bmatrix}\)，可逆充要條件為 <strong>\(\det(A)=ad-bc\neq 0\)</strong>：
+        <div class="eq-line">\[A^{-1} = \frac{1}{ad-bc}\begin{bmatrix}d &amp; -b\\ -c &amp; a\end{bmatrix} \qquad\qquad (AB)^{-1} = B^{-1}A^{-1}\]</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">MARKOV 6.5</span>轉移矩陣與長期穩態</div>
+      <div class="concept-desc">
+        方陣 \(P\) 所有元素皆 \(\ge 0\)，且<strong>每一「直行」和皆為 \(1\)</strong>。下一期狀態 \(\vec{v}_{n+1} = P\vec{v}_n\)。
+        <div class="eq-line">\[\text{長期穩態 } \vec{\pi} = \begin{bmatrix}x\\y\end{bmatrix}：\quad P\vec{\pi} = \vec{\pi} \;\text{ 搭配 }\; x+y=1\]</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u6-sec-4" data-stage="concepts" data-toc="平面線性變換">四、平面線性變換完整圖譜</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>變換類型</th>
+          <th>標準矩陣 \(A\)</th>
+          <th>幾何特徵與操作細節</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>基底還原法</strong></td>
+          <td>\(A = \bigl[\, T(1,0) \;\big|\; T(0,1) \,\bigr]\)</td>
+          <td>兩直行分別是 \((1,0),(0,1)\) 映後位置；已知斜基底 \(A[\vec{u}_1\;\vec{u}_2] = [T(\vec{u}_1)\; T(\vec{u}_2)]\) 右乘反矩陣求解。</td>
+        </tr>
+        <tr>
+          <td><strong>逆時針旋轉 \(\theta\)</strong></td>
+          <td>\(R(\theta)=\begin{bmatrix}\cos\theta &amp; -\sin\theta\\ \sin\theta &amp; \cos\theta\end{bmatrix}\)</td>
+          <td>\(\det=+1\)（保面積與定向）；\(R(\alpha)R(\beta)=R(\alpha+\beta)\)；\(R(\theta)^{-1}=R(-\theta)\)。</td>
+        </tr>
+        <tr>
+          <td><strong>鏡射（軸傾角 \(\theta\)）</strong></td>
+          <td>\(M(\theta)=\begin{bmatrix}\cos 2\theta &amp; \sin 2\theta\\ \sin 2\theta &amp; -\cos 2\theta\end{bmatrix}\)</td>
+          <td>\(\det=-1\)（翻轉定向！）；恆滿足 \(M(\theta)^2 = I\)。務必注意內部為 <strong>\(2\theta\)</strong>！</td>
+        </tr>
+        <tr>
+          <td><strong>伸縮變換</strong></td>
+          <td>\(S(h,k)=\begin{bmatrix}h &amp; 0\\ 0 &amp; k\end{bmatrix}\)</td>
+          <td>\(\det=hk\)，\(x\) 坐標乘 \(h\) 倍、\(y\) 坐標乘 \(k\) 倍。</td>
+        </tr>
+        <tr>
+          <td><strong>推移（Shear）</strong></td>
+          <td>水平 \(\begin{bmatrix}1 &amp; k\\ 0 &amp; 1\end{bmatrix}\) ／ 鉛直 \(\begin{bmatrix}1 &amp; 0\\ k &amp; 1\end{bmatrix}\)</td>
+          <td>\(\det=+1\)（面積不變！）。將寬度或高度依比例往側向拉斜。</td>
+        </tr>
+        <tr>
+          <td><strong>複合變換與面積</strong></td>
+          <td>先 \(A\) 再 \(B\)：矩陣為 <strong>\(BA\)</strong></td>
+          <td>先做的 \(A\) 放右邊，後做的 \(B\) 放左邊（\(B(A\vec{x})\)）；新面積 \(= |\det(A)|\times\text{原面積}\)。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="lab" id="lab-matrix">
+    <div class="lab-head">
+      <h4>互動實驗室：\(2\times 2\) 矩陣如何變形單位正方形</h4>
+      <div class="preset-row">
+        <button type="button" data-preset="0,-1,1,0">逆轉 90°</button>
+        <button type="button" data-preset="0,1,1,0">鏡射 x=y</button>
+        <button type="button" data-preset="1,1.2,0,1">水平推移</button>
+        <button type="button" data-preset="2,0,0,1.5">伸縮變換</button>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>\(a\)（左上）</span><span data-v="a">1.0</span></label><input type="range" min="-2.5" max="2.5" step="0.1" value="1" data-k="a"></div>
+        <div class="ctrl-row"><label><span>\(b\)（右上）</span><span data-v="b">0.5</span></label><input type="range" min="-2.5" max="2.5" step="0.1" value="0.5" data-k="b"></div>
+        <div class="ctrl-row"><label><span>\(c\)（左下）</span><span data-v="c">0.0</span></label><input type="range" min="-2.5" max="2.5" step="0.1" value="0" data-k="c"></div>
+        <div class="ctrl-row"><label><span>\(d\)（右下）</span><span data-v="d">1.5</span></label><input type="range" min="-2.5" max="2.5" step="0.1" value="1.5" data-k="d"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u6-sec-5" data-stage="practice" data-toc="易錯迷思辨析">五、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>判斷</th>
+          <th>常見錯誤寫法／直覺迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>點 \(P\) 先經 \(A\) 變換再經 \(B\) 變換，寫成乘積矩陣 \(AB\)。</td>
+          <td><strong>[修正]</strong> 矩陣乘在行向量左邊：\(B(A\vec{x}) = (BA)\vec{x}\)，先做的放右邊，應為 <strong>\(BA\)</strong>！</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>對直線 \(y = \sqrt{3}x\)（傾角 \(60^\circ\)）做鏡射，鏡射矩陣直接代入 \(60^\circ\)。</td>
+          <td><strong>[修正]</strong> 鏡射矩陣裡放的是 <strong>\(2\theta = 120^\circ\)</strong>！</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>二元一次方程組 \(\Delta = 0\)（或三元聯立無唯一交點條件），就一定代表「無窮多解」。</td>
+          <td><strong>[修正]</strong> 也可能是「<strong>無解</strong>」（如平行線、平行面或三稜柱）：須再檢查常數項或消去列是否出現矛盾 \([0\;0\;0\mid d\neq 0]\)！</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>若 \(A^2 = I\)，則 \(A\) 必為單位矩陣 \(I\) 或 \(-I\)。</td>
+          <td><strong>[修正]</strong> 任何<strong>鏡射矩陣 \(M(\theta)\)</strong> 都滿足 \(M^2 = I\)（有無窮多組解）！</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u6-sec-6" data-stage="practice" data-toc="基礎打底例題">六、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u6-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 6.1</div>
+      <span>轉移矩陣</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>馬可夫轉移矩陣：兩期狀態與長期穩態求解</h4>
+      <div class="prob">某地天氣：若今天晴天，明天晴天機率 \(0.7\)、雨天 \(0.3\)；若今天雨天，明天晴天機率 \(0.4\)、雨天 \(0.6\)。寫出轉移矩陣 \(P\)，並求：
+        <div class="subq">(1) 若今天（第 \(0\) 天）必晴，兩天後（第 \(2\) 天）晴天機率；</div>
+        <div class="subq">(2) 長期穩定狀態的晴天比例。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 列矩陣與計算第 2 天</div>\(P = \begin{bmatrix}0.7 &amp; 0.4\\ 0.3 &amp; 0.6\end{bmatrix}\)，\(\vec{v}_0 = \begin{bmatrix}1\\0\end{bmatrix}\)：\[\vec{v}_1 = P\vec{v}_0 = \begin{bmatrix}0.7\\ 0.3\end{bmatrix}, \quad \vec{v}_2 = P\vec{v}_1 = \begin{bmatrix}0.7(0.7)+0.4(0.3)\\ 0.3(0.7)+0.6(0.3)\end{bmatrix} = \begin{bmatrix}\mathbf{0.61}\\ 0.39\end{bmatrix}\]兩天後晴天機率為 <strong>0.61</strong>。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 求長期穩態</div>設 \(\vec{\pi}=\begin{bmatrix}p\\q\end{bmatrix}\) 滿足 \(P\vec{\pi}=\vec{\pi}\) 且 \(p+q=1\)。由 \(0.7p + 0.4q = p \implies 0.4q = 0.3p \implies p:q = 4:3\)，故長期晴天機率為 <strong>\(\frac{4}{7}\)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u6-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 6.2</div>
+      <span>反矩陣與變換</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>斜基底反求線性變換矩陣與複合鏡射角</h4>
+      <div class="prob">
+        <div class="subq">(1) 已知二階方陣 \(A\) 將 \((1,1)^T\) 映至 \((3,1)^T\)、將 \((2,1)^T\) 映至 \((4,3)^T\)，求方陣 \(A\) 與面積倍率。</div>
+        <div class="subq">(2) 點 \(P\) 先對直線 \(y=0\)（\(x\) 軸）鏡射，再對直線 \(y=x\) 鏡射，其等效單一變換為何？</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 基底拼成矩陣求解</div>\(A\begin{bmatrix}1 &amp; 2\\ 1 &amp; 1\end{bmatrix} = \begin{bmatrix}3 &amp; 4\\ 1 &amp; 3\end{bmatrix}\)。右乘反矩陣得 \[A = \begin{bmatrix}3 &amp; 4\\ 1 &amp; 3\end{bmatrix}\begin{bmatrix}-1 &amp; 2\\ 1 &amp; -1\end{bmatrix} = \mathbf{\begin{bmatrix}1 &amp; 2\\ 2 &amp; -1\end{bmatrix}}\]面積倍率為 \(|\det(A)| = |-1-4| = \mathbf{5}\)。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 兩次鏡射等於旋轉</div>乘積 \(M_2 M_1 = \begin{bmatrix}0&amp;1\\1&amp;0\end{bmatrix}\begin{bmatrix}1&amp;0\\0&amp;-1\end{bmatrix} = \begin{bmatrix}0&amp;-1\\1&amp;0\end{bmatrix} = R(90^\circ)\)，等效於「<strong>以原點逆時針旋轉 \(90^\circ\)</strong>」。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u6-sec-7" data-stage="exams" data-toc="歷屆真題拆解">七、精選歷屆真題步進拆解</h2>
+
+  <div class="ledger-item" id="ex-u6-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 6.1</div>
+      <span>115 學測 #5</span>
+      <span class="ledger-tag accent">必拿觀念</span>
+    </div>
+    <div class="ledger-body">
+      <h4>三階方陣線性組合與零空間</h4>
+      <div class="prob">三階方陣 \(A\) 滿足 \(A(1,1,0)^T=(0,-1,1)^T\)、\(A(0,-1,1)^T=(1,1,0)^T\)、\(A(1,0,-1)^T=(0,0,0)^T\)。多少個 \(\vec{v}\) 滿足 \(A\vec{v}=(1,0,1)^T\) 且 \(\vec{v}\perp(0,1,0)^T\)？</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>前兩式相加得特解 \(\vec{v}_0=(1,0,1)^T\)。加上第三式零空間任意倍數 \(\vec{v}=(1,0,1)^T + t(1,0,-1)^T\) 仍滿足 \(A\vec{v}=(1,0,1)^T\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>其第二分量恆為 \(0\)，對所有實數 \(t\) 皆垂直 \((0,1,0)^T\)，故有 <strong>無窮多個</strong>，選 <strong>(5)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u6-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 6.2</div>
+      <span>114 學測 #18–20</span>
+      <span class="ledger-tag accent">15 分題組</span>
+    </div>
+    <div class="ledger-body">
+      <h4>雙旋轉矩陣組合與極坐標</h4>
+      <div class="prob">\(A, B\) 皆為逆時針旋轉銳角矩陣且 \(A^2 = B^3 = \begin{bmatrix}0 &amp; c\\ 1 &amp; d\end{bmatrix}\)。點 \(P(1,1)\) 經 \(A^3\) 變換為 \(Q\)，再經 \(B^4\) 變換為 \(R\)。求 \(c\)、\(Q\) 坐標、\(\vec{OR}\) 與 \((1,0)\) 夾角，及平行線交點 \(S\)。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>左下角 \(\sin\theta=1 \Rightarrow \theta=90^\circ \Rightarrow c=-1\)（第 18 題選 (2)）。故 \(A\) 轉 \(45^\circ\)、\(B\) 轉 \(30^\circ\)。</div>
+        <div class="step"><div class="step-kicker">Step 02</div>\(P(1,1)\) 長 \(\sqrt{2}\)、角 \(45^\circ\)：經 \(A^3\)（\(+135^\circ\)）至 \(180^\circ\) 得 \(\mathbf{Q(-\sqrt{2}, 0)}\)；再經 \(B^4\)（\(+120^\circ\)）至 \(300^\circ\)，夾角 \(\mathbf{60^\circ}\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>過 \(P\) 平行 \(OQ\) 之線為 \(y=1\)，交 \(OR: y=-\sqrt{3}x\) 於 \(\mathbf{S(-\frac{\sqrt{3}}{3}, 1)}\)，同位角 \(\angle OSP = \mathbf{60^\circ}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u6-3">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 6.3</div>
+      <span>112 學測 #13</span>
+      <span class="ledger-tag">秒殺消元</span>
+    </div>
+    <div class="ledger-body">
+      <h4>三元一次方程組倍數觀察</h4>
+      <div class="prob">\(60x+80y+50z=12900\)、\(30x+40y+30z=6850\)、\(50x+70y+40z=10800\)，求咖啡單價 \(z\)。</div>
+      <div class="sol">
+        <div class="step ans"><div class="step-kicker">最終答案</div>第 2 式乘以 \(2\) 得 \(60x+80y+60z=13700\)，直接減第 1 式得 \(10z = 800 \implies \mathbf{z = 80}\)。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u6-sec-8" data-stage="exams" data-toc="隨堂自我檢測">八、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u6-1" data-unit="矩陣與方程組">
+    <div class="quiz-tag">QUIZ 6.1 ・ 面積縮放</div>
+    <p class="q">面積為 \(2\) 的圖形經方陣 \(A=\begin{bmatrix}2 &amp; 1\\ 3 &amp; 4\end{bmatrix}\) 變換後，新圖形面積為何？</p>
+    <ol class="opts">
+      <li>\(5\)</li>
+      <li data-ok>\(10\)</li>
+      <li>\(14\)</li>
+      <li>\(22\)</li>
+    </ol>
+    <div class="why">\(\det(A)=8-3=5\)，新面積 \(= 5\times 2 = 10\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u6-2" data-unit="矩陣與方程組">
+    <div class="quiz-tag">QUIZ 6.2 ・ 旋轉變換</div>
+    <p class="q">將點 \((1,0)\) 以原點為中心逆時針旋轉 \(60^\circ\) 後，新點的 \(x\) 坐標為何？</p>
+    <ol class="opts">
+      <li data-ok>\(\frac{1}{2}\)</li>
+      <li>\(\frac{\sqrt{2}}{2}\)</li>
+      <li>\(\frac{\sqrt{3}}{2}\)</li>
+      <li>\(-\frac{1}{2}\)</li>
+    </ol>
+    <div class="why">新坐標為 \((\cos 60^\circ, \sin 60^\circ) = (\frac{1}{2}, \frac{\sqrt{3}}{2})\)，\(x\) 坐標為 \(\frac{1}{2}\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u6-3" data-unit="矩陣與方程組">
+    <div class="quiz-tag">QUIZ 6.3 ・ 轉移矩陣長期穩態</div>
+    <p class="q">已知轉移矩陣 \(P=\begin{bmatrix}0.8 &amp; 0.3\\ 0.2 &amp; 0.7\end{bmatrix}\)，試問該系統在長期穩定狀態下的第一分量機率為何？</p>
+    <ol class="opts">
+      <li>\(\frac{2}{5}\)</li>
+      <li>\(\frac{1}{2}\)</li>
+      <li data-ok>\(\frac{3}{5}\)</li>
+      <li>\(\frac{4}{5}\)</li>
+    </ol>
+    <div class="why">解 \(0.8p + 0.3q = p \implies p:q = 3:2\)，加上 \(p+q=1\) 得 \(p = \frac{3}{5}\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u6-4" data-unit="矩陣與方程組">
+    <div class="quiz-tag">QUIZ 6.4 ・ 旋轉與鏡射複合變換</div>
+    <p class="q">坐標平面上，將點 \((4, 2)\) 先以原點為中心逆時針旋轉 \(90^\circ\)，再關於直線 \(y = x\) 鏡射後，最終所得的點坐標為何？</p>
+    <ol class="opts">
+      <li>\((-2, 4)\)</li>
+      <li>\((-4, 2)\)</li>
+      <li data-ok>\((4, -2)\)</li>
+      <li>\((2, -4)\)</li>
+    </ol>
+    <div class="why">先轉 \(90^\circ\) 得 \((-2,4)\)；再對 \(y=x\) 鏡射（\(x,y\) 互換）得 \((4,-2)\)。</div>
+  </div>
+</section>

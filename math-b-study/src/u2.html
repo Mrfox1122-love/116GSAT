@@ -1,0 +1,263 @@
+<section class="view" id="v-u2">
+  <!-- Type B：全寬大標＋旁註雙欄 -->
+  <div class="ed-header">
+    <div class="kicker">UNIT 02 ・ 數 B 獨家成長模型（高一共同＋高二數 B ・ 四年平均占比 8.3%）</div>
+    <h1>指數、自然對數 \(e\) 與按比例成長模型</h1>
+    <p class="lead">數 B 的指對數與數 A 最大不同，在於新增了自然常數 \(e\approx 2.718\)、自然對數按鍵 \(\ln x=\log_e x\)、連續複利 \(Pe^{rt}\)，以及減碳／細菌成長的幾何平均倍率比較。本單元按三階段展開：指數對數基礎與模型、易錯辨析與打底、歷屆實戰與測驗。</p>
+  </div>
+
+  <h2 id="u2-sec-1" data-stage="concepts" data-toc="指數律與對數定義">一、指數擴充、對數定義與常用對數估位</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">EXP 2.1</span>指數律與比大小</div>
+      <div class="concept-desc">
+        分數與實數次方限制底數 \(a&gt;0\)（\(a^0=1,\; a^{-n}=\frac{1}{a^n},\; a^{m/n}=\sqrt[n]{a^m}\)）。
+        <div class="note-line">比大小先化「同底比指數」或「同指數比底數」（例：\(2^{50}=32^{10}&gt;3^{30}=27^{10}\)）。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">LOG 2.2</span>對數定義、限制與運算律</div>
+      <div class="concept-desc">
+        \(a^x=b\iff x=\log_a b\)，成立充要條件為 <strong>\(a&gt;0,\; a\neq 1,\; b&gt;0\)</strong>。
+        <div class="eq-line">\[\log_a(xy)=\log_a x+\log_a y \qquad \log_{a^n}(b^m)=\frac{m}{n}\log_a b\]\[\log_a b=\frac{\log_c b}{\log_c a}\]</div>
+        <div class="note-line">連鎖乘積 \(\log_a b\cdot\log_b c=\log_a c\)；倒數律 \(\log_a b\cdot\log_b a=1\)。解對數方程後務必代回檢驗真數是否大於 \(0\)。</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">SCIENTIFIC 2.3</span>常用對數首數與尾數</div>
+      <div class="concept-desc">
+        正數 \(N=a\times 10^n\)（\(1\le a&lt;10,\; n\in\mathbb{Z}\)）寫成 \(\log N = n + \log a\)，其中 <strong>\(0\le\log a&lt;1\)</strong>：
+        <div class="note-line">\(n\ge 0\) 時為 \(n+1\) 位數；\(n&lt;0\) 時在小數點後第 \(|n|\) 位始非零（例：\(-2.3010 = -3 + 0.6990\)，小數點後第 \(3\) 位為 \(5\)）。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u2-sec-2" data-stage="concepts" data-toc="圖形對稱與自然對數">二、指對數函數圖形、不等式與自然對數 \(e\)</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>底數條件</th>
+          <th>指數函數 \(y=a^x\)</th>
+          <th>對數函數 \(y=\log_a x\)</th>
+          <th>單調性與不等式</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>\(a &gt; 1\)</strong></td>
+          <td>過 \((0,1)\)，漸近線 \(y=0\)<br>嚴格遞增、凹口向上</td>
+          <td>過 \((1,0)\)，漸近線 \(x=0\)<br>嚴格遞增、凹口向下</td>
+          <td>同向保持：<br>\(a^u&gt;a^v\iff u&gt;v\)<br>\(\log_a u&gt;\log_a v\iff u&gt;v&gt;0\)</td>
+        </tr>
+        <tr>
+          <td><strong>\(0 &lt; a &lt; 1\)</strong></td>
+          <td>過 \((0,1)\)，漸近線 \(y=0\)<br>嚴格遞減、凹口向上</td>
+          <td>過 \((1,0)\)，漸近線 \(x=0\)<br>嚴格遞減、凹口向上</td>
+          <td><strong>必須變號</strong>：<br>\(a^u&gt;a^v\iff u&lt;v\)<br>\(\log_a u&gt;\log_a v\iff 0&lt;u&lt;v\)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">EULER 2.4</span>自然底數 \(e\) 與 \(\ln x\) 反函數</div>
+      <div class="concept-desc">
+        當複利計息期數 \(n\to\infty\) 時，\(\left(1+\frac{1}{n}\right)^n \to e \approx 2.71828\)。定義自然對數 \(\ln x = \log_e x\)：
+        <div class="eq-line">\[e^{\ln x} = x\;(x&gt;0) \qquad \ln(e^k) = k \qquad y=e^x \text{ 與 } y=\ln x \text{ 對稱於 } y=x\]</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="lab" id="lab-exp">
+    <div class="lab-head">
+      <h4>互動實驗室：\(y=a^x\) 與 \(y=\log_a x\)（含 \(y=e^x\) 與 \(y=\ln x\)）對稱關係</h4>
+      <div class="preset-row">
+        <button type="button" data-preset="2.72">a = e ≈ 2.72（ln x）</button>
+        <button type="button" data-preset="2">a = 2（倍增）</button>
+        <button type="button" data-preset="0.5">a = 0.5（半衰）</button>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <canvas class="plot"></canvas>
+      <div class="lab-ctrl">
+        <div class="ctrl-row"><label><span>底數 \(a\)</span><span data-v="a">2.72</span></label><input type="range" min="0.25" max="3.5" step="0.02" value="2.72" data-k="a"></div>
+        <div class="lab-readout"></div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u2-sec-3" data-stage="concepts" data-toc="連續複利與成長模型">三、數 B 獨家按比例成長模型（連續複利、半衰、幾何平均）</h2>
+  <div class="concept-list">
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">CONTINUOUS 2.5</span>連續複利與 \(\ln\) 反解</div>
+      <div class="concept-desc">
+        本金 \(P\)、年利率 \(r\) 連續複利 \(t\) 年後本利和 \(A = P e^{rt}\)：
+        <div class="eq-line">\[P e^{rt} = A \implies e^{rt} = \frac{A}{P} \implies t = \frac{1}{r}\ln\!\left(\frac{A}{P}\right)\]</div>
+        <div class="note-line">務必先除以 \(P\) 再取 \(\ln\)，切勿寫成 \(\ln(A-P)\)！</div>
+      </div>
+    </div>
+
+    <div class="concept-row">
+      <div class="concept-term"><span class="kicker-sub">GEOMETRIC 2.6</span>年平均成長率與倍增期</div>
+      <div class="concept-desc">
+        由第 1 年 \(X\) 經 \(n\) 期到第 \(n+1\) 年 \(Y\)，各年成長率 \(r_1,\dots,r_n\)：
+        <div class="eq-line">\[(1+r_1)(1+r_2)\cdots(1+r_n) = \frac{Y}{X} \implies r_{\text{年均}} = \sqrt[n]{\frac{Y}{X}} - 1\]</div>
+        <div class="note-line"><strong>分期倍增／半衰</strong>：每經週期 \(T\) 乘上倍率 \(k\)，經時間 \(t\) 為 \(N_0 k^{t/T}\)。分貝 \(\mathrm{dB}=10\log(I/I_0)\)（差 10 分貝能量差 10 倍）；半對數直線 \(\log y = mx+k\) 代表指數模型。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u2-sec-4" data-stage="practice" data-toc="易錯迷思辨析">四、常考觀念辨析與易錯迷思（正誤對照）</h2>
+  <div class="tblwrap">
+    <table class="tbl">
+      <thead>
+        <tr>
+          <th>判斷</th>
+          <th>常見錯誤寫法／直覺迷思</th>
+          <th>正確觀念與修正關鍵</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>連年成長率為 \(r_1, r_2, r_3\)，求平均年成長率直接算 \(\frac{r_1+r_2+r_3}{3}\)。</td>
+          <td><strong>[修正]</strong> 成長率是用<strong>乘</strong>的！必須先加 \(1\) 相乘開三次方根再減 \(1\)：\(\sqrt[3]{(1+r_1)(1+r_2)(1+r_3)}-1\)。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>解 \(100 e^{0.05t} = 135\) 時寫成 \(0.05t = \ln(135-100) = \ln 35\)。</td>
+          <td><strong>[修正]</strong> 先將 \(100\) <strong>除過去</strong>得 \(e^{0.05t}=\frac{135}{100}\)，兩邊同取 \(\ln\) 得 \(t=20\ln\!\left(\frac{135}{100}\right)\)。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>解 \(\log_{1/2}(2x-3) \ge -2\)，直接寫 \(2x-3 \ge (1/2)^{-2} = 4\)。</td>
+          <td><strong>[修正]</strong> 底數 \(\frac{1}{2}&lt;1\) 須<strong>變號</strong>（\(2x-3\le 4\)），且真數大於 \(0\)（\(2x-3&gt;0\)），正解 \(\frac{3}{2}&lt;x\le\frac{7}{2}\)。</td>
+        </tr>
+        <tr>
+          <td><strong>[迷思]</strong></td>
+          <td>已知 12 點 \(N_0\)、18 點 \(8N_0\)，用線性內插誤算 15 點為 \(4.5 N_0\)。</td>
+          <td><strong>[修正]</strong> 指數成長是等比倍率！6 小時變 \(8=2^3\) 倍，3 小時應為 \(2^{3/2}=2\sqrt{2}\approx 2.828\) 倍。</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="u2-sec-5" data-stage="practice" data-toc="基礎打底例題">五、基礎觀念打底例題</h2>
+  <div class="ledger-item" id="ex-u2-0a">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 2.1</div>
+      <span>對數方程與估位</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>對數方程真數檢驗與負首數小數位判讀</h4>
+      <div class="prob">
+        <div class="subq">(1) 解對數方程式 \(\log_2(x-1) + \log_2(x-3) = 3\)。</div>
+        <div class="subq">(2) 已知 \(\log 2\approx 0.3010\)、\(\log 3\approx 0.4771\)，試問 \((0.6)^{10}\) 在小數點後第幾位開始出現非零數字？</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 真數條件</div>先列 \(x-1&gt;0\) 且 \(x-3&gt;0\implies x&gt;3\)。合併得 \((x-1)(x-3)=8\implies x^2-4x-5=0\implies x=5\) 或 \(-1\)，捨負根得 <strong>\(x=5\)</strong>。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 首數尾數</div>\(\log(0.6)^{10} = 10(\log 2+\log 3-1) \approx 10(0.7781-1) = -2.219 = \mathbf{-3 + 0.781}\)。首數 \(-3\)，故在小數點後<strong>第 \(3\) 位</strong>始非零（首非零數字為 \(6\)）。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u2-0b">
+    <div class="ledger-meta">
+      <div class="ledger-no">Base 2.2</div>
+      <span>連續複利與幾何</span>
+      <span class="ledger-tag">觀念打底</span>
+    </div>
+    <div class="ledger-body">
+      <h4>連續複利反解時間與三年幾何平均成長率</h4>
+      <div class="prob">
+        <div class="subq">(1) 本金 \(200\) 萬元投入年利率 \(4\%\) 的連續複利帳戶，經過幾年可達 \(300\) 萬元（以 \(\ln\) 表示）？</div>
+        <div class="subq">(2) 某產品連續三年年成長率依序為 \(+25\%,\; -20\%,\; +25\%\)，求這三年的平均年成長率（以最簡近似或根式說明）。</div>
+      </div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01 · 連續複利</div>\(200 e^{0.04t}=300 \implies e^{0.04t}=\frac{3}{2} \implies 0.04t=\ln\left(\frac{3}{2}\right) \implies t = \mathbf{25\ln\left(\frac{3}{2}\right)}\) 年。</div>
+        <div class="step ans"><div class="step-kicker">Step 02 · 幾何平均</div>三年總倍率 \(= (1+0.25)(1-0.20)(1+0.25) = \frac{5}{4}\cdot\frac{4}{5}\cdot\frac{5}{4} = \frac{5}{4}\)，故平均年成長率為 <strong>\(\sqrt[3]{1.25} - 1 \approx 7.72\%\)</strong>（注意算術平均 \(\frac{25-20+25}{3}=10\%\) 是錯的！）。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u2-sec-6" data-stage="exams" data-toc="歷屆真題拆解">六、精選數 B 歷屆真題步進拆解</h2>
+
+  <div class="ledger-item" id="ex-u2-1">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 2.1</div>
+      <span>115 學測 #2</span>
+      <span class="ledger-tag accent">數B獨家送分</span>
+    </div>
+    <div class="ledger-body">
+      <h4>以 \(\ln\) 估算連續複利本利和期數</h4>
+      <div class="prob">以計算機自然對數按鍵 \(\ln\) 估算連續複利本利和 \(100 e^{\frac{3n}{100}} = 135\) 所需期數 \(n\)，選出等於 \(n\) 的選項。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>先將常數 \(100\) 移項：\(e^{\frac{3n}{100}} = \frac{135}{100}\)。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>兩邊同取自然對數 \(\ln\) 得 \(\frac{3n}{100} = \ln\left(\frac{135}{100}\right) \implies n = \mathbf{\frac{100}{3}\ln\left(\frac{135}{100}\right)}\)，選 <strong>(5)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u2-2">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 2.2</div>
+      <span>113 學測 #11</span>
+      <span class="ledger-tag">幾何平均經典</span>
+    </div>
+    <div class="ledger-body">
+      <h4>五年減碳總量與年平均成長率（多選）</h4>
+      <div class="prob">第 1 年碳排 \(X\) 降至第 5 年 \(Y=(1-0.05)^4 X\)（年均減碳 5%）。已知第 2 至第 5 年之年成長率依序為 \(-0.07, p, q, r\)，第 2 年排放為 \(A\)。判別正確選項。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>\(A = (1-0.07)X = 0.93X\)（(1) 對）；\((0.95)^4 = 0.8145 &gt; 0.8\)（(2) 錯）。</div>
+        <div class="step"><div class="step-kicker">Step 02</div>成長率必須「加 1 相乘」而非算術平均：\((1-0.07)(1+p)(1+q)(1+r) = \frac{Y}{X} = (0.95)^4\)（(3) 錯、(5) 對），且 \(\sqrt[4]{Y/X}-1 = -0.05\)（(4) 對）。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>選 <strong>(1, 4, 5)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-item" id="ex-u2-3">
+    <div class="ledger-meta">
+      <div class="ledger-no">Ex 2.3</div>
+      <span>112 學測 #10</span>
+      <span class="ledger-tag">倍增期比較</span>
+    </div>
+    <div class="ledger-body">
+      <h4>不同倍增週期之細菌數量同步時刻（多選）</h4>
+      <div class="prob">12 點時甲有 \(X\) 隻、乙有 \(Y\) 隻；甲每 3 小時 2 倍、乙每 2 小時 2 倍。18 點時發現兩者數量相等。比較各時刻甲、乙比例。</div>
+      <div class="sol">
+        <div class="step"><div class="step-kicker">Step 01</div>由 18 點相等：\(X\cdot 2^{6/3} = Y\cdot 2^{6/2} \implies 4X = 8Y \implies X = 2Y\)（故 \(X&gt;Y\)，(1) 對）。</div>
+        <div class="step ans"><div class="step-kicker">最終答案</div>指數變化非線性內插，13 點甲為 \(2^{1/3}X\)、15 點乙為 \(2^{3/2}Y\)；24 點乙為 \(2^6 Y = 64Y\)、甲為 \(2^4 X = 32Y\)，乙為甲的 \(2\) 倍（(5) 對）。選 <strong>(1, 5)</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="u2-sec-7" data-stage="exams" data-toc="隨堂自我檢測">七、隨堂自我檢測</h2>
+  <div class="quiz" id="q-u2-1" data-unit="指對數與成長">
+    <div class="quiz-tag">QUIZ 2.1 ・ 連續複利與 ln</div>
+    <p class="q">將 \(100\) 萬元存入年利率 \(5\%\) 的連續複利帳戶，當本利和成長至 \(140\) 萬元時（滿足 \(100 e^{0.05t} = 140\)），所需時間 \(t\)（年）為下列何者？</p>
+    <ol class="opts">
+      <li>\(20\ln(40)\)</li>
+      <li>\(0.05\ln\left(\frac{7}{5}\right)\)</li>
+      <li data-ok>\(20\ln\left(\frac{7}{5}\right)\)</li>
+      <li>\(5\ln\left(\frac{7}{5}\right)\)</li>
+    </ol>
+    <div class="why">\(e^{0.05t} = \frac{140}{100} = \frac{7}{5} \implies 0.05t = \ln\left(\frac{7}{5}\right) \implies t = 20\ln\left(\frac{7}{5}\right)\)。</div>
+  </div>
+
+  <div class="quiz" id="q-u2-2" data-unit="指對數與成長">
+    <div class="quiz-tag">QUIZ 2.2 ・ 幾何平均年成長率</div>
+    <p class="q">某企業連續三年碳排年成長率分別為 \(p, q, r\)，滿足 \((1+p)(1+q)(1+r) = 0.729\)。試問這三年的平均年成長率為何？</p>
+    <ol class="opts">
+      <li>\(-27.1\%\)</li>
+      <li>\(-9\%\)</li>
+      <li data-ok>\(-10\%\)</li>
+      <li>\(-11\%\)</li>
+    </ol>
+    <div class="why">平均年成長率為幾何平均減 1：\(\sqrt[3]{0.729} - 1 = 0.9 - 1 = -0.1 = -10\%\)。</div>
+  </div>
+</section>

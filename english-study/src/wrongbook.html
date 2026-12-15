@@ -1,0 +1,32 @@
+<section class="view" id="v-wrongbook">
+  <div class="ed-header">
+    <div class="kicker">PERSONAL WRONGBOOK ・ AUTO-SYNC &amp; JSON BACKUP</div>
+    <h1>個人錯題本與進度管理</h1>
+    <p class="lead">所有在隨堂測驗答錯、歷屆試題標記「小失誤／需重練」，或三回全真模擬考未滿分的題目，皆會自動彙整至此。考前專注將本頁清空，即完成選擇題與非選擇題弱點修補。</p>
+  </div>
+
+  <div class="exambar">
+    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+      <label for="wbUnitFilter" style="font-size:13px;font-weight:700">篩選題型：</label>
+      <select id="wbUnitFilter" class="btn">
+        <option value="ALL">全部題型與能力</option>
+        <option value="閱讀測驗">閱讀測驗</option>
+        <option value="英文作文">英文作文</option>
+        <option value="詞彙辨析">詞彙辨析</option>
+        <option value="綜合測驗">綜合測驗</option>
+        <option value="文意選填">文意選填</option>
+        <option value="篇章結構">篇章結構</option>
+        <option value="混合題組">混合題組</option>
+        <option value="中譯英">中譯英</option>
+      </select>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button type="button" class="btn" id="btnExportWb">匯出備份 (.json)</button>
+      <button type="button" class="btn" id="btnImportWb">匯入還原</button>
+      <input type="file" id="inpImportWb" accept="application/json" style="display:none">
+      <button type="button" class="btn" id="btnClearWb">清空錯題本</button>
+    </div>
+  </div>
+
+  <div id="wbList"></div>
+</section>
