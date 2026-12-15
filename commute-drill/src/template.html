@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>學測通勤專用刷題庫 — 離線單手快刷版</title>
+<style>/*KATEX_CSS*/</style>
+<style>/*APP_CSS*/</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-tag">COMMUTE</span>
+      <span class="brand-name">通勤專用刷題庫</span>
+    </a>
+    <div class="top-actions">
+      <a class="iconbtn" href="../index.html">回總目錄</a>
+      <button type="button" class="iconbtn" id="themeBtn">深淺紙面</button>
+    </div>
+  </div>
+</header>
+
+<main class="main">
+  <section class="stats-strip" aria-label="刷題統計">
+    <div class="stat-pill">
+      <div class="num" id="stDone">0</div>
+      <div class="lbl">已刷題數</div>
+    </div>
+    <div class="stat-pill">
+      <div class="num" id="stAcc">0%</div>
+      <div class="lbl">總正確率</div>
+    </div>
+    <div class="stat-pill">
+      <div class="num" id="stStreak">0</div>
+      <div class="lbl">目前連對</div>
+    </div>
+    <div class="stat-pill accent">
+      <div class="num" id="stWrong">0</div>
+      <div class="lbl">錯題待複習</div>
+    </div>
+  </section>
+
+  <section class="panel" id="filterPanel">
+    <div class="panel-head" id="filterToggle">
+      <div>
+        <span class="panel-title">出題設定</span>
+        <span class="panel-sub" id="filterSummary">・全部六科 ・隨機 20 題</span>
+      </div>
+      <span class="panel-sub" id="filterArrow">收合 ▲</span>
+    </div>
+    <div class="panel-body">
+      <div class="filter-row" id="subjChips">
+        <span class="filter-lbl">科目</span>
+      </div>
+      <div class="filter-row" id="modeChips">
+        <span class="filter-lbl">模式</span>
+        <button type="button" class="chip accent on" data-mode="random">隨機刷題</button>
+        <button type="button" class="chip accent" data-mode="unseen">只刷未做</button>
+        <button type="button" class="chip accent" data-mode="wrong">錯題複習</button>
+      </div>
+      <div class="filter-row" id="countChips">
+        <span class="filter-lbl">題數</span>
+        <button type="button" class="chip" data-count="10">10 題</button>
+        <button type="button" class="chip on" data-count="20">20 題</button>
+        <button type="button" class="chip" data-count="30">30 題</button>
+        <button type="button" class="chip" data-count="0">不限</button>
+      </div>
+      <div class="filter-row" style="justify-content:space-between;margin-top:4px;">
+        <button type="button" class="iconbtn" id="btnResetProgress">清除刷題紀錄</button>
+        <button type="button" class="chip on" id="btnNewRound" style="padding:7px 16px;">重新抽題開始</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="prog-wrap" id="progWrap">
+    <div class="prog-meta">
+      <span id="progText">第 1 / 20 題</span>
+      <span id="progSubText">本輪答對 0 題</span>
+    </div>
+    <div class="prog-track"><div class="prog-fill" id="progFill"></div></div>
+  </div>
+
+  <div id="stage"></div>
+</main>
+
+<div class="thumbbar" id="thumbbar">
+  <div class="thumbbar-inner">
+    <button type="button" class="tbtn" id="btnPrev">← 上一題</button>
+    <button type="button" class="tbtn" id="btnToggleWhy">看詳解</button>
+    <button type="button" class="tbtn primary" id="btnNext">下一題 →</button>
+  </div>
+</div>
+
+<script>window.__COMMUTE_BANK__ = /*BANK_JSON*/;</script>
+<script>/*APP_JS*/</script>
+</body>
+</html>

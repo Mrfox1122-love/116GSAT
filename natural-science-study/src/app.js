@@ -558,14 +558,62 @@
   // Multi-Round Mock Exam Grading Engine (128 pts: Part 1 = 72, Part 2 = 56)
   // =========================================================================
   function initMockExams() {
+    const MOCK_CTRL_SEL = 'input[type="radio"], input[type="checkbox"], input.fill-input, textarea.writing-pad, select';
+    function getMockControlKey(el, fallbackIdx) {
+      const card = el.closest('.mcard');
+      if (card && card.id) {
+        const siblings = Array.from(card.querySelectorAll(MOCK_CTRL_SEL));
+        return `${card.id}#${siblings.indexOf(el)}`;
+      }
+      return `loose#${fallbackIdx}`;
+    }
+
     document.querySelectorAll('.mock-view').forEach((view) => {
       const btnGrade = view.querySelector('[data-mock-grade]');
       const btnReset = view.querySelector('[data-mock-reset]');
       const report = view.querySelector('.report-panel');
       const roundLabel = view.getAttribute('data-round') || '模擬考';
+      const viewKey = view.id || roundLabel;
       if (!btnGrade || !report) return;
 
-      function gradeMock() {
+      function saveMockState(gradedFlag) {
+        state.mocks = state.mocks || {};
+        const prev = state.mocks[viewKey] || {};
+        const inputs = {};
+        Array.from(view.querySelectorAll(MOCK_CTRL_SEL)).forEach((el, idx) => {
+          const key = getMockControlKey(el, idx);
+          if (el.type === 'radio' || el.type === 'checkbox') {
+            if (el.checked) inputs[key] = true;
+          } else if (el.value !== '') {
+            inputs[key] = el.value;
+          }
+        });
+        state.mocks[viewKey] = {
+          graded: gradedFlag !== undefined ? gradedFlag : Boolean(prev.graded),
+          inputs
+        };
+        saveState();
+      }
+
+      function restoreMockState() {
+        const saved = state.mocks && state.mocks[viewKey];
+        if (!saved) return false;
+        const inputs = saved.inputs || {};
+        Array.from(view.querySelectorAll(MOCK_CTRL_SEL)).forEach((el, idx) => {
+          const key = getMockControlKey(el, idx);
+          if (el.type === 'radio' || el.type === 'checkbox') {
+            el.checked = Boolean(inputs[key]);
+          } else {
+            el.value = inputs[key] !== undefined ? inputs[key] : '';
+            if (el.classList.contains('writing-pad')) {
+              el.dispatchEvent(new Event('input'));
+            }
+          }
+        });
+        return Boolean(saved.graded);
+      }
+
+      function gradeMock(fromLoad = false) {
         let total = 0;
         let part1Pts = 0, mixedChoicePts = 0, mixedRubricPts = 0;
         let maxTotal = 0, maxPart1 = 0, maxMixedChoice = 0, maxMixedRubric = 0;
@@ -689,15 +737,31 @@
           <div class="diag-bars">${unitBarsHtml}</div>
         `;
         report.classList.add('show');
-        report.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        if (!fromLoad) {
+          saveMockState(true);
+          report.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
       }
 
-      btnGrade.addEventListener('click', gradeMock);
+      view.addEventListener('change', (e) => {
+        if (e.target.matches(MOCK_CTRL_SEL)) saveMockState();
+      });
+      view.addEventListener('input', (e) => {
+        if (e.target.matches('input.fill-input, textarea.writing-pad')) saveMockState();
+      });
+
+      btnGrade.addEventListener('click', () => gradeMock(false));
       btnReset?.addEventListener('click', () => {
         view.querySelectorAll('input[type="radio"], input[type="checkbox"]').forEach((el) => { el.checked = false; });
         view.querySelectorAll('.mock-res').forEach((el) => { el.className = 'mock-res'; el.textContent = ''; });
         report.classList.remove('show');
+        if (state.mocks) {
+          delete state.mocks[viewKey];
+          saveState();
+        }
       });
+
+      if (restoreMockState()) gradeMock(true);
     });
   }
 
